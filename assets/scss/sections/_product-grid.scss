@@ -1,0 +1,36 @@
+@use "../base/variables" as *;
+
+.product-showcase {
+  &__head {
+    display: grid;
+    gap: 24px;
+    margin-bottom: 40px;
+
+    @media (min-width: 900px) {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+  }
+
+  &__mosaic {
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: $radius-card;
+    }
+  }
+
+  &__cell {
+    border-radius: $radius-card;
+    overflow: hidden;
+    aspect-ratio: 1;
+    background: $color-bg-subtle;
+
+    &--hero {
+      @media (min-width: 900px) {
+        aspect-ratio: 612 / 612;
+      }
+    }
+  }
+}

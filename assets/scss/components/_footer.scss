@@ -1,0 +1,35 @@
+@use "../base/variables" as *;
+
+.site-footer {
+  border-top: 1px solid $color-border;
+  padding: 40px 0;
+  background: $color-bg;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    text-align: center;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      justify-content: space-between;
+      text-align: left;
+    }
+  }
+
+  &__copy {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: $color-text-muted;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+  }
+}

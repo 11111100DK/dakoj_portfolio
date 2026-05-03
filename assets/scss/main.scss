@@ -1,0 +1,80 @@
+@use "base/variables" as *;
+@use "base/reset";
+@use "base/typography";
+
+@use "layout/container";
+@use "layout/grid";
+
+@use "components/buttons";
+@use "components/cards";
+@use "components/header";
+@use "components/footer";
+@use "components/toast";
+@use "components/backtotop";
+@use "components/intro-overlay";
+@use "components/overlay-scrollbar";
+@use "components/image-lightbox";
+
+@use "sections/hero-stats";
+@use "sections/projects";
+@use "sections/design-process";
+@use "sections/slider";
+@use "sections/product-grid";
+@use "sections/contact";
+
+@use "pages/project-detail";
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+::selection {
+  background: $color-primary;
+  color: $color-white;
+}
+
+::-moz-selection {
+  background: $color-primary;
+  color: $color-white;
+}
+
+/* Scroll reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s $ease-out-expo,
+    transform 0.7s $ease-out-expo;
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+[data-reveal-stagger] > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.55s $ease-out-expo,
+    transform 0.55s $ease-out-expo;
+}
+
+[data-reveal-stagger].is-visible > * {
+  opacity: 1;
+  transform: none;
+}
+
+@for $i from 1 through 12 {
+  [data-reveal-stagger].is-visible > *:nth-child(#{$i}) {
+    transition-delay: #{($i - 1) * 0.06}s;
+  }
+}

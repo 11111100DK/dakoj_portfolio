@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connector Tags — da'Koj</title>
+  <meta name="description" content="A social app that connects users through a smart tag-based matching system — passive discovery instead of endless swiping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@600&family=Plus+Jakarta+Sans:wght@500;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="site-header" data-include="../components/header-inner.html"></header>
+
+  <!-- ====== PROGRESS NAV (auto-built by JS) ====== -->
+  <nav class="pd-progress" aria-label="Section navigation"></nav>
+
+  <!-- ====== MAIN ====== -->
+  <main class="pd-page">
+    <div class="container">
+      <div class="pd-article">
+
+        <!-- ==========================================
+             1. HERO
+        =========================================== -->
+        <section class="pd-hero" id="pd-hero" data-label="Overview" data-reveal>
+
+          <!-- Tags -->
+          <div class="pd-tags pd-tags--center" data-reveal-stagger>
+            <span class="pd-tag">Social</span>
+            <span class="pd-tag">Matching</span>
+            <span class="pd-tag">UX</span>
+            <span class="pd-tag">System Design</span>
+          </div>
+
+          <!-- Text block -->
+          <div class="pd-hero__text">
+            <h1 class="pd-hero__title">Connector Tags</h1>
+            <p class="pd-hero__lead">A social app that connects users through a smart tag-based matching system.</p>
+          </div>
+
+          <!-- Hero image + CTA -->
+          <div class="pd-hero__cover-wrap">
+            <img
+              class="pd-hero__img"
+              src="../assets/img/placeholders/project.svg"
+              alt="Connector Tags — Hero cover"
+              width="1244"
+              height="700"
+              loading="lazy"
+            />
+            <a
+              href="https://connector-tags.example.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pd-hero__cta btn"
+              aria-label="Explore live project"
+            >
+              <span>Explore</span>
+              <span class="btn__icon-wrap">
+                <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>
+              </span>
+            </a>
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             2. OVERVIEW
+        =========================================== -->
+        <section class="pd-section" id="pd-overview" data-label="Overview" data-reveal>
+
+          <h2 class="pd-section__title">Overview</h2>
+
+          <div class="pd-body">
+            <p>Connector Tag is a web-based SaaS platform that enables users to connect with others through shared interests using a tag-based matching system.</p>
+            <p>Unlike traditional matching platforms such as Tinder, which rely on active swiping and profile browsing, Connector Tag introduces a passive matching model — users simply define their interests, and the system finds relevant matches automatically.</p>
+          </div>
+
+          <!-- Meta row: Platform / Industry / Team Size -->
+          <div class="pd-grid-3" data-reveal-stagger>
+            <div class="pd-card">
+              <div class="pd-card__label-row">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" stroke="#888" stroke-width="1.5"/><path d="M6 10h8M6 7h8M6 13h5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span class="pd-card__label">Platform</span>
+              </div>
+              <p class="pd-card__value">Web App</p>
+            </div>
+            <div class="pd-card">
+              <div class="pd-card__label-row">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span class="pd-card__label">Industry</span>
+              </div>
+              <p class="pd-card__value">Matching / Social Connection</p>
+            </div>
+            <div class="pd-card">
+              <div class="pd-card__label-row">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="7" r="2.5" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="8" r="2" stroke="#888" stroke-width="1.5"/><path d="M3 16c0-2.761 2.239-4 5-4s5 1.239 5 4" stroke="#888" stroke-width="1.5"/><path d="M14 13c1.657 0 3 .895 3 2.5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span class="pd-card__label">Team Size</span>
+              </div>
+              <p class="pd-card__value">4 Members</p>
+            </div>
+          </div>
+
+          <!-- Two-col: role card / target users + why -->
+          <div class="pd-two-cols" data-reveal-stagger>
+
+            <!-- Left col: Logo + My Role -->
+            <div class="pd-two-cols__col">
+              <!-- Client logo card -->
+              <div class="pd-logo-card">
+                <img src="../assets/img/placeholders/logo-client.svg" alt="Connector Tags logo" width="200" height="52" />
+              </div>
+
+              <!-- My Role card -->
+              <div class="pd-card pd-card--highlight" style="flex:1;">
+                <p class="pd-card__label pd-card__label--dark">My Role</p>
+                <p class="pd-card__title">Product Designer — End-to-End</p>
+                <div class="pd-checklist">
+                  <div class="pd-checklist__item">
+                    <span class="pd-checklist__dot" aria-hidden="true"></span>
+                    <span class="pd-checklist__text">Led research, problem definition, and UX strategy</span>
+                  </div>
+                  <div class="pd-checklist__item">
+                    <span class="pd-checklist__dot" aria-hidden="true"></span>
+                    <span class="pd-checklist__text">Designed IA, user flows, wireframes, and UI</span>
+                  </div>
+                  <div class="pd-checklist__item">
+                    <span class="pd-checklist__dot" aria-hidden="true"></span>
+                    <span class="pd-checklist__text">Built interactive prototypes</span>
+                  </div>
+                  <div class="pd-checklist__item">
+                    <span class="pd-checklist__dot" aria-hidden="true"></span>
+                    <span class="pd-checklist__text">Collaborated with 1 PM + 2 Developers</span>
+                  </div>
+                  <div class="pd-checklist__item">
+                    <span class="pd-checklist__dot" aria-hidden="true"></span>
+                    <span class="pd-checklist__text">Owned design decisions and QA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right col: Target users + Why -->
+            <div class="pd-two-cols__col">
+              <!-- Target Users card -->
+              <div class="pd-card pd-card--highlight">
+                <p class="pd-card__label pd-card__label--primary">Target Users:</p>
+                <ul class="pd-card__list pd-card__list--lg">
+                  <li>Individuals seeking meaningful connections based on shared interests</li>
+                  <li>Users looking to chat and build relationships</li>
+                </ul>
+              </div>
+
+              <!-- Why this product exists card -->
+              <div class="pd-card" style="flex:1;">
+                <p class="pd-card__label pd-card__label--primary">Why this product exists?</p>
+                <p class="pd-card__body">Most existing platforms optimize for engagement through volume, not relevance.</p>
+                <p class="pd-card__body">Connector Tag aims to solve:</p>
+                <p class="pd-card__note">"How might we help users connect with the right people, not just more people?"</p>
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             3. PROBLEM / GOALS
+        =========================================== -->
+        <section class="pd-section" id="pd-problem" data-label="Problem" data-reveal>
+
+          <h2 class="pd-section__title">Problem</h2>
+          <h3 class="pd-section__subtitle">User Pain Points</h3>
+
+          <div class="pd-body">
+            <p>Connector Tag is a web-based matching platform where identity is defined by interests — not just profile photos. Unlike Tinder, it expands beyond dating into friendship, networking, and communities.</p>
+          </div>
+
+          <!-- Pain point cards: #1 featured (gradient), #2 default, #3 default -->
+          <div class="pd-grid-3" data-reveal-stagger>
+
+            <!-- #1 — Irrelevant Matches (featured gradient) -->
+            <div class="pd-card pd-card--gradient pd-card--sm-radius">
+              <div class="pd-badge">
+                <span class="pd-badge__num">#1</span>
+                <span class="pd-badge__label">Pain Point</span>
+              </div>
+              <p class="pd-card__title">Irrelevant Matches</p>
+              <p class="pd-card__desc">Users struggle to find meaningful connections when matches are based on surface-level attributes rather than shared interests.</p>
+              <ul class="pd-card__list">
+                <li>High frustration</li>
+                <li>Low engagement after matching</li>
+              </ul>
+            </div>
+
+            <!-- #2 — High Effort -->
+            <div class="pd-card pd-card--highlight pd-card--sm-radius">
+              <div class="pd-badge">
+                <span class="pd-badge__num">#2</span>
+                <span class="pd-badge__label">Pain Point</span>
+              </div>
+              <p class="pd-card__title">High Effort Matching Experience</p>
+              <p class="pd-card__desc">Users spend too much time swiping or browsing without guaranteed outcomes.</p>
+              <ul class="pd-card__list">
+                <li>Time-consuming</li>
+                <li>Mentally exhausting</li>
+              </ul>
+            </div>
+
+            <!-- #3 — Lack of Conversation Context -->
+            <div class="pd-card pd-card--sm-radius">
+              <div class="pd-badge">
+                <span class="pd-badge__num">#3</span>
+                <span class="pd-badge__label">Pain Point</span>
+              </div>
+              <p class="pd-card__title">Lack of Conversation Context</p>
+              <p class="pd-card__desc">Users hesitate to start conversations when there is no clear common ground.</p>
+              <ul class="pd-card__list">
+                <li>Leads to drop-off after matching</li>
+                <li>Reduces interaction quality</li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Goals sub-section -->
+          <h3 class="pd-section__subtitle">Project Goals</h3>
+
+          <div class="pd-body">
+            <p>The primary goal of Connector Tag is to build a sustainable engagement loop by enabling meaningful connections between users based on shared interests.</p>
+            <p>Instead of optimizing for vanity metrics (e.g., number of swipes like Tinder), the product focuses on quality of interaction.</p>
+          </div>
+
+          <!-- Goal cards -->
+          <div class="pd-grid-3" data-reveal-stagger>
+
+            <div class="pd-card pd-card--sm-radius">
+              <p class="pd-card__label pd-card__label--primary">Business Goals</p>
+              <ul class="pd-card__list">
+                <li>Validate tag-based matching model</li>
+                <li>Achieve user density at city level</li>
+                <li>Increase match → conversation conversion</li>
+                <li>Drive Free → PRO conversion</li>
+                <li>Build scalable infrastructure for future expansion</li>
+              </ul>
+            </div>
+
+            <div class="pd-card pd-card--highlight pd-card--sm-radius">
+              <p class="pd-card__label pd-card__label--primary">Project Goals</p>
+              <ul class="pd-card__list">
+                <li>Deliver a functional MVP with minimal scope</li>
+                <li>Design a frictionless onboarding → matching flow</li>
+                <li>Enable instant matching without user effort</li>
+                <li>Ensure system is scalable for future features (AI matching, multi-location)</li>
+              </ul>
+            </div>
+
+            <div class="pd-card pd-card--sm-radius">
+              <p class="pd-card__label pd-card__label--primary">User Goals</p>
+              <ul class="pd-card__list">
+                <li>Find people with shared interests in the same location</li>
+                <li>Let the system automatically generate matches</li>
+                <li>Start conversations instantly</li>
+                <li>Avoid irrelevant or random connections</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             4. RESEARCH & INSIGHTS
+        =========================================== -->
+        <section class="pd-section" id="pd-research" data-label="Research" data-reveal>
+
+          <h2 class="pd-section__title">Research &amp; Insights</h2>
+          <h3 class="pd-section__subtitle">Feature Analysis</h3>
+
+          <div class="pd-body">
+            <p>To evaluate the effectiveness of the current MVP, I analyzed the core features based on usability, system logic, and user experience.</p>
+          </div>
+
+          <!-- Full-width image: feature analysis -->
+          <div class="pd-image pd-image--tall" data-lightbox>
+            <img
+              src="../assets/img/placeholders/research-feature-analysis.svg"
+              alt="Feature analysis matrix"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- What Works Well -->
+          <h3 class="pd-section__subtitle">What Works Well</h3>
+
+          <div class="pd-grid-3--gap24" data-reveal-stagger>
+            <div class="pd-card pd-card--highlight">
+              <p class="pd-card__label pd-card__label--primary">1. Clear Matching Logic</p>
+              <p class="pd-card__body">The system uses exact tag matching + location filtering, making the logic predictable and transparent.</p>
+              <p class="pd-card__note">→ Users can understand why they are matched.</p>
+            </div>
+            <div class="pd-card pd-card--highlight">
+              <p class="pd-card__label pd-card__label--primary">2. Low-Effort Matching Experience</p>
+              <p class="pd-card__body">Unlike swipe-based platforms such as Tinder, users do not need to actively browse or evaluate profiles.</p>
+              <p class="pd-card__note">→ Reduces cognitive load and decision fatigue.</p>
+            </div>
+            <div class="pd-card pd-card--highlight">
+              <p class="pd-card__label pd-card__label--primary">3. Strong Product Differentiation</p>
+              <p class="pd-card__body">The tag-first identity system allows users to define themselves through interests rather than profiles.</p>
+              <p class="pd-card__note">→ Creates a more intentional and meaningful connection model.</p>
+            </div>
+          </div>
+
+          <!-- User Needs -->
+          <h3 class="pd-section__subtitle">User Needs</h3>
+
+          <div class="pd-three-cols" data-reveal-stagger>
+
+            <!-- Functional Needs -->
+            <div class="pd-card">
+              <p class="pd-card__label pd-card__label--primary">Functional Needs</p>
+              <p class="pd-card__body">Users need to:</p>
+              <ul class="pd-card__list pd-card__list--italic pd-card__list--lg">
+                <li>Define their interests quickly using tags</li>
+                <li>Discover relevant people based on shared interests</li>
+                <li>Start conversations with minimal friction</li>
+                <li>Manage and update their identity dynamically</li>
+              </ul>
+            </div>
+
+            <!-- Middle: Pain + Gain stacked -->
+            <div class="pd-three-cols__col">
+              <div class="pd-card pd-card--highlight">
+                <p class="pd-card__label pd-card__label--primary">Pain</p>
+                <ul class="pd-card__list pd-card__list--italic">
+                  <li>Irrelevant matches</li>
+                  <li>Time-consuming swiping</li>
+                  <li>No conversation context</li>
+                  <li>Unclear system logic</li>
+                </ul>
+              </div>
+              <div class="pd-card pd-card--highlight">
+                <p class="pd-card__label pd-card__label--primary">Gain</p>
+                <ul class="pd-card__list pd-card__list--italic">
+                  <li>Meaningful matches</li>
+                  <li>Passive matching</li>
+                  <li>Shared interests as icebreaker</li>
+                  <li>Transparent matching</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Emotional Needs -->
+            <div class="pd-card">
+              <p class="pd-card__label pd-card__label--primary">Emotional Needs</p>
+              <p class="pd-card__body">Beyond functionality, users seek:</p>
+              <div class="pd-card__note">
+                <p>Clarity → "Why am I matched with this person?"</p>
+                <p>Belonging → "I want to meet people like me"</p>
+                <p>Confidence → "I need a reason to start a conversation"</p>
+                <p>Efficiency → "I don't want to waste time browsing"</p>
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             5. SITE MAP
+        =========================================== -->
+        <section class="pd-section" id="pd-sitemap" data-label="Site Map" data-reveal>
+
+          <h2 class="pd-section__title">Site Map</h2>
+
+          <div class="pd-body">
+            <p>Connector Tag is a web-based matching platform where identity is defined by interests — not just profile photos. Unlike Tinder, it expands beyond dating into friendship, networking, and communities.</p>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/sitemap.svg"
+              alt="Site map"
+              loading="lazy"
+            />
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             6. USER FLOW
+        =========================================== -->
+        <section class="pd-section" id="pd-userflow" data-label="User Flow" data-reveal>
+
+          <h2 class="pd-section__title">User Flow</h2>
+
+          <div class="pd-body">
+            <p>Mapping the critical paths from first open to first match — with every decision point and branch documented for handoff.</p>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/user-flow.svg"
+              alt="User flow diagram"
+              loading="lazy"
+            />
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             7. WIREFRAMES
+        =========================================== -->
+        <section class="pd-section" id="pd-wireframes" data-label="Wireframes" data-reveal>
+
+          <h2 class="pd-section__title">Wireframes</h2>
+
+          <div class="pd-body">
+            <p>Low-fidelity wireframes explored layout hierarchy and navigation patterns before any visual styling was applied.</p>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/wireframes.svg"
+              alt="Wireframe screens"
+              loading="lazy"
+            />
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             8. UI DESIGN
+        =========================================== -->
+        <section class="pd-section" id="pd-uidesign" data-label="UI Design" data-reveal>
+
+          <h2 class="pd-section__title">UI Design</h2>
+
+          <div class="pd-body">
+            <p>High-fidelity screens translated the wireframe structure into a polished, branded interface — balancing clarity with visual density.</p>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/ui-screens.svg"
+              alt="UI Design screens"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Optional: additional showcase images -->
+          <div class="pd-grid-2" data-reveal-stagger>
+            <div class="pd-image pd-image--wide" data-lightbox>
+              <img src="../assets/img/placeholders/ui-detail-1.svg" alt="UI detail — onboarding" loading="lazy" />
+            </div>
+            <div class="pd-image pd-image--wide" data-lightbox>
+              <img src="../assets/img/placeholders/ui-detail-2.svg" alt="UI detail — matching" loading="lazy" />
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             9. DESIGN SYSTEM
+        =========================================== -->
+        <section class="pd-section" id="pd-designsystem" data-label="Design System" data-reveal>
+
+          <h2 class="pd-section__title">Design System</h2>
+
+          <div class="pd-body">
+            <p>A component library and token system was built to ensure consistency across all screens and accelerate future iterations.</p>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/design-system.svg"
+              alt="Design system components"
+              loading="lazy"
+            />
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             10. EXPLORE / LIVE PRODUCT
+        =========================================== -->
+        <section class="pd-section" id="pd-explore" data-label="Live Product" data-reveal>
+
+          <h2 class="pd-section__title">Explore Website</h2>
+
+          <div class="pd-cta-row">
+            <p class="pd-cta-row__text">Connector Tag is a web-based matching platform where identity is defined by interests — not just profile photos. Unlike Tinder, it expands beyond dating into friendship, networking, and communities.</p>
+            <a
+              href="https://connector-tags.example.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              aria-label="Explore live product"
+            >
+              <span>Explore</span>
+              <span class="btn__icon-wrap">
+                <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="pd-image pd-image--wide" data-lightbox>
+            <img
+              src="../assets/img/placeholders/product-live.svg"
+              alt="Live product screenshot"
+              loading="lazy"
+            />
+          </div>
+
+        </section>
+
+        <!-- ==========================================
+             11. NEXT PROJECT CTA
+        =========================================== -->
+        <div class="pd-next" data-reveal>
+          <p class="pd-next__eyebrow">Next Project</p>
+          <h2 class="pd-next__title">Weddi — Wedding Planning App</h2>
+          <a href="weddi.html" class="btn btn--outline-inv">
+            <span>View Case Study</span>
+            <span class="btn__icon-wrap">
+              <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>
+            </span>
+          </a>
+        </div>
+
+      </div><!-- /.pd-article -->
+    </div><!-- /.container -->
+  </main>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div class="pd-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="pd-lightbox__close" aria-label="Close image preview">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <img class="pd-lightbox__img" src="" alt="" />
+  </div>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer" data-include="../components/footer-inner.html"></footer>
+  <div data-include="../components/backtotop.html"></div>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script type="module" src="../assets/js/layout-shell.js"></script>
+  <script src="../assets/js/project-detail.js"></script>
+</body>
+</html>

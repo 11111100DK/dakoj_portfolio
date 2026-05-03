@@ -1,0 +1,193 @@
+@use "../base/variables" as *;
+
+@keyframes btn-arrow-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 2px 0;
+  }
+}
+
+.btn {
+  --btn-bg: #{$color-primary};
+  --btn-color: #{$color-white};
+  --btn-bg-hover: #{$color-primary};
+  --btn-color-hover: #{$color-white};
+  --btn-shadow: #{$shadow-btn-primary};
+  --btn-shadow-hover: 0 14px 26px rgba(55, 35, 232, 0.42);
+  --btn-shadow-press: 0 4px 10px rgba(55, 35, 232, 0.28);
+  --btn-ring-color: rgba(55, 35, 232, 0.35);
+  --icon-bg: #{$color-white};
+  --icon-color: #{$color-primary};
+  --btn-pad-left: 24px;
+  --btn-pad-right: 8px;
+  --btn-pad-y: 8px;
+  --icon-wrap-size: 44px;
+  --icon-size: 20px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: var(--btn-pad-y) var(--btn-pad-right) var(--btn-pad-y) var(--btn-pad-left);
+  border-radius: $radius-pill;
+  font-family: $font-sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  box-shadow: var(--btn-shadow);
+  transition:
+    transform $transition-fast,
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color $transition-fast,
+    background $transition-fast;
+
+  &:active {
+    transform: translateY(2px) scale(0.98);
+    box-shadow: var(--btn-shadow-press);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: 3px;
+  }
+
+  .btn__icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--icon-wrap-size);
+    height: var(--icon-wrap-size);
+    flex: 0 0 var(--icon-wrap-size);
+    border-radius: $radius-btn-inner;
+    background: var(--icon-bg);
+    transition: transform $transition-med;
+  }
+
+  .btn__icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+    color: var(--icon-color);
+    translate: 0 0;
+    rotate: 0deg;
+    animation: btn-arrow-float 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    will-change: translate, rotate;
+    backface-visibility: hidden;
+    transition:
+      rotate 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+      translate 0.35s ease;
+  }
+
+  &:hover .btn__icon {
+    animation-play-state: paused;
+    translate: 0 0;
+    rotate: -45deg;
+  }
+
+  &:hover {
+    background: var(--btn-bg-hover);
+    color: var(--btn-color-hover);
+    box-shadow:
+      var(--btn-shadow-hover),
+      0 0 0 1px var(--btn-ring-color);
+  }
+
+  &--sm {
+    --btn-pad-left: 20px;
+    --btn-pad-right: 6px;
+    --btn-pad-y: 6px;
+    --icon-wrap-size: 36px;
+    --icon-size: 16px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  &--md {
+    /* default */
+  }
+
+  &--lg {
+    --btn-pad-left: 28px;
+    --btn-pad-right: 12px;
+    --btn-pad-y: 12px;
+    --icon-wrap-size: 48px;
+    font-size: 18px;
+  }
+
+  &--outline {
+    --btn-bg: #{$color-white};
+    --btn-color: #{$color-primary};
+    --btn-bg-hover: #{$color-white};
+    --btn-color-hover: #{$color-primary};
+    --btn-shadow: #{$shadow-btn-light};
+    --btn-shadow-hover: 0 12px 22px rgba(145, 145, 145, 0.36);
+    --btn-shadow-press: 0 3px 8px rgba(145, 145, 145, 0.24);
+    --btn-ring-color: rgba(55, 35, 232, 0.2);
+    --icon-bg: #{$color-primary};
+    --icon-color: #{$color-white};
+    --btn-pad-left: 24px;
+    --btn-pad-right: 8px;
+    --btn-pad-y: 8px;
+    --icon-wrap-size: 44px;
+    --icon-size: 20px;
+  }
+
+  &--ghost-nav {
+    box-shadow: none;
+    background: transparent;
+    --btn-bg: transparent;
+    --btn-color: #{$color-text};
+    padding-inline: 16px;
+
+    &:hover {
+      background: $color-primary-soft;
+      color: $color-primary;
+    }
+  }
+
+  @media (max-width: 767px) {
+    --btn-pad-left: 16px;
+    --btn-pad-right: 4px;
+    --btn-pad-y: 4px;
+    --icon-wrap-size: 40px;
+    --icon-size: 18px;
+
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.link-underline {
+  position: relative;
+  font-family: $font-footer-links;
+  font-weight: 500;
+  font-size: 16px;
+  color: $color-text-muted;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform $transition-med;
+  }
+
+  &:hover {
+    color: $color-text-dark;
+
+    &::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+}

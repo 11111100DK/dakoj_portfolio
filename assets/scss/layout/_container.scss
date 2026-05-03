@@ -1,0 +1,33 @@
+@use "../base/variables" as *;
+
+.container {
+  width: 100%;
+  max-width: $container-max;
+  margin-inline: auto;
+  padding-inline: $pad-mobile;
+
+  @media (min-width: 768px) {
+    padding-inline: $pad-tablet;
+  }
+
+  @media (min-width: 1024px) {
+    padding-inline: 80px;
+  }
+
+  @media (min-width: 1401px) {
+    padding-inline: 0;
+  }
+}
+
+.section {
+  padding-block: 80px;
+  position: relative;
+
+  @media (max-width: 1023px) {
+    padding-block: 40px;
+  }
+}
+
+.section--tight-top {
+  padding-top: 48px;
+}

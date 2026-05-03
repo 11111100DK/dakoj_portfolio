@@ -1,0 +1,102 @@
+@use "../base/variables" as *;
+
+.design-slider {
+  &__controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 16px;
+  }
+
+  &__dots {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(55, 35, 232, 0.2);
+    cursor: pointer;
+    padding: 0;
+    transition:
+      transform $transition-fast,
+      background $transition-fast;
+
+    &.is-active {
+      background: $color-primary;
+      transform: scale(1.15);
+    }
+
+    &:hover {
+      background: rgba(55, 35, 232, 0.45);
+    }
+  }
+
+  &__arrows {
+    display: flex;
+    gap: 20px;
+  }
+
+  &__arrow {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid $color-border;
+    background: $color-white;
+    color: $color-text-dark;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition:
+      background $transition-fast,
+      border-color $transition-fast,
+      transform $transition-fast;
+
+    &:hover {
+      border-color: $color-primary;
+      background: $color-primary-soft;
+      color: $color-primary;
+      transform: scale(1.05);
+    }
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    &--prev svg {
+      transform: none;
+    }
+  }
+
+  &__viewport {
+    position: relative;
+    border-radius: $radius-card;
+    overflow: hidden;
+    aspect-ratio: 1244 / 700;
+    background: $color-bg-subtle;
+  }
+
+  &__track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s $ease-out-expo;
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

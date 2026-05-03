@@ -1,0 +1,77 @@
+@use "variables" as *;
+
+body {
+  font-family: $font-sans;
+  font-size: 16px;
+  line-height: 1.5;
+  color: $color-text;
+  background: $color-bg-subtle;
+  -webkit-font-smoothing: antialiased;
+}
+
+.display-hero {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-align: center;
+  line-height: 1.1;
+
+  .display-hero__line1 {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    color: #000;
+
+    em {
+      font-family: $font-display;
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+      color: $color-primary;
+    }
+  }
+
+  .display-hero__line2 {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    color: #000;
+
+    .accent {
+      color: $color-primary;
+    }
+  }
+}
+
+.lead {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  text-align: center;
+  max-width: 780px;
+  margin-inline: auto;
+  color: #000;
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: #000;
+
+  .accent {
+    color: $color-primary;
+  }
+}
+
+.section-lead {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  color: #000;
+}
+
+.stat-value {
+  font-weight: 600;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  color: $color-primary;
+}
+
+.text-muted {
+  color: $color-text-muted;
+}

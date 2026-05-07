@@ -62,6 +62,37 @@ function appendProjectGroups(grid, visibleProjects, variant) {
   }
 }
 
+function appendTallOnlyGroup(grid, visibleProjects, variant) {
+  if (!visibleProjects.length) return;
+
+  const tallGroup = document.createElement("div");
+  tallGroup.className = "projects-section__group projects-section__group--tall";
+  visibleProjects.forEach((project) => {
+    tallGroup.insertAdjacentHTML(
+      "beforeend",
+      buildCard({ ...project, cardType: "tall" }, variant),
+    );
+  });
+  grid.appendChild(tallGroup);
+}
+
+function animateNewProjectCards(grid, startIndex) {
+  const cards = grid.querySelectorAll("[data-project-card]");
+  cards.forEach((card, index) => {
+    if (index < startIndex) return;
+    card.classList.add("project-card--load-reveal");
+    card.style.setProperty("--load-reveal-order", String(index - startIndex));
+    card.addEventListener(
+      "animationend",
+      () => {
+        card.classList.remove("project-card--load-reveal");
+        card.style.removeProperty("--load-reveal-order");
+      },
+      { once: true },
+    );
+  });
+}
+
 function renderProjectSection(sectionId, projects, variant) {
   const root = document.getElementById(sectionId);
   if (!root) return;
@@ -71,14 +102,20 @@ function renderProjectSection(sectionId, projects, variant) {
   const moreBtn = root.querySelector("[data-load-more]");
   if (!grid || !countEl || !moreBtn) return;
 
-  const initial = 5;
+  const isTallOnlySection = variant === "graphic" || variant === "fe";
+  const initial = isTallOnlySection ? 6 : 5;
   const step = 6;
   const total = projects.length;
 
-  const render = (visible) => {
+  const render = (visible, animateFromIndex = 0) => {
     grid.innerHTML = "";
     const visibleProjects = projects.slice(0, visible);
-    appendProjectGroups(grid, visibleProjects, variant);
+    if (isTallOnlySection) {
+      appendTallOnlyGroup(grid, visibleProjects, variant);
+    } else {
+      appendProjectGroups(grid, visibleProjects, variant);
+    }
+    animateNewProjectCards(grid, animateFromIndex);
 
     const vis = Math.min(visible, total);
     countEl.textContent = `${String(vis).padStart(2, "0")} / ${String(total).padStart(2, "0")} Projects`;
@@ -89,8 +126,9 @@ function renderProjectSection(sectionId, projects, variant) {
   render(visible);
 
   moreBtn.addEventListener("click", () => {
+    const previousVisible = visible;
     visible = Math.min(total, visible + step);
-    render(visible);
+    render(visible, previousVisible);
   });
 }
 

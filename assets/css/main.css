@@ -533,9 +533,7 @@ body {
 }
 @media (max-width: 767px) {
   .project-card__desc {
-    font-size: 13px;
-    line-height: 20px;
-    max-width: 100%;
+    display: none;
   }
 }
 .project-card:hover {

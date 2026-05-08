@@ -12,7 +12,8 @@ import { initImageLightbox } from "./image-lightbox.js";
 const arrowIcon = `<svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>`;
 
 function buildCard(project, variant) {
-  const tags = project.tags.map((t) => `<span class="project-card__tag">${t}</span>`).join("");
+  const tags = (project.tags || []).map((t) => `<span class="project-card__tag">${t}</span>`).join("");
+  const showMeta = variant !== "graphic";
   const tall = project.cardType === "tall" ? " project-card--tall" : "";
   const ctaLabel = project.ctaLabel || "View Case Study";
   return `
@@ -22,8 +23,8 @@ function buildCard(project, variant) {
   <div class="project-card__content">
     <div>
       <h3 class="project-card__title">${project.title}</h3>
-      <div class="project-card__tags">${tags}</div>
-      <p class="project-card__desc">${project.description}</p>
+      ${showMeta ? `<div class="project-card__tags">${tags}</div>` : ""}
+      ${showMeta ? `<p class="project-card__desc">${project.description || ""}</p>` : ""}
     </div>
     <span class="btn btn--sm btn--outline project-card__btn" aria-hidden="true">
       <span>${ctaLabel}</span>

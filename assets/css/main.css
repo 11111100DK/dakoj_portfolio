@@ -1510,6 +1510,12 @@ body::-webkit-scrollbar {
     object-fit: contain;
   }
 }
+@media (max-width: 999px) {
+  .hero-stats__portrait {
+    aspect-ratio: 1/1;
+    min-height: 0;
+  }
+}
 @media (min-width: 1160px) {
   .hero-stats__portrait {
     max-width: none;
@@ -2000,6 +2006,53 @@ body::-webkit-scrollbar {
 
 .card-hidden {
   display: none !important;
+}
+
+/* Desktop-scaled mode: keep >=1401 layout, shrink for 1000-1400 */
+@media (min-width: 1000px) and (max-width: 1400px) {
+  :root {
+    --desktop-scale: calc(100vw / 1401);
+  }
+
+  body {
+    transform: scale(var(--desktop-scale));
+    transform-origin: top left;
+    width: calc(100% / var(--desktop-scale));
+    min-height: calc(100vh / var(--desktop-scale));
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1400px) {
+  .hero-stats__row-main {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 528px;
+    align-items: stretch;
+  }
+
+  .hero-stats__col-left {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats__portrait {
+    aspect-ratio: 1/1;
+    min-height: 0;
+  }
+
+  .hero-stats__bio {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-stats__card,
+  .hero-stats__connect,
+  .hero-stats__bio,
+  .hero-stats__mini-stat,
+  .hero-stats__tools,
+  .hero-stats__panel--pad,
+  .hero-stats__panel--edu {
+    padding: 20px;
+  }
 }
 
 .design-process__head {

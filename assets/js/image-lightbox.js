@@ -1,5 +1,10 @@
 let isBound = false;
 
+/** Parent already handled by project-detail.js initLightbox (pd-lightbox) */
+function isProjectDetailLightboxImage(img) {
+  return !!img?.closest?.(".pd-image[data-lightbox], .illustration-masonry__item[data-lightbox]");
+}
+
 function createLightbox() {
   const existing = document.querySelector(".image-lightbox");
   if (existing) return existing;
@@ -52,12 +57,14 @@ export function initImageLightbox(targetSelectors = []) {
   document.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target.closest(selector) : null;
     if (!(target instanceof HTMLImageElement)) return;
+    if (isProjectDetailLightboxImage(target)) return;
     open(target.currentSrc || target.src, target.alt);
   });
 
   document.addEventListener("keydown", (event) => {
     const target = event.target instanceof Element ? event.target.closest(selector) : null;
     if (!(target instanceof HTMLImageElement)) return;
+    if (isProjectDetailLightboxImage(target)) return;
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
       open(target.currentSrc || target.src, target.alt);
@@ -74,6 +81,7 @@ export function initImageLightbox(targetSelectors = []) {
 
   document.querySelectorAll(selector).forEach((img) => {
     if (!(img instanceof HTMLImageElement)) return;
+    if (isProjectDetailLightboxImage(img)) return;
     img.setAttribute("tabindex", "0");
     img.setAttribute("role", "button");
     img.classList.add("image-lightbox-target");

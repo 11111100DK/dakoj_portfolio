@@ -72,9 +72,49 @@ function initLightbox() {
   const lightboxImg = lightbox.querySelector(".pd-lightbox__img");
   const closeBtn = lightbox.querySelector(".pd-lightbox__close");
 
+  const masonryRoot = document.querySelector(".illustration-masonry");
+  const galleryImgs = masonryRoot
+    ? Array.from(masonryRoot.querySelectorAll(".illustration-masonry__item[data-lightbox] img")).filter(
+        (el) => el instanceof HTMLImageElement
+      )
+    : [];
+
+  let galleryMode = false;
+  let galleryIndex = 0;
+
+  const navSvgPrev = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const navSvgNext = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  let prevBtn;
+  let nextBtn;
+
+  function setGalleryNavVisible(on) {
+    if (!prevBtn || !nextBtn) return;
+    prevBtn.hidden = !on;
+    nextBtn.hidden = !on;
+  }
+
+  function applyGallerySlide() {
+    const img = galleryImgs[galleryIndex];
+    if (!img) return;
+    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.alt = img.alt || "";
+  }
+
   function open(src, alt) {
+    galleryMode = false;
+    setGalleryNavVisible(false);
     lightboxImg.src = src;
     lightboxImg.alt = alt || "";
+    lightbox.classList.add("is-open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function openGalleryAt(index) {
+    galleryMode = true;
+    galleryIndex = Math.max(0, Math.min(index, galleryImgs.length - 1));
+    applyGallerySlide();
+    setGalleryNavVisible(galleryImgs.length > 1);
     lightbox.classList.add("is-open");
     document.body.style.overflow = "hidden";
   }
@@ -82,9 +122,41 @@ function initLightbox() {
   function close() {
     lightbox.classList.remove("is-open");
     document.body.style.overflow = "";
+    galleryMode = false;
+    setGalleryNavVisible(false);
     setTimeout(() => {
       lightboxImg.src = "";
     }, 350);
+  }
+
+  if (galleryImgs.length > 1) {
+    prevBtn = document.createElement("button");
+    prevBtn.type = "button";
+    prevBtn.className = "pd-lightbox__nav pd-lightbox__prev";
+    prevBtn.setAttribute("aria-label", "Previous image");
+    prevBtn.innerHTML = navSvgPrev;
+
+    nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "pd-lightbox__nav pd-lightbox__next";
+    nextBtn.setAttribute("aria-label", "Next image");
+    nextBtn.innerHTML = navSvgNext;
+
+    lightbox.appendChild(prevBtn);
+    lightbox.appendChild(nextBtn);
+    prevBtn.hidden = true;
+    nextBtn.hidden = true;
+
+    prevBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      galleryIndex = (galleryIndex - 1 + galleryImgs.length) % galleryImgs.length;
+      applyGallerySlide();
+    });
+    nextBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      galleryIndex = (galleryIndex + 1) % galleryImgs.length;
+      applyGallerySlide();
+    });
   }
 
   document.querySelectorAll(".pd-image[data-lightbox]").forEach((wrap) => {
@@ -92,12 +164,32 @@ function initLightbox() {
     if (!img) return;
 
     wrap.addEventListener("click", () => {
-      open(img.src, img.alt);
+      open(img.currentSrc || img.src, img.alt);
     });
     wrap.setAttribute("role", "button");
     wrap.setAttribute("tabindex", "0");
     wrap.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") open(img.src, img.alt);
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open(img.currentSrc || img.src, img.alt);
+      }
+    });
+  });
+
+  galleryImgs.forEach((img, index) => {
+    const wrap = img.closest(".illustration-masonry__item[data-lightbox]");
+    if (!wrap) return;
+
+    wrap.addEventListener("click", () => {
+      openGalleryAt(index);
+    });
+    wrap.setAttribute("role", "button");
+    wrap.setAttribute("tabindex", "0");
+    wrap.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openGalleryAt(index);
+      }
     });
   });
 
@@ -107,7 +199,22 @@ function initLightbox() {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && lightbox.classList.contains("is-open")) close();
+    if (!lightbox.classList.contains("is-open")) return;
+    if (e.key === "Escape") {
+      close();
+      return;
+    }
+    if (galleryMode && galleryImgs.length > 1) {
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        galleryIndex = (galleryIndex - 1 + galleryImgs.length) % galleryImgs.length;
+        applyGallerySlide();
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        galleryIndex = (galleryIndex + 1) % galleryImgs.length;
+        applyGallerySlide();
+      }
+    }
   });
 }
 
@@ -116,6 +223,8 @@ function initLightbox() {
 // =============================================
 
 function initProgressNav() {
+  if (document.querySelector("main.pd-page--graphic")) return;
+
   const nav = document.querySelector(".pd-progress");
   if (!nav) return;
 
@@ -247,6 +356,111 @@ function initCounters() {
 }
 
 // =============================================
+// ILLUSTRATION MASONRY (shortest column — tight vertical packing)
+// =============================================
+
+function debounce(fn, ms) {
+  let t;
+  return (...args) => {
+    window.clearTimeout(t);
+    t = window.setTimeout(() => fn(...args), ms);
+  };
+}
+
+function illustrationMasonryColumns() {
+  const w = window.innerWidth;
+  if (w <= 768) return 2;
+  if (w <= 1100) return 3;
+  return 4;
+}
+
+function illustrationMasonryGap() {
+  const w = window.innerWidth;
+  if (w <= 768) return 12;
+  if (w <= 1100) return 14;
+  return 16;
+}
+
+function layoutIllustrationMasonry() {
+  const root = document.querySelector(".illustration-masonry");
+  if (!root) return;
+
+  const items = Array.from(root.querySelectorAll(".illustration-masonry__item"));
+  if (!items.length) return;
+
+  const n = illustrationMasonryColumns();
+  const gap = illustrationMasonryGap();
+
+  if (n === 1) {
+    root.style.display = "flex";
+    root.style.flexDirection = "column";
+    root.style.gap = `${gap}px`;
+    root.style.height = "";
+    items.forEach((item) => {
+      item.style.position = "relative";
+      item.style.width = "100%";
+      item.style.left = "";
+      item.style.top = "";
+    });
+    return;
+  }
+
+  root.style.display = "block";
+  root.style.flexDirection = "";
+  root.style.gap = "";
+
+  const width = root.clientWidth;
+  const colW = (width - gap * (n - 1)) / n;
+  const heights = new Array(n).fill(0);
+
+  items.forEach((item) => {
+    let minCol = 0;
+    for (let c = 1; c < n; c += 1) {
+      if (heights[c] < heights[minCol]) minCol = c;
+    }
+    const left = minCol * (colW + gap);
+    const top = heights[minCol];
+    item.style.position = "absolute";
+    item.style.boxSizing = "border-box";
+    item.style.width = `${colW}px`;
+    item.style.left = `${left}px`;
+    item.style.top = `${top}px`;
+    heights[minCol] += item.offsetHeight + gap;
+  });
+
+  const totalH = Math.max(...heights, 0);
+  root.style.height = `${Math.max(0, totalH - gap)}px`;
+}
+
+function initIllustrationMasonry() {
+  const root = document.querySelector(".illustration-masonry");
+  if (!root) return;
+
+  const run = () => {
+    layoutIllustrationMasonry();
+  };
+  const onImgChange = debounce(run, 80);
+
+  Array.from(root.querySelectorAll("img")).forEach((img) => {
+    img.addEventListener("load", onImgChange, { passive: true });
+    img.addEventListener("error", onImgChange, { passive: true });
+  });
+
+  requestAnimationFrame(run);
+  requestAnimationFrame(run);
+
+  const onResize = debounce(run, 120);
+  window.addEventListener("resize", onResize, { passive: true });
+  if (typeof ResizeObserver !== "undefined") {
+    const ro = new ResizeObserver(onResize);
+    ro.observe(root);
+  }
+  if (document.fonts?.ready) {
+    document.fonts.ready.then(() => requestAnimationFrame(run));
+  }
+}
+
+// =============================================
 // INIT
 // =============================================
 
@@ -256,4 +470,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initProgressNav();
   initNextProject();
   initCounters();
+  initLightbox();
+  initIllustrationMasonry();
 });

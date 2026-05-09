@@ -98,6 +98,10 @@
   border-radius: $radius-card;
   padding: 40px;
 
+  @media (max-width: 767px) {
+    padding: 20px;
+  }
+
   &__title {
     font-weight: 600;
     font-size: clamp(1.75rem, 3vw, 2.5rem);
@@ -162,5 +166,4 @@
 .form-actions {
   display: flex;
   justify-content: center;
-  margin-top: 16px;
 }

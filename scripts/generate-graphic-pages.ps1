@@ -19,7 +19,8 @@ $projects = @(
   @{ slug = "skyllecta-design"; title = "Skyllecta Design"; img = "Skyllecta.png"; tags = @("Brand", "Visual", "Campaign"); desc = "Skyllecta design explorations: identity touches, marketing graphics, and layout." }
 )
 
-# Masonry gallery (sample paths in scripts/_graphic-gallery-sample.inc.html); swap Illustration folder per project when assets exist
+# Masonry gallery template in _graphic-gallery-sample.inc.html. After changing images, run:
+#   .\scripts\generate-gallery-from-folder.ps1 -All
 $gallerySlugs = @(
   "l7-design", "poster-design", "logo-design", "artwork", "sbb-design", "banner", "qtable-design", "skyllecta-design"
 )
@@ -42,7 +43,8 @@ foreach ($p in $projects) {
   if ($gallerySlugs -contains $p.slug) {
     $tplPath = Join-Path $root "scripts\_graphic-gallery-sample.inc.html"
     $tpl = [System.IO.File]::ReadAllText($tplPath)
-    $galleryBlock = "`n" + $tpl.Replace("__ARIA__", "$titleEsc gallery").TrimEnd()
+    $imgFolder = if ($p.slug -eq "artwork") { "Artwork" } else { "Illustration" }
+    $galleryBlock = "`n" + $tpl.Replace("__ARIA__", "$titleEsc gallery").Replace("../assets/img/Illustration/", "../assets/img/$imgFolder/").TrimEnd()
   }
 
   $content = @"

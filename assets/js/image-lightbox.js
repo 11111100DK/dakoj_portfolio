@@ -1,8 +1,10 @@
 let isBound = false;
 
-/** Parent already handled by project-detail.js initLightbox (pd-lightbox) */
+/** Handled elsewhere: project-detail masonry/pd-image, or card-showcase flip modal */
 function isProjectDetailLightboxImage(img) {
-  return !!img?.closest?.(".pd-image[data-lightbox], .illustration-masonry__item[data-lightbox]");
+  return !!img?.closest?.(
+    ".pd-image[data-lightbox], .illustration-masonry__item[data-lightbox], [data-card-tile]"
+  );
 }
 
 function createLightbox() {

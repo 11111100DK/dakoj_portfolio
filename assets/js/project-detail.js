@@ -44,20 +44,30 @@ function initProjectIntroFallback() {
 // =============================================
 
 function initReveal() {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -60px 0px" }
-  );
+  const rootMargin = "0px 0px -60px 0px";
+  function makeRevealObserver(threshold) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold, rootMargin }
+    );
+    return observer;
+  }
+
+  // Very tall #pd-gallery (many cards/images) never reaches intersectionRatio 0.12,
+  // so a standard threshold would leave the whole gallery at opacity:0.
+  const observerStandard = makeRevealObserver(0.12);
+  const observerGallery = makeRevealObserver(0);
 
   document.querySelectorAll("[data-reveal], [data-reveal-stagger]").forEach((el) => {
-    observer.observe(el);
+    const obs = el.id === "pd-gallery" ? observerGallery : observerStandard;
+    obs.observe(el);
   });
 }
 
@@ -66,7 +76,7 @@ function initReveal() {
 // =============================================
 
 function initLightbox() {
-  const lightbox = document.querySelector(".pd-lightbox");
+  const lightbox = document.querySelector(".pd-lightbox:not(.pd-lightbox--card)");
   if (!lightbox) return;
 
   const lightboxImg = lightbox.querySelector(".pd-lightbox__img");

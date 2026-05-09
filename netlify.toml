@@ -1,0 +1,10 @@
+# Pretty URLs: /projects/slug serves projects/slug.html (internal links omit .html)
+[[redirects]]
+  from = "/projects/:slug"
+  to = "/projects/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/projects/:slug/"
+  to = "/projects/:slug.html"
+  status = 200

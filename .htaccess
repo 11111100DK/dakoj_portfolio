@@ -1,0 +1,5 @@
+# Apache (e.g. XAMPP): extensionless /projects/slug -> projects/slug.html
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^projects/([^/.]+)/?$ projects/$1.html [L]
+</IfModule>

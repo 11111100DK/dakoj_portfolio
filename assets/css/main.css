@@ -3412,7 +3412,7 @@ body:has(> main.pd-page--graphic) .pd-progress {
   }
 }
 
-/* Trading-card showcase: 4×4 decade grid (1+2–5 + 6–9+10), primary border, hover flip */
+/* Trading-card showcase: 4×4 decade bento (1 + 2–5 + 6–9 + 10); tail rows use plain 4-col so odd tiles match small-cell size */
 .card-showcase-section {
   width: 100%;
 }
@@ -3508,7 +3508,8 @@ body:has(> main.pd-page--graphic) .pd-progress {
   right: auto;
   margin: 0;
   padding: 6px 12px;
-  max-width: calc(100% - 20px);
+  width: max-content;
+  max-width: calc(100% - 16px);
   min-width: 0;
   box-sizing: border-box;
   font-family: "Inter", system-ui, sans-serif;
@@ -3519,7 +3520,9 @@ body:has(> main.pd-page--graphic) .pd-progress {
   line-height: 1.35;
   background: #3723e8;
   border-radius: 999px;
-  overflow-wrap: break-word;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   pointer-events: none;
   z-index: 2;
   transform: translate(-50%, 6px);
@@ -3570,14 +3573,17 @@ body:has(> main.pd-page--graphic) .pd-progress {
   min-height: 100%;
 }
 .card-grid-decade--tail {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 168px), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-auto-rows: minmax(0, auto);
 }
 .card-grid-decade--tail .card-tile {
   width: 100%;
   min-width: 0;
+  grid-column: auto;
+  grid-row: auto;
+  justify-self: stretch;
 }
-/* Tablet / mobile: one vertical stack — large tiles full width; each group of 4 small stays 2×2 */
+/* Tablet / mobile: full-width featured 1 & 10; tail stays 4-col like original */
 @media (max-width: 1024px) {
   .card-grid-decade:not(.card-grid-decade--tail) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3623,7 +3629,7 @@ body:has(> main.pd-page--graphic) .pd-progress {
   .card-tile__caption {
     padding: 4px 8px;
     font-size: clamp(8px, 2.6vw, 11px);
-    max-width: calc(100% - 8px);
+    max-width: calc(100% - 12px);
   }
 }
 @media (prefers-reduced-motion: reduce) {

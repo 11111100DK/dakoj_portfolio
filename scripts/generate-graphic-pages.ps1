@@ -43,8 +43,20 @@ foreach ($p in $projects) {
   if ($gallerySlugs -contains $p.slug) {
     $tplPath = Join-Path $root "scripts\_graphic-gallery-sample.inc.html"
     $tpl = [System.IO.File]::ReadAllText($tplPath)
-    $imgFolder = if ($p.slug -eq "artwork") { "Artwork" } else { "Illustration" }
-    $galleryBlock = "`n" + $tpl.Replace("__ARIA__", "$titleEsc gallery").Replace("../assets/img/Illustration/", "../assets/img/$imgFolder/").TrimEnd()
+    $folderName = switch ($p.slug) {
+      "artwork" { "Artwork" }
+      "l7-design" { "L7 Design" }
+      "poster-design" { "Poster Design" }
+      "logo-design" { "Logo Design" }
+      "sbb-design" { "SBB Design" }
+      "banner" { "Banner" }
+      "qtable-design" { "Qtable Design" }
+      "skyllecta-design" { "Skyllecta Design" }
+      default { "Illustration" }
+    }
+    $folderSeg = (($folderName -split '[\\/]' | ForEach-Object { $_.Trim() } | Where-Object { $_ }) | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+    $galleryPrefix = "../assets/img/Graphic/$folderSeg/"
+    $galleryBlock = "`n" + $tpl.Replace("__ARIA__", "$titleEsc gallery").Replace("../assets/img/Illustration/", $galleryPrefix).TrimEnd()
   }
 
   $content = @"

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Regenerate galleries</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; background: #0f0f12; color: #eee; }
+    body { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.5; }
+    h1 { font-size: 1.25rem; font-weight: 700; margin: 0 0 8px; }
+    p.note { color: #9b9baa; font-size: 0.9rem; margin: 0 0 20px; }
+    label { display: block; font-size: 0.85rem; margin-bottom: 6px; color: #c8c8d4; }
+    input[type="password"] {
+      width: 100%; max-width: 420px; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid #333; background: #1a1a22; color: #fff; box-sizing: border-box;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+    button {
+      padding: 10px 16px; border-radius: 10px; border: none; cursor: pointer;
+      font-weight: 600; font-size: 0.95rem;
+    }
+    button.primary { background: #3723e8; color: #fff; }
+    button.secondary { background: #2a2a34; color: #eee; border: 1px solid #444; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    pre {
+      margin-top: 16px; padding: 14px; border-radius: 12px; background: #14141c;
+      border: 1px solid #2a2a34; overflow: auto; max-height: 55vh; font-size: 12px; white-space: pre-wrap; word-break: break-word;
+    }
+    .ok { color: #7dffb3; }
+    .err { color: #ff8a8a; }
+  </style>
+</head>
+<body>
+  <h1>Regenerate HTML từ ảnh</h1>
+  <p class="note">
+    Chỉ hoạt động khi bạn chạy <code>node dev-server.mjs</code> (hoặc <code>npm run dev</code>) trên máy và đã đặt
+    <code>ADMIN_REGEN_TOKEN</code> — cách dễ nhất: tạo file <code>.env</code> ở thư mục gốc repo (xem <code>.env.example</code>).
+    Trang deploy tĩnh không có API này.
+  </p>
+
+  <label for="token">Token (trùng với ADMIN_REGEN_TOKEN)</label>
+  <input id="token" type="password" autocomplete="off" placeholder="Dán token…" />
+
+  <div class="row">
+    <button class="secondary" type="button" id="btn-gallery">Gen gallery</button>
+    <button class="secondary" type="button" id="btn-cards">Gen cards</button>
+    <button class="primary" type="button" id="btn-all">Gen tất cả</button>
+  </div>
+
+  <pre id="out">Chưa chạy.</pre>
+
+  <script>
+    const out = document.getElementById("out");
+    const tokenEl = document.getElementById("token");
+    tokenEl.value = sessionStorage.getItem("adminRegenToken") || "";
+
+    async function run(target) {
+      const token = tokenEl.value.trim();
+      if (!token) {
+        out.textContent = "Nhập token trước.";
+        out.className = "err";
+        return;
+      }
+      sessionStorage.setItem("adminRegenToken", token);
+      out.textContent = "Đang chạy…";
+      out.className = "";
+      for (const b of document.querySelectorAll("button")) b.disabled = true;
+      try {
+        const res = await fetch("/api/admin/regenerate", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: "Bearer " + token,
+          },
+          body: JSON.stringify({ target }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          out.textContent = JSON.stringify(data, null, 2) || res.statusText;
+          out.className = "err";
+        } else {
+          out.textContent = JSON.stringify(data, null, 2);
+          out.className = data.ok ? "ok" : "err";
+        }
+      } catch (e) {
+        out.textContent = String(e);
+        out.className = "err";
+      } finally {
+        for (const b of document.querySelectorAll("button")) b.disabled = false;
+      }
+    }
+
+    document.getElementById("btn-gallery").onclick = () => run("gallery");
+    document.getElementById("btn-cards").onclick = () => run("cards");
+    document.getElementById("btn-all").onclick = () => run("all");
+  </script>
+</body>
+</html>

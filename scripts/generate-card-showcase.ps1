@@ -3,13 +3,15 @@
 # By default includes ALL pairs in the folder (like generate-gallery-from-folder.ps1 for Illustration).
 # Remainder after full decades of 10 uses .card-grid-decade--tail (auto-fill grid).
 #
+# Card assets live under assets/img/Graphic/<series> (see $Batch below).
+#
 #   .\scripts\generate-card-showcase.ps1 -All
-#   .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -Subfolder "Card"
+#   .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -Subfolder "Graphic\Vietnam Card"
 #   .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -MaxPairs 40   # optional cap
 #
 param(
   [string]$HtmlFile = "",
-  [string]$Subfolder = "Card",
+  [string]$Subfolder = "Graphic\Vietnam Card",
   [int]$MaxPairs = 0,
   [int]$SkipPairs = 0,
   [switch]$All,
@@ -21,13 +23,42 @@ function Escape-Html([string]$s) {
   return ($s -replace '&', '&amp;' -replace '<', '&lt;' -replace '>', '&gt;' -replace '"', '&quot;')
 }
 
+# Caption: drop first token before first space ("A5 HAI" -> "HAI"). No space -> unchanged.
+function Get-CardCaptionDisplay([string]$label) {
+  if ($null -eq $label) { return "" }
+  $t = $label.Trim()
+  if ($t.Length -eq 0) { return "" }
+  $i = $t.IndexOf(' ')
+  if ($i -ge 0 -and $i -lt $t.Length - 1) {
+    return $t.Substring($i + 1).TrimStart()
+  }
+  return $t
+}
+
+# Natural sort: a1, a2, … a9, a10 (not a1, a10, a2…)
+function Get-FileNameNaturalSortKey([string]$name) {
+  if ($null -eq $name) { return "" }
+  return [regex]::Replace($name.ToLowerInvariant(), '\d+', { param($m) $m.Value.PadLeft(12, '0') })
+}
+
+function Get-HtmlImgSrcForCardFile {
+  param(
+    [Parameter(Mandatory = $true)][string]$FolderUnderAssetsImg,
+    [Parameter(Mandatory = $true)][string]$FileName
+  )
+  $norm = ($FolderUnderAssetsImg -replace "\\", "/").Trim("/")
+  $folderEnc = ($norm -split "/" | ForEach-Object { [Uri]::EscapeDataString($_) }) -join "/"
+  $fileEnc = [Uri]::EscapeDataString($FileName)
+  return "../assets/img/$folderEnc/$fileEnc"
+}
+
 function Get-CardPairs {
   param([string]$ImgDir)
 
   $extOk = @(".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".avif")
   $files = @(Get-ChildItem -LiteralPath $ImgDir -File -ErrorAction Stop |
     Where-Object { $extOk -contains $_.Extension.ToLowerInvariant() } |
-    Sort-Object { $_.Name.ToLowerInvariant() })
+    Sort-Object { Get-FileNameNaturalSortKey $_.Name })
 
   $used = @{}
   $pairs = New-Object System.Collections.Generic.List[object]
@@ -88,9 +119,10 @@ function Build-DecadeSection {
   $idx = 0
   foreach ($p in $PairSlice) {
     $idx++
-    $srcF = "../assets/img/$Subfolder/$($p.Front)" -replace "\\", "/"
-    $srcB = "../assets/img/$Subfolder/$($p.Back)" -replace "\\", "/"
-    $labelEsc = Escape-Html $p.Label
+    $srcF = Get-HtmlImgSrcForCardFile -FolderUnderAssetsImg $Subfolder -FileName $p.Front
+    $srcB = Get-HtmlImgSrcForCardFile -FolderUnderAssetsImg $Subfolder -FileName $p.Back
+    $displayLabel = Get-CardCaptionDisplay $p.Label
+    $labelEsc = Escape-Html $displayLabel
     $lines.Add(@"
             <article class="card-tile" data-card-tile tabindex="0" role="button" aria-label="View $labelEsc">
               <div class="card-tile__glass">
@@ -201,7 +233,7 @@ function Update-OneHtml {
     $raw,
     '(?s)<!--\s*card-showcase:generated:start\s*-->.*?<!--\s*card-showcase:generated:end\s*-->',
     $wrapped,
-    1
+    [System.Text.RegularExpressions.RegexOptions]::None
   )
 
   if ($raw2 -eq $raw) {
@@ -225,21 +257,23 @@ function Update-OneHtml {
 
 $root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 
+# folder = path under assets/img (Windows backslashes OK)
 $Batch = @(
-  @{ rel = "projects\vietnam-card.html"; skip = 0; aria = "Vietnam card gallery" }
-  @{ rel = "projects\game-card-design.html"; skip = 0; aria = "Game card gallery" }
-  @{ rel = "projects\football-star-card.html"; skip = 0; aria = "Football star card gallery" }
-  @{ rel = "projects\football-legend-card.html"; skip = 0; aria = "Football legend card gallery" }
-  @{ rel = "projects\ambition-football-card.html"; skip = 0; aria = "Ambition football card gallery" }
-  @{ rel = "projects\breakthrough-football-card.html"; skip = 0; aria = "Breakthrough football card gallery" }
-  @{ rel = "projects\vleague-card.html"; skip = 0; aria = "V.League card gallery" }
-  @{ rel = "projects\collectibles-card-design.html"; skip = 0; aria = "Collectibles card gallery" }
+  @{ rel = "projects\world-cup-26-collection.html";   folder = "Graphic\World Cup 26 Collection";   skip = 0; aria = "World Cup 26 Collection gallery" }
+  @{ rel = "projects\vietnam-card.html";              folder = "Graphic\Vietnam Card";                 skip = 0; aria = "Vietnam card gallery" }
+  @{ rel = "projects\game-card-design.html";          folder = "Graphic\Game Card Design";            skip = 0; aria = "Game card gallery" }
+  @{ rel = "projects\football-star-card.html";        folder = "Graphic\Football Star Card";          skip = 0; aria = "Football star card gallery" }
+  @{ rel = "projects\football-legend-card.html";     folder = "Graphic\AllStar";                       skip = 0; aria = "Football legend card gallery" }
+  @{ rel = "projects\ambition-football-card.html";   folder = "Graphic\Ambition Football Card";       skip = 0; aria = "Ambition football card gallery" }
+  @{ rel = "projects\breakthrough-football-card.html"; folder = "Graphic\Breakthrough Football Card";   skip = 0; aria = "Breakthrough football card gallery" }
+  @{ rel = "projects\vleague-card.html";             folder = "Graphic\VLeague Card";                 skip = 0; aria = "V.League card gallery" }
+  @{ rel = "projects\collectibles-card-design.html"; folder = "Graphic\Collectibles Card Design";     skip = 0; aria = "Collectibles card gallery" }
 )
 
 if ($All) {
   foreach ($b in $Batch) {
     $hp = Join-Path $root $b.rel
-    Update-OneHtml -HtmlPath $hp -Subfolder $Subfolder -AriaLabel $b.aria -MaxPairs $MaxPairs -SkipPairs $b.skip
+    Update-OneHtml -HtmlPath $hp -Subfolder $b.folder -AriaLabel $b.aria -MaxPairs $MaxPairs -SkipPairs $b.skip
   }
   exit 0
 }
@@ -248,7 +282,7 @@ if (-not $HtmlFile) {
   Write-Host @'
 Usage:
   .\scripts\generate-card-showcase.ps1 -All
-  .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -Subfolder "Card"
+  .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -Subfolder "Graphic\Vietnam Card"
   .\scripts\generate-card-showcase.ps1 -HtmlFile "projects\vietnam-card.html" -MaxPairs 50 -SkipPairs 0   # cap count
 '@
   exit 1

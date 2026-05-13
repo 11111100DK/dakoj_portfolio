@@ -3,7 +3,7 @@
 # Trading-card pages (paired front/back): .\scripts\generate-card-showcase.ps1 -All
 #
 # One page:
-#   .\scripts\generate-gallery-from-folder.ps1 -HtmlFile "projects\l7-design.html" -Subfolder "Illustration" -AriaLabel "L7 Design gallery"
+#   .\scripts\generate-gallery-from-folder.ps1 -HtmlFile "projects\l7-design.html" -Subfolder "Graphic\L7 Design" -AriaLabel "L7 Design gallery"
 #
 # Every entry in $Batch (edit folder per project when assets exist):
 #   .\scripts\generate-gallery-from-folder.ps1 -All
@@ -21,6 +21,23 @@ function Escape-HtmlAttr([string]$s) {
   return $s.Replace("&", "&amp;").Replace('"', "&quot;")
 }
 
+# Natural sort: a1, a2, … a9, a10 (not a1, a10, a2…)
+function Get-FileNameNaturalSortKey([string]$name) {
+  if ($null -eq $name) { return "" }
+  return [regex]::Replace($name.ToLowerInvariant(), '\d+', { param($m) $m.Value.PadLeft(12, '0') })
+}
+
+function Get-HtmlImgSrcForAssetFile {
+  param(
+    [Parameter(Mandatory = $true)][string]$FolderUnderAssetsImg,
+    [Parameter(Mandatory = $true)][string]$FileName
+  )
+  $norm = ($FolderUnderAssetsImg -replace "\\", "/").Trim("/")
+  $folderEnc = ($norm -split "/" | ForEach-Object { [Uri]::EscapeDataString($_) }) -join "/"
+  $fileEnc = [Uri]::EscapeDataString($FileName)
+  return "../assets/img/$folderEnc/$fileEnc"
+}
+
 function Build-GallerySection {
   param(
     [string]$Subfolder,
@@ -31,10 +48,10 @@ function Build-GallerySection {
   $ext = @(".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".avif")
   $files = @(Get-ChildItem -LiteralPath $ImgDir -File -ErrorAction Stop |
     Where-Object { $ext -contains $_.Extension.ToLowerInvariant() } |
-    Sort-Object Name)
+    Sort-Object { Get-FileNameNaturalSortKey $_.Name })
 
   $itemLines = foreach ($f in $files) {
-    $src = "../assets/img/$Subfolder/$($f.Name)" -replace "\\", "/"
+    $src = Get-HtmlImgSrcForAssetFile -FolderUnderAssetsImg $Subfolder -FileName $f.Name
     "            <div class=`"illustration-masonry__item`" data-lightbox><img src=`"$src`" alt=`"`" loading=`"lazy`" decoding=`"async`" /></div>"
   }
 
@@ -87,7 +104,7 @@ function Update-HtmlGallery {
       $raw,
       '(?s)<!--\s*gallery:generated:start\s*-->.*?<!--\s*gallery:generated:end\s*-->',
       $wrapped,
-      1
+      [System.Text.RegularExpressions.RegexOptions]::None
     )
   }
   elseif ($raw -match 'id="pd-gallery"') {
@@ -117,16 +134,17 @@ function Update-HtmlGallery {
 
 $root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 
+# folder = path under assets/img (Windows backslashes OK), e.g. Graphic\L7 Design
 $Batch = @(
-  @{ rel = "projects\illustration.html"; folder = "Illustration"; aria = "Illustration gallery" }
-  @{ rel = "projects\l7-design.html"; folder = "Illustration"; aria = "L7 Design gallery" }
-  @{ rel = "projects\poster-design.html"; folder = "Illustration"; aria = "Poster Design gallery" }
-  @{ rel = "projects\logo-design.html"; folder = "Illustration"; aria = "Logo Design gallery" }
-  @{ rel = "projects\artwork.html"; folder = "Artwork"; aria = "Artwork gallery" }
-  @{ rel = "projects\sbb-design.html"; folder = "Illustration"; aria = "SBB Design gallery" }
-  @{ rel = "projects\banner.html"; folder = "Illustration"; aria = "Banner gallery" }
-  @{ rel = "projects\qtable-design.html"; folder = "Illustration"; aria = "Qtable Design gallery" }
-  @{ rel = "projects\skyllecta-design.html"; folder = "Illustration"; aria = "Skyllecta Design gallery" }
+  @{ rel = "projects\illustration.html";     folder = "Graphic\Illustration";     aria = "Illustration gallery" }
+  @{ rel = "projects\l7-design.html";       folder = "Graphic\L7 Design";       aria = "L7 Design gallery" }
+  @{ rel = "projects\poster-design.html";    folder = "Graphic\Poster Design";    aria = "Poster Design gallery" }
+  @{ rel = "projects\logo-design.html";      folder = "Graphic\Logo Design";      aria = "Logo Design gallery" }
+  @{ rel = "projects\artwork.html";          folder = "Graphic\Artwork";         aria = "Artwork gallery" }
+  @{ rel = "projects\sbb-design.html";       folder = "Graphic\SBB Design";       aria = "SBB Design gallery" }
+  @{ rel = "projects\banner.html";           folder = "Graphic\Banner";           aria = "Banner gallery" }
+  @{ rel = "projects\qtable-design.html";    folder = "Graphic\Qtable Design";    aria = "Qtable Design gallery" }
+  @{ rel = "projects\skyllecta-design.html"; folder = "Graphic\Skyllecta Design"; aria = "Skyllecta Design gallery" }
 )
 
 if ($All) {
@@ -143,7 +161,7 @@ Usage:
   .\scripts\generate-gallery-from-folder.ps1 -HtmlFile "projects\l7-design.html" -Subfolder "Illustration" -AriaLabel "L7 Design gallery"
   .\scripts\generate-gallery-from-folder.ps1 -All
 
-Edit $Batch in this script to point each page at its own folder under assets/img/.
+Edit $Batch in this script to point each page at its own folder under assets/img/ (Graphic\…).
 '@
   exit 1
 }

@@ -75,7 +75,11 @@ export function initImageLightbox(targetSelectors = []) {
 
   closeBtn.addEventListener("click", close);
   lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) close();
+    if (!lightbox.classList.contains("is-open")) return;
+    const t = event.target;
+    if (!(t instanceof Element)) return;
+    if (t.closest("button, .image-lightbox__img")) return;
+    close();
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && lightbox.classList.contains("is-open")) close();

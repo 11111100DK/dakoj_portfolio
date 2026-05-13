@@ -101,7 +101,11 @@
 
   closeBtn.addEventListener("click", closeModal);
   lb.addEventListener("click", (e) => {
-    if (e.target === lb) closeModal();
+    if (!lb.classList.contains("is-open")) return;
+    const t = e.target;
+    if (!(t instanceof Element)) return;
+    if (t.closest("button, .pd-lightbox__img, .pd-lightbox__cardflip")) return;
+    closeModal();
   });
 
   document.addEventListener("keydown", (e) => {

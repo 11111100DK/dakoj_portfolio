@@ -205,7 +205,13 @@ function initLightbox() {
 
   closeBtn?.addEventListener("click", close);
   lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) close();
+    if (!lightbox.classList.contains("is-open")) return;
+    const t = e.target;
+    if (!(t instanceof Element)) return;
+    // Clicks on full-width .pd-lightbox__cardflip-wrap (dark beside image) must close;
+    // e.target === lightbox alone misses those. Keep modal open for img, nav, flip area.
+    if (t.closest("button, .pd-lightbox__img, .pd-lightbox__cardflip")) return;
+    close();
   });
 
   document.addEventListener("keydown", (e) => {

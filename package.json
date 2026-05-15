@@ -1,9 +1,16 @@
 {
   "name": "portfolio-2026",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "node dev-server.mjs",
     "start": "node dev-server.mjs",
-    "dev:py": "python dev-server.py"
+    "dev:py": "python dev-server.py",
+    "cms:seed": "node scripts/seed-cms.mjs",
+    "cms:sync": "node scripts/sync-projects-data.mjs",
+    "cms:migrate-home": "node scripts/migrate-cms-home.mjs",
+    "cms:migrate-ui-ux-detail": "node scripts/migrate-cms-ui-ux-detail.mjs",
+    "cms:migrate-graphic-detail": "node scripts/migrate-cms-graphic-detail.mjs",
+    "cms:gen-ui-ux": "node scripts/generate-ui-ux-case-studies.mjs"
   }
 }

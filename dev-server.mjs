@@ -11,6 +11,21 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawn } from "node:child_process";
+import {
+  readCms,
+  writeCms,
+  syncProjectsDataFile,
+  syncUiUxCaseStudyPages,
+  syncGraphicProjectPages,
+  UPLOAD_DIR,
+  CMS_PATH,
+} from "./scripts/cms-lib.mjs";
+import {
+  listGraphicFolders,
+  buildGraphicPageHtml,
+  writeGraphicPage,
+  ensureGraphicDetail,
+} from "./scripts/graphic-detail-lib.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
@@ -66,13 +81,202 @@ function safeJoin(root, rel) {
   return p;
 }
 
-function readBody(req) {
+function readBodyBuffer(req, limit = 12 * 1024 * 1024) {
   return new Promise((resolve, reject) => {
     const chunks = [];
-    req.on("data", (c) => chunks.push(c));
-    req.on("end", () => resolve(Buffer.concat(chunks).toString("utf8")));
+    let size = 0;
+    req.on("data", (c) => {
+      size += c.length;
+      if (size > limit) {
+        reject(new Error("Body too large"));
+        req.destroy();
+        return;
+      }
+      chunks.push(c);
+    });
+    req.on("end", () => resolve(Buffer.concat(chunks)));
     req.on("error", reject);
   });
+}
+
+function readBody(req) {
+  return readBodyBuffer(req).then((b) => b.toString("utf8"));
+}
+
+function checkAdminAuth(req, payload = {}) {
+  if (!ADMIN_REGEN_TOKEN) return { ok: false, status: 503, error: "Server chưa bật admin API (đặt ADMIN_REGEN_TOKEN)" };
+  const authHeader = (req.headers.authorization || "").trim();
+  const bearer = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
+  const token = bearer || String(payload.token || "").trim();
+  if (token !== ADMIN_REGEN_TOKEN) return { ok: false, status: 401, error: "Sai token" };
+  return { ok: true };
+}
+
+function parseMultipart(buffer, boundary) {
+  const parts = [];
+  const delim = Buffer.from(`--${boundary}`);
+  let start = buffer.indexOf(delim) + delim.length;
+  if (buffer[start] === 13) start += 2;
+  else if (buffer[start] === 10) start += 1;
+
+  while (start < buffer.length) {
+    const next = buffer.indexOf(delim, start);
+    if (next === -1) break;
+    const chunk = buffer.subarray(start, next);
+    const headerEnd = chunk.indexOf("\r\n\r\n");
+    if (headerEnd === -1) break;
+    const headerText = chunk.subarray(0, headerEnd).toString("utf8");
+    const body = chunk.subarray(headerEnd + 4, chunk.length - 2);
+    const nameMatch = headerText.match(/name="([^"]+)"/);
+    const fileMatch = headerText.match(/filename="([^"]+)"/);
+    const typeMatch = headerText.match(/Content-Type:\s*([^\r\n]+)/i);
+    parts.push({
+      name: nameMatch?.[1] || "",
+      filename: fileMatch?.[1] || "",
+      contentType: typeMatch?.[1] || "application/octet-stream",
+      body,
+    });
+    start = next + delim.length;
+    if (buffer[start] === 45) break;
+    if (buffer[start] === 13) start += 2;
+    else if (buffer[start] === 10) start += 1;
+  }
+  return parts;
+}
+
+async function handleAdminCmsGet(req, res) {
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  const auth = checkAdminAuth(req);
+  if (!auth.ok) {
+    res.writeHead(auth.status);
+    return res.end(JSON.stringify({ ok: false, error: auth.error }));
+  }
+  if (!fs.existsSync(CMS_PATH)) {
+    res.writeHead(404);
+    return res.end(JSON.stringify({ ok: false, error: "Chưa có data/cms.json — chạy node scripts/seed-cms.mjs" }));
+  }
+  res.writeHead(200);
+  return res.end(JSON.stringify({ ok: true, data: readCms() }));
+}
+
+async function handleAdminCmsPut(req, res) {
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  let body = "";
+  try {
+    body = await readBody(req);
+  } catch {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Bad body" }));
+  }
+  let payload = {};
+  try {
+    payload = body ? JSON.parse(body) : {};
+  } catch {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "JSON không hợp lệ" }));
+  }
+  const auth = checkAdminAuth(req, payload);
+  if (!auth.ok) {
+    res.writeHead(auth.status);
+    return res.end(JSON.stringify({ ok: false, error: auth.error }));
+  }
+  if (!payload.data || typeof payload.data !== "object") {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Thiếu trường data" }));
+  }
+  try {
+    writeCms(payload.data);
+    if (payload.syncProjects !== false) syncProjectsDataFile(payload.data);
+    let uiUxPages = null;
+    let graphicPages = null;
+    if (payload.regenerateUiUx !== false) {
+      try {
+        uiUxPages = await syncUiUxCaseStudyPages(payload.data, {
+          slug: payload.uiUxSlug || null,
+        });
+      } catch (e) {
+        res.writeHead(500);
+        return res.end(
+          JSON.stringify({
+            ok: false,
+            error: `Lưu cms OK nhưng gen UI/UX pages lỗi: ${e.message || e}`,
+          })
+        );
+      }
+    }
+    if (payload.regenerateGraphic !== false) {
+      try {
+        graphicPages = await syncGraphicProjectPages(payload.data, {
+          slug: payload.graphicSlug || null,
+        });
+      } catch (e) {
+        res.writeHead(500);
+        return res.end(
+          JSON.stringify({
+            ok: false,
+            error: `Lưu cms OK nhưng gen Graphic pages lỗi: ${e.message || e}`,
+          })
+        );
+      }
+    }
+    res.writeHead(200);
+    return res.end(
+      JSON.stringify({
+        ok: true,
+        updatedAt: payload.data.updatedAt,
+        uiUxPagesWritten: uiUxPages?.written?.length ?? 0,
+        graphicPagesWritten: graphicPages?.written?.length ?? 0,
+      })
+    );
+  } catch (e) {
+    res.writeHead(500);
+    return res.end(JSON.stringify({ ok: false, error: String(e.message || e) }));
+  }
+}
+
+async function handleAdminUpload(req, res) {
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  const auth = checkAdminAuth(req);
+  if (!auth.ok) {
+    res.writeHead(auth.status);
+    return res.end(JSON.stringify({ ok: false, error: auth.error }));
+  }
+  const ctype = req.headers["content-type"] || "";
+  if (!ctype.startsWith("multipart/form-data")) {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Content-Type phải là multipart/form-data" }));
+  }
+  const boundaryMatch = ctype.match(/boundary=(.+)$/i);
+  if (!boundaryMatch) {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Thiếu boundary" }));
+  }
+  let buffer;
+  try {
+    buffer = await readBodyBuffer(req);
+  } catch {
+    res.writeHead(413);
+    return res.end(JSON.stringify({ ok: false, error: "File quá lớn (max 12MB)" }));
+  }
+  const parts = parseMultipart(buffer, boundaryMatch[1]);
+  const filePart = parts.find((p) => p.filename);
+  if (!filePart) {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Không có file" }));
+  }
+  const ext = path.extname(filePart.filename).toLowerCase();
+  const allowed = new Set([".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"]);
+  if (!allowed.has(ext)) {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Định dạng không hỗ trợ" }));
+  }
+  fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+  const safeName = `${Date.now()}-${filePart.filename.replace(/[^a-zA-Z0-9._-]/g, "_")}`;
+  const diskPath = path.join(UPLOAD_DIR, safeName);
+  fs.writeFileSync(diskPath, filePart.body);
+  const publicPath = `assets/img/cms/${safeName}`.replace(/\\/g, "/");
+  res.writeHead(200);
+  return res.end(JSON.stringify({ ok: true, path: publicPath }));
 }
 
 function truncate(s) {
@@ -186,6 +390,50 @@ async function handleAdminRegenerate(req, res) {
   return res.end(JSON.stringify({ ok, steps: combined }));
 }
 
+async function handleAdminGenerateGraphicPage(req, res) {
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  let body = "";
+  try {
+    body = await readBody(req);
+  } catch {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Bad body" }));
+  }
+  let payload = {};
+  try {
+    payload = body ? JSON.parse(body) : {};
+  } catch {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "JSON không hợp lệ" }));
+  }
+  const auth = checkAdminAuth(req, payload);
+  if (!auth.ok) {
+    res.writeHead(auth.status);
+    return res.end(JSON.stringify({ ok: false, error: auth.error }));
+  }
+
+  let card = payload.card;
+  if (!card?.slug && payload.slug && payload.data?.projects?.graphic) {
+    card = payload.data.projects.graphic.find((p) => p.slug === payload.slug);
+  }
+  if (!card?.slug) {
+    res.writeHead(400);
+    return res.end(JSON.stringify({ ok: false, error: "Thiếu slug / card" }));
+  }
+
+  try {
+    const detail = ensureGraphicDetail(card);
+    card.detail = detail;
+    const html = buildGraphicPageHtml(card, detail, ROOT);
+    const out = writeGraphicPage(ROOT, card.slug, html);
+    res.writeHead(200);
+    return res.end(JSON.stringify({ ok: true, path: out.replace(/\\/g, "/"), layout: detail.layout }));
+  } catch (e) {
+    res.writeHead(500);
+    return res.end(JSON.stringify({ ok: false, error: String(e.message || e) }));
+  }
+}
+
 const server = http.createServer(async (req, res) => {
   if (!req.url) {
     res.writeHead(400);
@@ -196,6 +444,33 @@ const server = http.createServer(async (req, res) => {
 
   if (pathname === "/api/admin/regenerate" && req.method === "POST") {
     return handleAdminRegenerate(req, res);
+  }
+
+  if (pathname === "/api/admin/cms" && req.method === "GET") {
+    return handleAdminCmsGet(req, res);
+  }
+
+  if (pathname === "/api/admin/cms" && req.method === "PUT") {
+    return handleAdminCmsPut(req, res);
+  }
+
+  if (pathname === "/api/admin/upload" && req.method === "POST") {
+    return handleAdminUpload(req, res);
+  }
+
+  if (pathname === "/api/admin/graphic-folders" && req.method === "GET") {
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    const auth = checkAdminAuth(req);
+    if (!auth.ok) {
+      res.writeHead(auth.status);
+      return res.end(JSON.stringify({ ok: false, error: auth.error }));
+    }
+    res.writeHead(200);
+    return res.end(JSON.stringify({ ok: true, folders: listGraphicFolders(ROOT) }));
+  }
+
+  if (pathname === "/api/admin/generate-graphic-page" && req.method === "POST") {
+    return handleAdminGenerateGraphicPage(req, res);
   }
 
   if (pathname.includes("..")) {
@@ -249,8 +524,9 @@ server.listen(PORT, () => {
   console.log(`Portfolio dev: http://localhost:${PORT}`);
   console.log("Pretty URLs: /projects/l7-design (redirects away from .html)");
   if (ADMIN_REGEN_TOKEN) {
-    console.log(`Admin regen UI: http://localhost:${PORT}/admin/regenerate.html`);
+    console.log(`Admin CMS: http://localhost:${PORT}/admin/`);
+    console.log(`Admin regen: http://localhost:${PORT}/admin/regenerate.html`);
   } else {
-    console.warn("Admin regen API: tắt (đặt ADMIN_REGEN_TOKEN để bật /admin/regenerate.html)");
+    console.warn("Admin API: tắt (đặt ADMIN_REGEN_TOKEN trong .env để bật /admin/)");
   }
 });

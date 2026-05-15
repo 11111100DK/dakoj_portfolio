@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Portfolio CMS</title>
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div>
+      <h1>Portfolio CMS</h1>
+      <p class="admin-header__note">Chỉ hoạt động với <code>npm run dev</code> và <code>ADMIN_REGEN_TOKEN</code> trong <code>.env</code></p>
+    </div>
+    <div class="admin-header__actions">
+      <label class="sr-only" for="token">Token</label>
+      <input id="token" type="password" placeholder="ADMIN_REGEN_TOKEN" autocomplete="off" />
+      <button type="button" id="btn-load" class="btn btn--ghost">Tải dữ liệu</button>
+      <button type="button" id="btn-save" class="btn btn--primary">Lưu</button>
+    </div>
+  </header>
+
+  <nav class="admin-tabs" role="tablist">
+    <button type="button" class="admin-tabs__btn is-active" data-tab="home" role="tab">Trang chủ</button>
+    <button type="button" class="admin-tabs__btn" data-tab="projects-ui" role="tab">UI/UX</button>
+    <button type="button" class="admin-tabs__btn" data-tab="projects-graphic" role="tab">Graphic</button>
+    <button type="button" class="admin-tabs__btn" data-tab="projects-fe" role="tab">Frontend</button>
+    <a class="admin-tabs__link" href="regenerate.html">Regen HTML</a>
+  </nav>
+
+  <main class="admin-main">
+    <p id="status" class="admin-status" role="status"></p>
+
+    <section id="panel-home" class="admin-panel is-active" data-panel="home"></section>
+    <section id="panel-projects-ui" class="admin-panel" data-panel="projects-ui"></section>
+    <section id="panel-projects-graphic" class="admin-panel" data-panel="projects-graphic"></section>
+    <section id="panel-projects-fe" class="admin-panel" data-panel="projects-fe"></section>
+  </main>
+
+  <dialog id="detail-dialog" class="admin-dialog admin-dialog--wide">
+    <form id="detail-form" method="dialog">
+      <h2 id="detail-dialog-title">Chi tiết case study</h2>
+      <input type="hidden" name="slug" />
+      <div id="detail-form-body" class="detail-form-body"></div>
+      <div class="admin-dialog__actions">
+        <button type="button" class="btn btn--ghost" id="detail-cancel">Hủy</button>
+        <button type="submit" class="btn btn--primary">Áp dụng chi tiết</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="project-dialog" class="admin-dialog">
+    <form id="project-form" method="dialog">
+      <h2 id="project-dialog-title">Chỉnh sửa project</h2>
+      <input type="hidden" name="listKey" />
+      <input type="hidden" name="index" />
+      <label>Slug <input name="slug" required pattern="[a-z0-9-]+" /></label>
+      <label>Tiêu đề <input name="title" required /></label>
+      <label>Mô tả <textarea name="description" rows="3"></textarea></label>
+      <label>Tags (phẩy) <input name="tags" placeholder="UX, Mobile" /></label>
+      <label class="field-row">
+        Ảnh
+        <input name="image" required />
+        <button type="button" class="btn btn--ghost btn-upload" data-target="image">Upload</button>
+      </label>
+      <label>Link <input name="href" placeholder="projects/slug.html hoặc https://..." required /></label>
+      <label>Nhãn CTA <input name="ctaLabel" placeholder="View Case Study" /></label>
+      <label class="field-check"><input type="checkbox" name="visible" checked /> Hiển thị</label>
+      <label>Thứ tự <input name="order" type="number" min="0" step="1" /></label>
+      <div class="admin-dialog__actions">
+        <button type="button" class="btn btn--ghost" id="project-cancel">Hủy</button>
+        <button type="submit" class="btn btn--primary">Áp dụng</button>
+      </div>
+    </form>
+  </dialog>
+
+  <input type="file" id="file-input" accept="image/*" hidden />
+
+  <script type="module" src="/admin/admin.js"></script>
+</body>
+</html>

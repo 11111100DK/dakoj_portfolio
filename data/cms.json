@@ -1,0 +1,5002 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-15T15:35:36.274Z",
+  "home": {
+    "hero": {
+      "introLine1": "Xin chào, I'm da'Koj",
+      "introLine2": "Welcome to My Portfolio!!!",
+      "introLead": "Hello, I'm Product Designer. I design scalable digital experiences — from feature strategy and user flows to UI systems and AI-assisted front-end.",
+      "portrait": "",
+      "portraitAlt": "Portrait",
+      "introLine1Html": "Xin chào, <em>I'm da'Koj</em>",
+      "introLine2Html": "Welcome to <span class=\"accent\">My Portfolio!!!</span>",
+      "ctaPrimary": {
+        "label": "View My Project",
+        "href": "#projects-ui"
+      },
+      "ctaSecondary": {
+        "label": "View My Work",
+        "href": "#how-design"
+      }
+    },
+    "stats": [
+      {
+        "value": 2,
+        "suffix": "+",
+        "labelHtml": "Years in <strong>Product Design</strong>"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "labelHtml": "<strong>Projects &amp; Products</strong>"
+      }
+    ],
+    "social": [
+      {
+        "label": "Email",
+        "href": "https://mail.google.com/",
+        "icon": "gmail"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com",
+        "icon": "linkedin"
+      },
+      {
+        "label": "Viber",
+        "href": "#",
+        "icon": "viber"
+      },
+      {
+        "label": "Zalo",
+        "href": "#",
+        "icon": "zalo"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com",
+        "icon": "github"
+      },
+      {
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      }
+    ],
+    "connect": {
+      "headline1": "Let's",
+      "headline2": "Connect Me"
+    },
+    "bio": {
+      "titleLine1": "Hello everyone,",
+      "titleLine2": "My name is Lê Nguyễn Đăng Khôi",
+      "chips": [
+        "2002",
+        "Ho Chi Minh City",
+        "Viet Nam"
+      ],
+      "text": "I'm a Product Designer with a background in UI/UX, Graphic Design, and Front-end Development. I focus on turning ideas into real digital products — from research and user flows to scalable UI systems and implementation."
+    },
+    "skills": [
+      "UX Research",
+      "Interaction Design",
+      "Wireframing & Prototyping",
+      "Responsive Design",
+      "User Flows",
+      "Design Systems",
+      "UI Consistency",
+      "Component Thinking",
+      "Branding",
+      "Typography & Colors",
+      "Illustration & Icons",
+      "HTML / CSS / SCSS",
+      "JavaScript",
+      "Front-end Collaboration"
+    ],
+    "education": [
+      {
+        "badge": "Graduated",
+        "school": "Sai Gon University",
+        "sub": "Information Technology",
+        "dates": "2020-2024"
+      },
+      {
+        "badge": "Completed",
+        "school": "Keyframe",
+        "sub": "Graphic Design Course",
+        "dates": "2025"
+      }
+    ],
+    "experiences": [
+      {
+        "role": "Product Designer",
+        "org": "ADNS – Blue Coral Team",
+        "dates": "May 2024 – April 2026",
+        "body": "I'm a UI/UX Designer passionate about crafting intuitive and engaging digital experiences. With a background in Graphic Design and Front-End Development, I bridge aesthetics with functionality to create seamless user interactions."
+      },
+      {
+        "role": "Freelance Designer",
+        "org": "",
+        "dates": "August 2020 – Present",
+        "body": "I started working as a freelance graphic designer in August 2020. I have worked on a variety of projects including logos, posters, business cards, and social media graphics."
+      }
+    ],
+    "quote": "Happiness is doing what you love, and success is loving what you do.",
+    "projectSections": {
+      "ui": {
+        "titleHtml": "<span class=\"accent\">Projects</span><br> — Selected Work",
+        "lead": "A selection of products I've designed — focusing on usability, scalability, and real-world impact."
+      },
+      "graphic": {
+        "titleHtml": "<span class=\"accent\">Graphic</span><br> &amp; Visual Work",
+        "lead": "A collection of visual and graphic design projects — exploring branding, composition, and creative direction.",
+        "bg": "#fafafa"
+      },
+      "fe": {
+        "titleHtml": "<span class=\"accent\">Development</span><br> Projects",
+        "lead": "Front-end builds and implementation work — from static sites to dashboard UI."
+      }
+    },
+    "process": {
+      "titleHtml": "How <span class=\"accent\">I Design</span>",
+      "lead": "My approach focuses on solving real problems through structured thinking and scalable design. From understanding user needs to delivering production-ready UI, I work across the entire product lifecycle.",
+      "steps": [
+        {
+          "title": "Research & Analysis",
+          "body": "Understanding the problem, user needs, and business goals through research and analysis.",
+          "image": ""
+        },
+        {
+          "title": "User Flow & Structure",
+          "body": "Mapping journeys, IA, and edge cases before pixels so engineering can estimate with confidence.",
+          "image": ""
+        },
+        {
+          "title": "Wireframe & Exploration",
+          "body": "Rapid sketches and low-fi flows to align stakeholders and test assumptions early.",
+          "image": ""
+        },
+        {
+          "title": "UI & Design System",
+          "body": "Visual language, tokens, and components that scale across platforms and handoff cleanly.",
+          "image": ""
+        },
+        {
+          "title": "AI-assisted Development",
+          "body": "Partnering with engineering using modern tooling to ship accessible, production-grade UI faster.",
+          "image": ""
+        },
+        {
+          "title": "Testing & Refinement",
+          "body": "Usability validation, analytics readouts, and polish until the experience feels inevitable.",
+          "image": ""
+        }
+      ]
+    },
+    "designSystem": {
+      "titleHtml": "<span class=\"accent\">Design System</span> <br> &amp; UI Kit Library",
+      "lead": "I build scalable design systems to ensure consistency, efficiency, and flexibility across products.",
+      "slides": [
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        }
+      ]
+    },
+    "productShowcase": {
+      "titleHtml": "<span class=\"accent\">Products</span>",
+      "lead": "I build scalable design systems to ensure consistency, efficiency, and flexibility across products.",
+      "images": [
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        }
+      ]
+    },
+    "contact": {
+      "titleHtml": "Let's <span class=\"accent\">Build</span><br />Something <span class=\"accent\">Together</span>",
+      "lead": "I'm always open to discussing new opportunities, collaborations, or product ideas. Whether you're building a product or improving an existing one — let's connect.",
+      "location": "Ho Chi Minh City, Vietnam",
+      "phone": "+84 775 120 913",
+      "phoneHref": "tel:+84775120913",
+      "email": "lndangkhoi1008@gmail.com",
+      "emailHref": "mailto:lndangkhoi1008@gmail.com",
+      "socialTitle": "Follow me on social"
+    }
+  },
+  "projects": {
+    "uiUx": [
+      {
+        "id": "connectortag",
+        "slug": "connectortag",
+        "title": "Connector Tag",
+        "description": "A social app that connects users through a smart tag-based matching system.",
+        "tags": [
+          "Social",
+          "Matching",
+          "UX"
+        ],
+        "image": "assets/img/Project/ConnectorTag.png",
+        "href": "projects/connectortag.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "qtablepos",
+        "slug": "qtablepos",
+        "title": "QTable POS",
+        "description": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
+        "tags": [
+          "POS",
+          "Mobile",
+          "SMB"
+        ],
+        "image": "assets/img/Project/QTablePOS.png",
+        "href": "projects/qtablepos.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 1,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/QTablePOS.png",
+                "alt": "QTable POS — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "QTable POS is a mobile point-of-sale system for small restaurants and cafes: fast checkout, simple order management, and clear daily sales reporting.",
+              "The product focuses on speed at the counter with fewer taps per order and a dashboard owners can read in seconds."
+            ],
+            "platform": "Mobile App",
+            "industry": "Retail / SMB",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we give small shops a POS that is fast to learn and fast at the register?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "QTable POS feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "QTable POS site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "QTable POS user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "QTable POS wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "QTable POS UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "QTable POS UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "QTable POS UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "QTable POS design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "QTable POS live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "netiq",
+            "title": "NetIQ"
+          }
+        }
+      },
+      {
+        "id": "netiq",
+        "slug": "netiq",
+        "title": "NetIQ",
+        "description": "A corporate website showcasing NetIQ's technology services and solutions.",
+        "tags": [
+          "Website",
+          "Corporate",
+          "UI"
+        ],
+        "image": "assets/img/Project/NetIQ.png",
+        "href": "projects/netiq.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 2,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/NetIQ.png",
+                "alt": "NetIQ — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "NetIQ needed a corporate site that communicates complex technology services with clarity and credibility.",
+              "The redesign prioritizes scannable service architecture, proof points, and clear paths to contact."
+            ],
+            "platform": "Marketing Website",
+            "industry": "Technology / B2B",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make enterprise services feel approachable without losing technical credibility?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "NetIQ feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "NetIQ site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "NetIQ user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "NetIQ wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "NetIQ UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "NetIQ UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "NetIQ UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "NetIQ design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A corporate website showcasing NetIQ's technology services and solutions.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "NetIQ live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "truemotocareapp",
+            "title": "True Moto Care App"
+          }
+        }
+      },
+      {
+        "id": "truemotocareapp",
+        "slug": "truemotocareapp",
+        "title": "True Moto Care App",
+        "description": "A mobile app for booking services and purchasing products for motorcycle care.",
+        "tags": [
+          "Mobile",
+          "Booking",
+          "E-commerce"
+        ],
+        "image": "assets/img/Project/TrueMotoCareApp.png",
+        "href": "projects/truemotocareapp.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 3,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/TrueMotoCareApp.png",
+                "alt": "True Moto Care App — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "True Moto Care App connects riders with maintenance booking, service history, and parts shopping in one mobile experience.",
+              "The design balances transactional flows with trust signals such as reviews and transparent service scope."
+            ],
+            "platform": "iOS and Android",
+            "industry": "Automotive / Services",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make motorcycle maintenance as easy as ordering food delivery?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "True Moto Care App feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "True Moto Care App site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "True Moto Care App user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "True Moto Care App wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "True Moto Care App UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "True Moto Care App UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "True Moto Care App UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "True Moto Care App design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A mobile app for booking services and purchasing products for motorcycle care.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "True Moto Care App live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "weddi",
+            "title": "Weddi"
+          }
+        }
+      },
+      {
+        "id": "weddi",
+        "slug": "weddi",
+        "title": "Weddi",
+        "description": "A wedding website platform with built-in content and guest management system.",
+        "tags": [
+          "Web App",
+          "Wedding",
+          "CMS"
+        ],
+        "image": "assets/img/Project/Weddi.png",
+        "href": "projects/weddi.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 4,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/Weddi.png",
+                "alt": "Weddi — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "Weddi helps couples publish their story, manage guests, and share event details in one branded hub.",
+              "The CMS-style editor keeps non-technical users in control while preserving polished, mobile-first presentation."
+            ],
+            "platform": "Web App",
+            "industry": "Wedding / Events",
+            "team": "5 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Lead Product Designer",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make wedding storytelling simple, personal, and always up to date?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Weddi feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Weddi site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Weddi user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Weddi wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Weddi UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Weddi UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Weddi UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Weddi design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A wedding website platform with built-in content and guest management system.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Weddi live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "feelshop",
+            "title": "FeelShop"
+          }
+        }
+      },
+      {
+        "id": "feelshop",
+        "slug": "feelshop",
+        "title": "FeelShop",
+        "description": "A scalable e-commerce platform built as a template/plugin system for brands.",
+        "tags": [
+          "E-commerce",
+          "System",
+          "UI"
+        ],
+        "image": "assets/img/Project/FeelShop.png",
+        "href": "projects/feelshop.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 5,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/FeelShop.png",
+                "alt": "FeelShop — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "FeelShop is a scalable storefront system - template and plugin driven - so brands launch consistent shops without rebuilding core flows.",
+              "UX emphasizes modular layouts, configurable catalog patterns, and admin flows that scale across client stores."
+            ],
+            "platform": "Web Platform",
+            "industry": "E-Commerce",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we standardize commerce UX so every launch feels bespoke but ships faster?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "FeelShop feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "FeelShop site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "FeelShop user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "FeelShop wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "FeelShop UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "FeelShop UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "FeelShop UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "FeelShop design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A scalable e-commerce platform built as a template/plugin system for brands.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "FeelShop live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "sbsschool",
+            "title": "SBS School"
+          }
+        }
+      },
+      {
+        "id": "sbsschool",
+        "slug": "sbsschool",
+        "title": "SBS School",
+        "description": "An educational website for student enrollment and program introduction.",
+        "tags": [
+          "Website",
+          "Education",
+          "UX"
+        ],
+        "image": "assets/img/Project/SBSSchool.png",
+        "href": "projects/sbsschool.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 6,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/SBSSchool.png",
+                "alt": "SBS School — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "SBS School introduces programs, faculty, and campus life while guiding prospective students through enrollment inquiry flows.",
+              "Clear IA and trustworthy visuals help families compare programs and take the next step with confidence."
+            ],
+            "platform": "Website",
+            "industry": "Education",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we help families understand programs and enroll without confusion?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "SBS School feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "SBS School site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "SBS School user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "SBS School wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "SBS School UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "SBS School UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "SBS School UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "SBS School design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "An educational website for student enrollment and program introduction.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "SBS School live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "tmcbooking",
+            "title": "TMC Booking"
+          }
+        }
+      },
+      {
+        "id": "tmcbooking",
+        "slug": "tmcbooking",
+        "title": "TMC Booking",
+        "description": "A service booking website for motorcycle maintenance and repair.",
+        "tags": [
+          "Website",
+          "Booking",
+          "Service"
+        ],
+        "image": "assets/img/Project/TMCBooking.png",
+        "href": "projects/tmcbooking.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 7,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/TMCBooking.png",
+                "alt": "TMC Booking — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "TMC Booking lets riders schedule maintenance online with clear service scope and appointment confirmation.",
+              "The experience reduces phone tag and gives workshops predictable scheduling visibility."
+            ],
+            "platform": "Website",
+            "industry": "Automotive Services",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we let riders book the right service at the right time in under a minute?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "TMC Booking feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "TMC Booking site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "TMC Booking user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "TMC Booking wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "TMC Booking UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "TMC Booking UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "TMC Booking UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "TMC Booking design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A service booking website for motorcycle maintenance and repair.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "TMC Booking live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "qtablebooking",
+            "title": "QTable Booking"
+          }
+        }
+      },
+      {
+        "id": "qtablebooking",
+        "slug": "qtablebooking",
+        "title": "QTable Booking",
+        "description": "A booking platform with a management dashboard for service-based businesses.",
+        "tags": [
+          "Booking",
+          "Dashboard",
+          "SaaS"
+        ],
+        "image": "assets/img/Project/QTableBooking.png",
+        "href": "projects/qtablebooking.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 8,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/QTableBooking.png",
+                "alt": "QTable Booking — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "QTable Booking pairs customer reservations with an operator dashboard for calendar and slot management.",
+              "Design focused on reducing double-bookings and giving staff a calm control surface during service hours."
+            ],
+            "platform": "Web App (SaaS)",
+            "industry": "Hospitality / Services",
+            "team": "5 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make reservations reliable for guests and effortless for staff?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "QTable Booking feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "QTable Booking site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "QTable Booking user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "QTable Booking wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "QTable Booking UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "QTable Booking UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "QTable Booking UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "QTable Booking design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A booking platform with a management dashboard for service-based businesses.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "QTable Booking live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "talentnet",
+            "title": "Talentnet"
+          }
+        }
+      },
+      {
+        "id": "talentnet",
+        "slug": "talentnet",
+        "title": "Talentnet",
+        "description": "A corporate website presenting Talentnet's services and brand identity.",
+        "tags": [
+          "Website",
+          "Corporate",
+          "Branding"
+        ],
+        "image": "assets/img/Project/Talentnet.png",
+        "href": "projects/talentnet.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 9,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/Talentnet.png",
+                "alt": "Talentnet — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "Talentnet's corporate site communicates HR services, expertise, and brand values to enterprise clients.",
+              "Structured storytelling and credible visual language align service pages, insights, and contact paths."
+            ],
+            "platform": "Marketing Website",
+            "industry": "HR / Corporate",
+            "team": "3 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we present complex HR offerings with clarity and warmth?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Talentnet feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Talentnet site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Talentnet user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Talentnet wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Talentnet UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Talentnet UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Talentnet UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Talentnet design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A corporate website presenting Talentnet's services and brand identity.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Talentnet live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "eudrdashboard",
+            "title": "EUDR Dashboard"
+          }
+        }
+      },
+      {
+        "id": "eudrdashboard",
+        "slug": "eudrdashboard",
+        "title": "EUDR Dashboard",
+        "description": "A data-driven dashboard for managing agricultural harvesting and traceability.",
+        "tags": [
+          "Dashboard",
+          "Data",
+          "Agriculture"
+        ],
+        "image": "assets/img/Project/EUDRDashboard.png",
+        "href": "projects/eudrdashboard.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 10,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/EUDRDashboard.png",
+                "alt": "EUDR Dashboard — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "The EUDR Dashboard helps teams monitor harvest data, traceability, and compliance signals in actionable views.",
+              "Information hierarchy, filtering, and status summaries support operators under time pressure."
+            ],
+            "platform": "Web Dashboard",
+            "industry": "Agriculture / Compliance",
+            "team": "6 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we surface compliance risk early without overwhelming daily operators?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "EUDR Dashboard feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "EUDR Dashboard site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "EUDR Dashboard user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "EUDR Dashboard wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "EUDR Dashboard UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "EUDR Dashboard UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "EUDR Dashboard UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "EUDR Dashboard design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A data-driven dashboard for managing agricultural harvesting and traceability.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "EUDR Dashboard live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "drduydangpham",
+            "title": "Dr. Duy Dang Pham"
+          }
+        }
+      },
+      {
+        "id": "drduydangpham",
+        "slug": "drduydangpham",
+        "title": "Dr. Duy Dang Pham",
+        "description": "A personal landing page showcasing Dr. Duy Dang Pham's profile, articles, and professional insights.",
+        "tags": [
+          "Personal Brand",
+          "Landing Page",
+          "Content"
+        ],
+        "image": "assets/img/Project/DrDuyDangPham.png",
+        "href": "projects/drduydangpham.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 11,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/DrDuyDangPham.png",
+                "alt": "Dr. Duy Dang Pham — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "A personal brand site presenting credentials, articles, and contact paths with a calm, authoritative tone.",
+              "The layout prioritizes readable long-form content and clear specialty positioning."
+            ],
+            "platform": "Website",
+            "industry": "Healthcare / Personal Brand",
+            "team": "2 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we communicate expertise and approachability in one cohesive experience?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Dr. Duy Dang Pham feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Dr. Duy Dang Pham site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Dr. Duy Dang Pham user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Dr. Duy Dang Pham wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Dr. Duy Dang Pham UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Dr. Duy Dang Pham UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Dr. Duy Dang Pham UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Dr. Duy Dang Pham design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A personal landing page showcasing Dr. Duy Dang Pham's profile, articles, and professional insights.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Dr. Duy Dang Pham live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "etchlab",
+            "title": "Etch Lab"
+          }
+        }
+      },
+      {
+        "id": "etchlab",
+        "slug": "etchlab",
+        "title": "Etch Lab",
+        "description": "A branding-focused website for a metal processing and manufacturing company.",
+        "tags": [
+          "Website",
+          "Industrial",
+          "Branding"
+        ],
+        "image": "assets/img/Project/EtchLab.png",
+        "href": "projects/etchlab.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 12,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/EtchLab.png",
+                "alt": "Etch Lab — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "Etch Lab's site showcases metal processing capabilities and portfolio work with a refined industrial brand presence.",
+              "Structured capability pages help B2B buyers evaluate fit quickly."
+            ],
+            "platform": "Website",
+            "industry": "Manufacturing / Industrial",
+            "team": "3 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make precision manufacturing feel tangible and premium online?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Etch Lab feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Etch Lab site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Etch Lab user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Etch Lab wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Etch Lab UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Etch Lab UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Etch Lab UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Etch Lab design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A branding-focused website for a metal processing and manufacturing company.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Etch Lab live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "dearourcommunity",
+            "title": "Dear Our Community"
+          }
+        }
+      },
+      {
+        "id": "dearourcommunity",
+        "slug": "dearourcommunity",
+        "title": "Dear Our Community",
+        "description": "A community-driven website designed to connect and engage users.",
+        "tags": [
+          "Website",
+          "Community",
+          "Branding"
+        ],
+        "image": "assets/img/Project/DearOurCommunity.png",
+        "href": "projects/dearourcommunity.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 13,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/DearOurCommunity.png",
+                "alt": "Dear Our Community — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "Dear Our Community is a digital hub for stories, events, and participation.",
+              "Warm typography, inclusive imagery, and clear CTAs support belonging without clutter."
+            ],
+            "platform": "Website",
+            "industry": "Community / Non-profit",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we turn visitors into active community participants?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Dear Our Community feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Dear Our Community site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Dear Our Community user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Dear Our Community wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Dear Our Community UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Dear Our Community UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Dear Our Community UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Dear Our Community design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A community-driven website designed to connect and engage users.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Dear Our Community live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "cyberbase",
+            "title": "CyberBase"
+          }
+        }
+      },
+      {
+        "id": "cyberbase",
+        "slug": "cyberbase",
+        "title": "CyberBase",
+        "description": "A technology website presenting CyberBase's platform and solutions.",
+        "tags": [
+          "Website",
+          "Tech",
+          "UI"
+        ],
+        "image": "assets/img/Project/CyberBase.png",
+        "href": "projects/cyberbase.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 14,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/CyberBase.png",
+                "alt": "CyberBase — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "CyberBase's site explains security platform value to technical and business buyers.",
+              "Precise UI language reinforces trust while keeping feature narratives scannable."
+            ],
+            "platform": "Marketing Website",
+            "industry": "Cybersecurity / Tech",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make complex security capabilities feel clear and actionable?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "CyberBase feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "CyberBase site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "CyberBase user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "CyberBase wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "CyberBase UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "CyberBase UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "CyberBase UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "CyberBase design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A technology website presenting CyberBase's platform and solutions.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "CyberBase live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "feelplugin",
+            "title": "FeelPlugin"
+          }
+        }
+      },
+      {
+        "id": "feelplugin",
+        "slug": "feelplugin",
+        "title": "FeelPlugin",
+        "description": "A set of e-commerce plugins supporting login, reviews, and Zalo OA integration.",
+        "tags": [
+          "Plugin",
+          "E-commerce",
+          "WordPress"
+        ],
+        "image": "assets/img/Project/FeelPlugin.png",
+        "href": "projects/feelplugin.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 15,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/FeelPlugin.png",
+                "alt": "FeelPlugin — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "FeelPlugin bundles WooCommerce extensions for login, reviews, and Zalo OA with approachable admin configuration.",
+              "UX focuses on setup wizards, sane defaults, and settings grouped by merchant mental models."
+            ],
+            "platform": "WordPress Plugins",
+            "industry": "E-Commerce",
+            "team": "4 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make advanced commerce features feel plug-and-play?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "FeelPlugin feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "FeelPlugin site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "FeelPlugin user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "FeelPlugin wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "FeelPlugin UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "FeelPlugin UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "FeelPlugin UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "FeelPlugin design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A set of e-commerce plugins supporting login, reviews, and Zalo OA integration.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "FeelPlugin live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "doublel",
+            "title": "DoubleL"
+          }
+        }
+      },
+      {
+        "id": "doublel",
+        "slug": "doublel",
+        "title": "DoubleL",
+        "description": "A corporate website with a strong focus on brand identity and presentation.",
+        "tags": [
+          "Website",
+          "Branding",
+          "UI"
+        ],
+        "image": "assets/img/Project/DoubleL.png",
+        "href": "projects/doublel.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 16,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/DoubleL.png",
+                "alt": "DoubleL — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "DoubleL's corporate site elevates brand identity through bold typography and portfolio-forward storytelling.",
+              "The experience feels premium and intentional, matching the studio's positioning."
+            ],
+            "platform": "Website",
+            "industry": "Corporate / Brand",
+            "team": "3 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make the brand feel inevitable in every scroll?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "DoubleL feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "DoubleL site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "DoubleL user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "DoubleL wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "DoubleL UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "DoubleL UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "DoubleL UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "DoubleL design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A corporate website with a strong focus on brand identity and presentation.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "DoubleL live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "omnisync",
+            "title": "OmniSync"
+          }
+        }
+      },
+      {
+        "id": "omnisync",
+        "slug": "omnisync",
+        "title": "OmniSync",
+        "description": "A system for managing and synchronizing Zalo OA communication for businesses.",
+        "tags": [
+          "Dashboard",
+          "Integration",
+          "SaaS"
+        ],
+        "image": "assets/img/Project/OmniSync.png",
+        "href": "projects/omnisync.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 17,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/OmniSync.png",
+                "alt": "OmniSync — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "OmniSync centralizes Zalo Official Account workflows: campaigns, conversations, and sync status.",
+              "Dashboard UX emphasizes queue clarity, integration health, and fast assignment for support staff."
+            ],
+            "platform": "Web Dashboard",
+            "industry": "Messaging / SaaS",
+            "team": "5 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make multi-channel Zalo operations reliable and calm?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "OmniSync feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "OmniSync site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "OmniSync user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "OmniSync wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "OmniSync UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "OmniSync UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "OmniSync UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "OmniSync design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A system for managing and synchronizing Zalo OA communication for businesses.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "OmniSync live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "tabbpaywiz",
+            "title": "Tabb Paywiz"
+          }
+        }
+      },
+      {
+        "id": "tabbpaywiz",
+        "slug": "tabbpaywiz",
+        "title": "Tabb Paywiz",
+        "description": "A landing page introducing the Paywiz payment plugin.",
+        "tags": [
+          "Website",
+          "Product",
+          "Landing"
+        ],
+        "image": "assets/img/Project/TabbPaywiz.png",
+        "href": "projects/tabbpaywiz.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 18,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/TabbPaywiz.png",
+                "alt": "Tabb Paywiz — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "Tabb Paywiz is a product landing page for a payment plugin explaining value, integration steps, and trust signals.",
+              "The structure follows a conversion arc: problem, solution, features, proof, and CTA."
+            ],
+            "platform": "Landing Page",
+            "industry": "Fintech / Plugin",
+            "team": "2 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we communicate payment reliability and ease of install immediately?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Tabb Paywiz feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Tabb Paywiz site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Tabb Paywiz user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Tabb Paywiz wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Tabb Paywiz UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Tabb Paywiz UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Tabb Paywiz UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Tabb Paywiz design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A landing page introducing the Paywiz payment plugin.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Tabb Paywiz live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "whitecoat",
+            "title": "WhiteCoat"
+          }
+        }
+      },
+      {
+        "id": "whitecoat",
+        "slug": "whitecoat",
+        "title": "WhiteCoat",
+        "description": "A rewards platform where users can redeem gifts and manage benefits.",
+        "tags": [
+          "Website",
+          "Rewards",
+          "UX"
+        ],
+        "image": "assets/img/Project/WhiteCoat.png",
+        "href": "projects/whitecoat.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 19,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/WhiteCoat.png",
+                "alt": "WhiteCoat — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "WhiteCoat's rewards experience lets users browse benefits, redeem gifts, and track eligibility.",
+              "Flows emphasize transparent rules, redemption status, and accessible catalog browsing."
+            ],
+            "platform": "Web Platform",
+            "industry": "Healthcare / Rewards",
+            "team": "5 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make benefits feel simple, fair, and delightful to redeem?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "WhiteCoat feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "WhiteCoat site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "WhiteCoat user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "WhiteCoat wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "WhiteCoat UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "WhiteCoat UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "WhiteCoat UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "WhiteCoat design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A rewards platform where users can redeem gifts and manage benefits.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "WhiteCoat live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "startflow",
+            "title": "StartFlow"
+          }
+        }
+      },
+      {
+        "id": "startflow",
+        "slug": "startflow",
+        "title": "StartFlow",
+        "description": "A blog platform focused on workflows and productivity content.",
+        "tags": [
+          "Website",
+          "Blog",
+          "Content"
+        ],
+        "image": "assets/img/Project/StartFlow.png",
+        "href": "projects/startflow.html",
+        "ctaLabel": "View Case Study",
+        "visible": true,
+        "order": 20,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/StartFlow.png",
+                "alt": "StartFlow — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "StartFlow is a content platform for workflows and productivity with readable articles and clear categories.",
+              "Design focused on typographic rhythm, article templates, and mobile reading."
+            ],
+            "platform": "Website / Blog",
+            "industry": "Media / Productivity",
+            "team": "3 Members",
+            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers",
+              "Supported QA and design handoff"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make deep workflow content feel easy to browse and share?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "StartFlow feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "StartFlow site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "StartFlow user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "StartFlow wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "StartFlow UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "StartFlow UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "StartFlow UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "StartFlow design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A blog platform focused on workflows and productivity content.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "StartFlow live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "qtablepos",
+            "title": "QTable POS"
+          }
+        }
+      }
+    ],
+    "graphic": [
+      {
+        "id": "l7-design",
+        "slug": "l7-design",
+        "title": "L7 Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/L7.png",
+        "href": "projects/l7-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 0,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/L7 Design",
+          "galleryLabel": "L7 Design gallery"
+        }
+      },
+      {
+        "id": "poster-design",
+        "slug": "poster-design",
+        "title": "Poster Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Poster.png",
+        "href": "projects/poster-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 1,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Poster Design",
+          "galleryLabel": "Poster Design gallery"
+        }
+      },
+      {
+        "id": "world-cup-26-collection",
+        "slug": "world-cup-26-collection",
+        "title": "World Cup 26 Collection",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/WC26.png",
+        "href": "projects/world-cup-26-collection.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 2,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/World Cup 26 Collection",
+          "galleryLabel": "World Cup 26 Collection gallery"
+        }
+      },
+      {
+        "id": "football-star-card",
+        "slug": "football-star-card",
+        "title": "Football Star Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/FootballStar.png",
+        "href": "projects/football-star-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 3,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Football Star Card",
+          "galleryLabel": "Football Star Card gallery"
+        }
+      },
+      {
+        "id": "qtable-design",
+        "slug": "qtable-design",
+        "title": "Qtable Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/QTable-design.png",
+        "href": "projects/qtable-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 4,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Qtable Design",
+          "galleryLabel": "Qtable Design gallery"
+        }
+      },
+      {
+        "id": "skyllecta-design",
+        "slug": "skyllecta-design",
+        "title": "Skyllecta Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Skyllecta.png",
+        "href": "projects/skyllecta-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 5,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Skyllecta Design",
+          "galleryLabel": "Skyllecta Design gallery"
+        }
+      },
+      {
+        "id": "vietnam-card",
+        "slug": "vietnam-card",
+        "title": "Vietnam Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/VN.png",
+        "href": "projects/vietnam-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 6,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Vietnam Card",
+          "galleryLabel": "Vietnam Card gallery"
+        }
+      },
+      {
+        "id": "illustration",
+        "slug": "illustration",
+        "title": "Illustration",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Illustration.png",
+        "href": "projects/illustration.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 7,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Illustration",
+          "galleryLabel": "Illustration gallery"
+        }
+      },
+      {
+        "id": "sbb-design",
+        "slug": "sbb-design",
+        "title": "SBB Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/SBB.png",
+        "href": "projects/sbb-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 8,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/SBB Design",
+          "galleryLabel": "SBB Design gallery"
+        }
+      },
+      {
+        "id": "banner",
+        "slug": "banner",
+        "title": "Banner",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Banner.png",
+        "href": "projects/banner.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 9,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Banner",
+          "galleryLabel": "Banner gallery"
+        }
+      },
+      {
+        "id": "logo-design",
+        "slug": "logo-design",
+        "title": "Logo Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Logo.png",
+        "href": "projects/logo-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 10,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Logo Design",
+          "galleryLabel": "Logo Design gallery"
+        }
+      },
+      {
+        "id": "artwork",
+        "slug": "artwork",
+        "title": "Artwork",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/Artwork.png",
+        "href": "projects/artwork.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 11,
+        "detail": {
+          "layout": "gallery",
+          "imageFolder": "Graphic/Artwork",
+          "galleryLabel": "Artwork gallery"
+        }
+      },
+      {
+        "id": "game-card-design",
+        "slug": "game-card-design",
+        "title": "Game Card Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/GameCard.png",
+        "href": "projects/game-card-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 12,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Game Card Design",
+          "galleryLabel": "Game Card Design gallery"
+        }
+      },
+      {
+        "id": "football-allstar-card",
+        "slug": "football-allstar-card",
+        "title": "Football All Star Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/FootbalAllstar.png",
+        "href": "projects/football-allstar-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 13,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/AllStar",
+          "galleryLabel": "Football All Star Card gallery"
+        }
+      },
+      {
+        "id": "ambition-football-card",
+        "slug": "ambition-football-card",
+        "title": "Ambition Football Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/AmbitionFootball.png",
+        "href": "projects/ambition-football-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 14,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Ambition Football Card",
+          "galleryLabel": "Ambition Football Card gallery"
+        }
+      },
+      {
+        "id": "breakthrough-football-card",
+        "slug": "breakthrough-football-card",
+        "title": "Breakthrough Football Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/BreakthroughFootball.png",
+        "href": "projects/breakthrough-football-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 15,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Breakthrough Football Card",
+          "galleryLabel": "Breakthrough Football Card gallery"
+        }
+      },
+      {
+        "id": "vleague-card",
+        "slug": "vleague-card",
+        "title": "VLeague Card",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/VLeague.png",
+        "href": "projects/vleague-card.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 16,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/VLeague Card",
+          "galleryLabel": "VLeague Card gallery"
+        }
+      },
+      {
+        "id": "collectibles-card-design",
+        "slug": "collectibles-card-design",
+        "title": "Collectibles Card Design",
+        "description": "",
+        "tags": [],
+        "image": "assets/img/Project/CollectiblesCard.png",
+        "href": "projects/collectibles-card-design.html",
+        "ctaLabel": "View Project",
+        "visible": true,
+        "order": 17,
+        "detail": {
+          "layout": "cards",
+          "imageFolder": "Graphic/Collectibles Card Design",
+          "galleryLabel": "Collectibles Card Design gallery"
+        }
+      }
+    ],
+    "frontend": [
+      {
+        "id": "cyber-base",
+        "slug": "cyber-base",
+        "title": "Cyber Base",
+        "description": "Static build with modular SCSS and inclusive patterns.",
+        "tags": [
+          "HTML",
+          "SCSS",
+          "Landing Page"
+        ],
+        "image": "assets/img/Project/CyberBase.png",
+        "href": "https://11111100dk.github.io/Cyberbase/",
+        "ctaLabel": "View Build",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "asset-management-system",
+        "slug": "asset-management-system",
+        "title": "Asset Management System",
+        "description": "An internal tool UI for tracking and managing company assets with focus on clarity and efficiency.",
+        "tags": [
+          "Dashboard UI",
+          "Asset Tracking",
+          "c#"
+        ],
+        "image": "assets/img/Project/Asset.png",
+        "href": "https://github.com/11111100DK/Asset_Management",
+        "ctaLabel": "View Github",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "tabb",
+        "slug": "tabb",
+        "title": "TabB",
+        "description": "Official website for Tabb.sh—a bio link tool with clean layout and brand-forward design.",
+        "tags": [
+          "HTML",
+          "SCSS",
+          "Web Identity"
+        ],
+        "image": "assets/img/Project/TabbPaywiz.png",
+        "href": "https://github.com/11111100DK/Tabb",
+        "ctaLabel": "View Github",
+        "visible": true,
+        "order": 2
+      }
+    ]
+  }
+}

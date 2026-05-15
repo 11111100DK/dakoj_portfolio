@@ -1,6 +1,7 @@
 import { loadIncludes } from "./components.js";
 import { initIntroSplash } from "./intro.js";
-import { uiUxProjects, graphicProjects, feProjects } from "./projects-data.js";
+import { loadCms, cmsToProjectLists } from "./cms-client.js";
+import { applyHomeContent } from "./home-content.js";
 import { initHeaderScroll, initReveal, initCounters, initBackToTop } from "./animations.js";
 import { initSlider } from "./slider.js";
 import { initProcessSection } from "./accordion.js";
@@ -16,8 +17,11 @@ function buildCard(project, variant) {
   const showMeta = variant !== "graphic";
   const tall = project.cardType === "tall" ? " project-card--tall" : "";
   const ctaLabel = project.ctaLabel || "View Case Study";
+  const external = String(project.href || "").startsWith("http");
+  const openInNewTab = external || variant === "ui" || variant === "graphic";
+  const linkAttrs = openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : "";
   return `
-<a class="project-card project-card--${variant}${tall}" href="${project.href}" target="_blank" rel="noopener noreferrer" data-project-card>
+<a class="project-card project-card--${variant}${tall}" href="${project.href}"${linkAttrs} data-project-card>
   <div class="project-card__bg" style="background-image:url('${project.image}')"></div>
   <div class="project-card__overlay" aria-hidden="true"></div>
   <div class="project-card__content">
@@ -246,15 +250,19 @@ async function boot() {
   initImageProtect();
   await loadIncludes(document);
 
+  const cms = await loadCms();
+  if (cms.home) applyHomeContent(cms.home);
+  const lists = cmsToProjectLists(cms);
+
   initHeaderScroll(document.querySelector(".site-header"));
   initReveal();
   initCounters();
   initBackToTop(document.querySelector(".back-to-top"));
   initNavActiveState();
 
-  renderProjectSection("projects-ui", uiUxProjects, "ui");
-  renderProjectSection("projects-graphic", graphicProjects, "graphic");
-  renderProjectSection("projects-fe", feProjects, "fe");
+  renderProjectSection("projects-ui", lists.uiUx, "ui");
+  renderProjectSection("projects-graphic", lists.graphic, "graphic");
+  renderProjectSection("projects-fe", lists.frontend, "fe");
 
   initSlider(document.querySelector(".design-slider"));
   initProcessSection(document.querySelector(".design-process"));

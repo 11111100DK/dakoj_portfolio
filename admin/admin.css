@@ -113,6 +113,13 @@ code {
   color: #fff;
 }
 
+.admin-subhead {
+  margin: 20px 0 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #d4d4dc;
+}
+
 .admin-group label {
   display: block;
   margin-bottom: 12px;

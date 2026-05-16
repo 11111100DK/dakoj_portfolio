@@ -84,7 +84,7 @@ export function syncProjectsDataFile(cms) {
   fs.writeFileSync(out, generateProjectsDataJs(cms), "utf8");
 }
 
-/** Regenerate projects/*.html for UI/UX entries (skips connectortag reference). */
+/** Regenerate projects/*.html for UI/UX entries from cms.projects.uiUx[].detail. */
 export async function syncUiUxCaseStudyPages(cms, options = {}) {
   const { regenerateUiUxFromCms } = await import("./ui-ux-case-study-lib.mjs");
   return regenerateUiUxFromCms(cms, { rootDir: process.cwd(), ...options });

@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-15T15:35:36.274Z",
+  "updatedAt": "2026-05-16T15:19:13.458Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
       "introLine2": "Welcome to My Portfolio!!!",
-      "introLead": "Hello, I'm Product Designer. I design scalable digital experiences — from feature strategy and user flows to UI systems and AI-assisted front-end.",
+      "introLead": "Hello, I’m a Product Designer creating digital experiences — from user flows and UI systems to AI-assisted front-end workflows.",
       "portrait": "",
       "portraitAlt": "Portrait",
       "introLine1Html": "Xin chào, <em>I'm da'Koj</em>",
-      "introLine2Html": "Welcome to <span class=\"accent\">My Portfolio!!!</span>",
+      "introLine2Html": "Welcome to <span class=\"accent\">My World of Design</span>",
       "ctaPrimary": {
         "label": "View My Project",
         "href": "#projects-ui"
@@ -34,37 +34,37 @@
     "social": [
       {
         "label": "Email",
-        "href": "https://mail.google.com/",
+        "href": "mailto:lndangkhoi1008@gmail.com",
         "icon": "gmail"
       },
       {
         "label": "LinkedIn",
-        "href": "https://linkedin.com",
+        "href": "https://www.linkedin.com/in/%C4%91%C4%83ng-kh%C3%B4i-l%C3%AA-nguy%E1%BB%85n-41259230b/",
         "icon": "linkedin"
       },
       {
-        "label": "Viber",
-        "href": "#",
+        "label": "Call",
+        "href": "tel:+84775120913",
         "icon": "viber"
       },
       {
         "label": "Zalo",
-        "href": "#",
+        "href": "https://zalo.me/84775120913",
         "icon": "zalo"
       },
       {
         "label": "GitHub",
-        "href": "https://github.com",
+        "href": "https://github.com/11111100DK",
         "icon": "github"
       },
       {
         "label": "Facebook",
-        "href": "https://facebook.com",
+        "href": "https://www.facebook.com/dakojjjjjjjj/",
         "icon": "facebook"
       },
       {
         "label": "Instagram",
-        "href": "https://instagram.com",
+        "href": "https://www.instagram.com/dakoj__/",
         "icon": "instagram"
       }
     ],
@@ -83,20 +83,23 @@
       "text": "I'm a Product Designer with a background in UI/UX, Graphic Design, and Front-end Development. I focus on turning ideas into real digital products — from research and user flows to scalable UI systems and implementation."
     },
     "skills": [
+      "Product Thinking",
       "UX Research",
       "Interaction Design",
+      "Information Architecture",
+      "User Flows",
       "Wireframing & Prototyping",
       "Responsive Design",
-      "User Flows",
       "Design Systems",
-      "UI Consistency",
       "Component Thinking",
-      "Branding",
-      "Typography & Colors",
-      "Illustration & Icons",
+      "UI Consistency",
+      "Visual Design",
+      "Iconography",
       "HTML / CSS / SCSS",
       "JavaScript",
-      "Front-end Collaboration"
+      "Front-end Collaboration",
+      "Design-to-Development Handoff",
+      "AI-assisted Workflow"
     ],
     "education": [
       {
@@ -117,70 +120,70 @@
         "role": "Product Designer",
         "org": "ADNS – Blue Coral Team",
         "dates": "May 2024 – April 2026",
-        "body": "I'm a UI/UX Designer passionate about crafting intuitive and engaging digital experiences. With a background in Graphic Design and Front-End Development, I bridge aesthetics with functionality to create seamless user interactions."
+        "body": "• Conducted feature research and UX analysis <br>\n• Designed user flows, wireframes, and scalable UI systems <br>\n• Collaborated with developers for front-end implementation and QA <br>\n• Built responsive experiences across web and mobile platforms <br>\n• Contributed to design systems and reusable component structures <br>"
       },
       {
         "role": "Freelance Designer",
         "org": "",
         "dates": "August 2020 – Present",
-        "body": "I started working as a freelance graphic designer in August 2020. I have worked on a variety of projects including logos, posters, business cards, and social media graphics."
+        "body": "• Designed branding and visual assets for digital campaigns <br>\n• Created websites, landing pages, and UI concepts <br>\n• Worked on social media, sports visuals, and promotional materials <br>\n• Collaborated directly with clients from concept to delivery <br>\n• Supported both visual identity and user experience design needs <br>"
       }
     ],
     "quote": "Happiness is doing what you love, and success is loving what you do.",
     "projectSections": {
       "ui": {
         "titleHtml": "<span class=\"accent\">Projects</span><br> — Selected Work",
-        "lead": "A selection of products I've designed — focusing on usability, scalability, and real-world impact."
+        "lead": "A selection of digital products designed with a focus on usability, scalable systems, and meaningful user experiences."
       },
       "graphic": {
-        "titleHtml": "<span class=\"accent\">Graphic</span><br> &amp; Visual Work",
-        "lead": "A collection of visual and graphic design projects — exploring branding, composition, and creative direction.",
+        "titleHtml": "<span class=\"accent\">Visual</span><br>\n& Graphic Design",
+        "lead": "A collection of visual experiments focused on branding, storytelling, and creative expression.",
         "bg": "#fafafa"
       },
       "fe": {
-        "titleHtml": "<span class=\"accent\">Development</span><br> Projects",
-        "lead": "Front-end builds and implementation work — from static sites to dashboard UI."
+        "titleHtml": "<span class=\"accent\">Front-end</span><br>\nExperiments",
+        "lead": "A collection of front-end implementations focused on interaction, UI quality, and scalable interfaces."
       }
     },
     "process": {
       "titleHtml": "How <span class=\"accent\">I Design</span>",
-      "lead": "My approach focuses on solving real problems through structured thinking and scalable design. From understanding user needs to delivering production-ready UI, I work across the entire product lifecycle.",
+      "lead": "I approach design as a balance between user needs, business goals, and scalable systems — from early research and user flows to polished, production-ready experiences.",
       "steps": [
         {
           "title": "Research & Analysis",
-          "body": "Understanding the problem, user needs, and business goals through research and analysis.",
+          "body": "Understanding user needs, product goals, and real-world problems before jumping into solutions.",
           "image": ""
         },
         {
           "title": "User Flow & Structure",
-          "body": "Mapping journeys, IA, and edge cases before pixels so engineering can estimate with confidence.",
+          "body": "Mapping user journeys, information architecture, and edge cases to create clear and scalable product flows.",
           "image": ""
         },
         {
           "title": "Wireframe & Exploration",
-          "body": "Rapid sketches and low-fi flows to align stakeholders and test assumptions early.",
+          "body": "Exploring layouts and low-fi flows early to validate ideas, align teams, and reduce friction later on.",
           "image": ""
         },
         {
           "title": "UI & Design System",
-          "body": "Visual language, tokens, and components that scale across platforms and handoff cleanly.",
+          "body": "Building scalable UI systems with reusable components, clear visual hierarchy, and consistent interactions.",
           "image": ""
         },
         {
           "title": "AI-assisted Development",
-          "body": "Partnering with engineering using modern tooling to ship accessible, production-grade UI faster.",
+          "body": "Using modern tools and AI-assisted workflows to speed up iteration, improve collaboration, and bring ideas closer to production.",
           "image": ""
         },
         {
           "title": "Testing & Refinement",
-          "body": "Usability validation, analytics readouts, and polish until the experience feels inevitable.",
+          "body": "Refining details through testing, feedback, and iteration until the experience feels simple and intuitive.",
           "image": ""
         }
       ]
     },
     "designSystem": {
-      "titleHtml": "<span class=\"accent\">Design System</span> <br> &amp; UI Kit Library",
-      "lead": "I build scalable design systems to ensure consistency, efficiency, and flexibility across products.",
+      "titleHtml": "<span class=\"accent\">Systems</span><br>\n& UI Foundations",
+      "lead": "Building scalable design systems and reusable UI components that keep products consistent, flexible, and easier to grow.",
       "slides": [
         {
           "src": "",
@@ -205,8 +208,8 @@
       ]
     },
     "productShowcase": {
-      "titleHtml": "<span class=\"accent\">Products</span>",
-      "lead": "I build scalable design systems to ensure consistency, efficiency, and flexibility across products.",
+      "titleHtml": "<span class=\"accent\">Collectible</span><br>\nProducts",
+      "lead": "A collection of physical card designs and collectible products created for passionate sports and gaming fans.",
       "images": [
         {
           "src": "",
@@ -231,14 +234,52 @@
       ]
     },
     "contact": {
-      "titleHtml": "Let's <span class=\"accent\">Build</span><br />Something <span class=\"accent\">Together</span>",
-      "lead": "I'm always open to discussing new opportunities, collaborations, or product ideas. Whether you're building a product or improving an existing one — let's connect.",
+      "titleHtml": "Let’s Create<br />\nSomething <span class=\"accent\">Meaningful</span>",
+      "lead": "I’m always open to new opportunities, collaborations, and creative ideas. Whether you're building a new product or improving an existing experience — I’d love to hear about it.",
       "location": "Ho Chi Minh City, Vietnam",
       "phone": "+84 775 120 913",
       "phoneHref": "tel:+84775120913",
       "email": "lndangkhoi1008@gmail.com",
       "emailHref": "mailto:lndangkhoi1008@gmail.com",
-      "socialTitle": "Follow me on social"
+      "socialTitle": "Follow me on social",
+      "social": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/%C4%91%C4%83ng-kh%C3%B4i-l%C3%AA-nguy%E1%BB%85n-41259230b/"
+        },
+        {
+          "label": "Zalo",
+          "href": "https://zalo.me/84775120913"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/dakojjjjjjjj/"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/dakoj__/"
+        }
+      ],
+      "form": {
+        "title": "Get in touch",
+        "submitLabel": "Start a Project",
+        "name": {
+          "label": "Your Name",
+          "placeholder": "Enter your full name"
+        },
+        "phone": {
+          "label": "Your Number",
+          "placeholder": "Enter your phone number"
+        },
+        "email": {
+          "label": "Your Email",
+          "placeholder": "Enter your email address"
+        },
+        "message": {
+          "label": "Your Message",
+          "placeholder": "Tell me about your project, goals, or collaboration idea..."
+        }
+      }
     }
   },
   "projects": {
@@ -257,7 +298,209 @@
         "href": "projects/connectortag.html",
         "ctaLabel": "View Case Study",
         "visible": true,
-        "order": 0
+        "order": 0,
+        "detail": {
+          "sectionVisibility": {
+            "hero": true,
+            "overview": true,
+            "problem": true,
+            "research": true,
+            "sitemap": true,
+            "userflow": true,
+            "wireframes": true,
+            "uidesign": true,
+            "designsystem": true,
+            "explore": true
+          },
+          "hero": {
+            "exploreUrl": "#",
+            "coverImages": [
+              {
+                "src": "assets/img/Project/ConnectorTag.png",
+                "alt": "Connector Tag — Hero cover"
+              }
+            ]
+          },
+          "overview": {
+            "paragraphs": [
+              "A social app that connects users through a smart tag-based matching system.hihihi",
+              "Add a second paragraph describing scope, users, or outcomes."
+            ],
+            "platform": "Web App",
+            "industry": "Digital Product",
+            "team": "4 Members",
+            "logoImage": "",
+            "role": "Product Designer - End-to-End",
+            "checklist": [
+              "Led discovery, IA, and UX strategy",
+              "Designed user flows, wireframes, and UI",
+              "Built interactive prototypes for testing",
+              "Collaborated with PM and developers"
+            ],
+            "users": [
+              "Primary users completing core jobs",
+              "Stakeholders reviewing outcomes"
+            ],
+            "why": "Existing tools were fragmented and hard to use at scale.",
+            "hmw": "How might we make Connector Tag simple, clear, and reliable?"
+          },
+          "problem": {
+            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "pains": [
+              {
+                "n": 1,
+                "title": "Friction in core flows",
+                "desc": "Users struggle to complete primary tasks without confusion or rework.",
+                "symptoms": [
+                  "Abandoned flows",
+                  "Support questions"
+                ]
+              },
+              {
+                "n": 2,
+                "title": "Unclear status and feedback",
+                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "symptoms": [
+                  "Repeated actions",
+                  "Low trust"
+                ]
+              },
+              {
+                "n": 3,
+                "title": "Fragmented experience",
+                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "symptoms": [
+                  "Duplicate data entry",
+                  "Slow outcomes"
+                ]
+              }
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "bizGoals": [
+              "Validate product-market fit",
+              "Improve activation and retention",
+              "Reduce support load"
+            ],
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
+            ],
+            "userGoals": [
+              "Complete tasks with confidence",
+              "Understand system status",
+              "Achieve outcomes faster"
+            ]
+          },
+          "research": {
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "featureImages": [
+              {
+                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "alt": "Connector Tag feature analysis"
+              }
+            ],
+            "worksWell": [
+              {
+                "title": "1. Clear Task Focus",
+                "body": "Primary journeys are prioritized over edge cases in the MVP.",
+                "note": "→ Users complete key tasks with fewer steps."
+              },
+              {
+                "title": "2. Predictable Patterns",
+                "body": "Shared components reduce learning cost across screens.",
+                "note": "→ Faster build and QA for the team."
+              },
+              {
+                "title": "3. Scalable Structure",
+                "body": "IA and UI system support future modules without redesigning the shell.",
+                "note": "→ Room to grow post-launch."
+              }
+            ],
+            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
+            "painItems": [
+              "Friction in core flows",
+              "Unclear status and feedback",
+              "Fragmented tools"
+            ],
+            "gainItems": [
+              "Faster outcomes",
+              "Confidence in system state",
+              "One place to get work done"
+            ],
+            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+          },
+          "sitemap": {
+            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/sitemap.svg",
+                "alt": "Connector Tag site map"
+              }
+            ]
+          },
+          "userflow": {
+            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/user-flow.svg",
+                "alt": "Connector Tag user flow"
+              }
+            ]
+          },
+          "wireframes": {
+            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/wireframes.svg",
+                "alt": "Connector Tag wireframes"
+              }
+            ]
+          },
+          "uidesign": {
+            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Connector Tag UI design"
+              }
+            ],
+            "gridImages": [
+              {
+                "src": "assets/img/placeholders/ui-detail-1.svg",
+                "alt": "Connector Tag UI detail"
+              },
+              {
+                "src": "assets/img/placeholders/ui-detail-2.svg",
+                "alt": "Connector Tag UI detail 2"
+              }
+            ]
+          },
+          "designsystem": {
+            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "images": [
+              {
+                "src": "assets/img/placeholders/design-system.svg",
+                "alt": "Connector Tag design system"
+              }
+            ]
+          },
+          "explore": {
+            "title": "Explore Website",
+            "text": "A social app that connects users through a smart tag-based matching system.",
+            "exploreUrl": "#",
+            "images": [
+              {
+                "src": "assets/img/placeholders/product-live.svg",
+                "alt": "Connector Tag live product"
+              }
+            ]
+          },
+          "next": {
+            "slug": "qtablepos",
+            "title": "QTable POS"
+          }
+        }
       },
       {
         "id": "qtablepos",
@@ -298,13 +541,13 @@
           },
           "overview": {
             "paragraphs": [
-              "QTable POS is a mobile point-of-sale system for small restaurants and cafes: fast checkout, simple order management, and clear daily sales reporting.",
+              "QTable POS is a mobile point-of-sale system for small restaurants and cafes: fast checkout, simple order management, and clear daily sales reporting.hihihi",
               "The product focuses on speed at the counter with fewer taps per order and a dashboard owners can read in seconds."
             ],
             "platform": "Mobile App",
             "industry": "Retail / SMB",
             "team": "4 Members",
-            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "logoImage": "",
             "role": "Product Designer - End-to-End",
             "checklist": [
               "Led discovery, IA, and UX strategy",
@@ -4644,9 +4887,13 @@
       {
         "id": "l7-design",
         "slug": "l7-design",
-        "title": "L7 Design",
-        "description": "",
-        "tags": [],
+        "title": "L7 by LOTTE HOTELS Design",
+        "description": "Visual design for L7 by LOTTE HOTELS — premium hospitality branding across key touchpoints and campaign assets.",
+        "tags": [
+          "Hospitality",
+          "Branding",
+          "Visual"
+        ],
         "image": "assets/img/Project/L7.png",
         "href": "projects/l7-design.html",
         "ctaLabel": "View Project",
@@ -4662,8 +4909,12 @@
         "id": "poster-design",
         "slug": "poster-design",
         "title": "Poster Design",
-        "description": "",
-        "tags": [],
+        "description": "Poster design series with strong typography, imagery, and hierarchy built for events, launches, and promotions.",
+        "tags": [
+          "Poster",
+          "Print",
+          "Typography"
+        ],
         "image": "assets/img/Project/Poster.png",
         "href": "projects/poster-design.html",
         "ctaLabel": "View Project",
@@ -4679,8 +4930,12 @@
         "id": "world-cup-26-collection",
         "slug": "world-cup-26-collection",
         "title": "World Cup 26 Collection",
-        "description": "",
-        "tags": [],
+        "description": "World Cup 26 card collection — national teams, tournament themes, and high-energy sports collectible visuals.",
+        "tags": [
+          "Football",
+          "Collection",
+          "Campaign"
+        ],
         "image": "assets/img/Project/WC26.png",
         "href": "projects/world-cup-26-collection.html",
         "ctaLabel": "View Project",
@@ -4696,8 +4951,12 @@
         "id": "football-star-card",
         "slug": "football-star-card",
         "title": "Football Star Card",
-        "description": "",
-        "tags": [],
+        "description": "Football Star Card set featuring elite players, rarity tiers, and broadcast-ready collectible frame treatments.",
+        "tags": [
+          "Football",
+          "Trading Card",
+          "Premium"
+        ],
         "image": "assets/img/Project/FootballStar.png",
         "href": "projects/football-star-card.html",
         "ctaLabel": "View Project",
@@ -4713,8 +4972,12 @@
         "id": "qtable-design",
         "slug": "qtable-design",
         "title": "Qtable Design",
-        "description": "",
-        "tags": [],
+        "description": "Qtable Design graphics supporting product storytelling — layouts, visuals, and brand-forward marketing pieces.",
+        "tags": [
+          "Product",
+          "Brand",
+          "Marketing"
+        ],
         "image": "assets/img/Project/QTable-design.png",
         "href": "projects/qtable-design.html",
         "ctaLabel": "View Project",
@@ -4730,8 +4993,12 @@
         "id": "skyllecta-design",
         "slug": "skyllecta-design",
         "title": "Skyllecta Design",
-        "description": "",
-        "tags": [],
+        "description": "Skyllecta Design explorations — campaign visuals, brand accents, and cohesive graphic language across deliverables.",
+        "tags": [
+          "Brand",
+          "Campaign",
+          "Visual"
+        ],
         "image": "assets/img/Project/Skyllecta.png",
         "href": "projects/skyllecta-design.html",
         "ctaLabel": "View Project",
@@ -4747,8 +5014,12 @@
         "id": "vietnam-card",
         "slug": "vietnam-card",
         "title": "Vietnam Card",
-        "description": "",
-        "tags": [],
+        "description": "Vietnam Card series celebrating national football moments, player highlights, and patriotic collectible aesthetics.",
+        "tags": [
+          "Football",
+          "National",
+          "Collectible"
+        ],
         "image": "assets/img/Project/VN.png",
         "href": "projects/vietnam-card.html",
         "ctaLabel": "View Project",
@@ -4764,8 +5035,12 @@
         "id": "illustration",
         "slug": "illustration",
         "title": "Illustration",
-        "description": "",
-        "tags": [],
+        "description": "Illustration portfolio of character-driven scenes, expressive linework, and polished digital shading.",
+        "tags": [
+          "Illustration",
+          "Character",
+          "Digital"
+        ],
         "image": "assets/img/Project/Illustration.png",
         "href": "projects/illustration.html",
         "ctaLabel": "View Project",
@@ -4781,8 +5056,12 @@
         "id": "sbb-design",
         "slug": "sbb-design",
         "title": "SBB Design",
-        "description": "",
-        "tags": [],
+        "description": "SBB Design system work — structured layouts, brand visuals, and consistent graphic standards across materials.",
+        "tags": [
+          "Branding",
+          "Layout",
+          "Identity"
+        ],
         "image": "assets/img/Project/SBB.png",
         "href": "projects/sbb-design.html",
         "ctaLabel": "View Project",
@@ -4798,8 +5077,12 @@
         "id": "banner",
         "slug": "banner",
         "title": "Banner",
-        "description": "",
-        "tags": [],
+        "description": "Banner design set for web and social — clear messaging, focal imagery, and formats tuned for fast scanning.",
+        "tags": [
+          "Banner",
+          "Social",
+          "Campaign"
+        ],
         "image": "assets/img/Project/Banner.png",
         "href": "projects/banner.html",
         "ctaLabel": "View Project",
@@ -4815,8 +5098,12 @@
         "id": "logo-design",
         "slug": "logo-design",
         "title": "Logo Design",
-        "description": "",
-        "tags": [],
+        "description": "Logo Design collection of marks and identity studies focused on clarity, recognition, and scalable geometry.",
+        "tags": [
+          "Logo",
+          "Identity",
+          "Mark"
+        ],
         "image": "assets/img/Project/Logo.png",
         "href": "projects/logo-design.html",
         "ctaLabel": "View Project",
@@ -4832,8 +5119,12 @@
         "id": "artwork",
         "slug": "artwork",
         "title": "Artwork",
-        "description": "",
-        "tags": [],
+        "description": "Artwork gallery of original compositions exploring color, form, and visual narrative in static media.",
+        "tags": [
+          "Artwork",
+          "Digital",
+          "Creative"
+        ],
         "image": "assets/img/Project/Artwork.png",
         "href": "projects/artwork.html",
         "ctaLabel": "View Project",
@@ -4849,8 +5140,12 @@
         "id": "game-card-design",
         "slug": "game-card-design",
         "title": "Game Card Design",
-        "description": "",
-        "tags": [],
+        "description": "Game Card Design templates with rarity frames, stat blocks, and modular layouts for in-game collectibles.",
+        "tags": [
+          "Game",
+          "Card",
+          "Frame"
+        ],
         "image": "assets/img/Project/GameCard.png",
         "href": "projects/game-card-design.html",
         "ctaLabel": "View Project",
@@ -4866,8 +5161,12 @@
         "id": "football-allstar-card",
         "slug": "football-allstar-card",
         "title": "Football All Star Card",
-        "description": "",
-        "tags": [],
+        "description": "Football All Star Card lineup honoring top performers with bold frames, badges, and stadium-grade presentation.",
+        "tags": [
+          "All-Star",
+          "Football",
+          "Series"
+        ],
         "image": "assets/img/Project/FootbalAllstar.png",
         "href": "projects/football-allstar-card.html",
         "ctaLabel": "View Project",
@@ -4883,8 +5182,12 @@
         "id": "ambition-football-card",
         "slug": "ambition-football-card",
         "title": "Ambition Football Card",
-        "description": "",
-        "tags": [],
+        "description": "Ambition Football Card series capturing rising talent and milestone moments in a collectible card format.",
+        "tags": [
+          "Football",
+          "Series",
+          "Collectible"
+        ],
         "image": "assets/img/Project/AmbitionFootball.png",
         "href": "projects/ambition-football-card.html",
         "ctaLabel": "View Project",
@@ -4900,8 +5203,12 @@
         "id": "breakthrough-football-card",
         "slug": "breakthrough-football-card",
         "title": "Breakthrough Football Card",
-        "description": "",
-        "tags": [],
+        "description": "Breakthrough Football Card edition spotlighting breakout seasons, standout stats, and limited-run visual treatments.",
+        "tags": [
+          "Football",
+          "Edition",
+          "Highlight"
+        ],
         "image": "assets/img/Project/BreakthroughFootball.png",
         "href": "projects/breakthrough-football-card.html",
         "ctaLabel": "View Project",
@@ -4917,8 +5224,12 @@
         "id": "vleague-card",
         "slug": "vleague-card",
         "title": "VLeague Card",
-        "description": "",
-        "tags": [],
+        "description": "VLeague Card designs rooted in domestic league identity — club colors, player portraits, and match-day energy.",
+        "tags": [
+          "VLeague",
+          "Football",
+          "Club"
+        ],
         "image": "assets/img/Project/VLeague.png",
         "href": "projects/vleague-card.html",
         "ctaLabel": "View Project",
@@ -4934,8 +5245,12 @@
         "id": "collectibles-card-design",
         "slug": "collectibles-card-design",
         "title": "Collectibles Card Design",
-        "description": "",
-        "tags": [],
+        "description": "Collectibles Card Design for creators and pop-culture IPs — premium frames, variants, and limited-edition finishes.",
+        "tags": [
+          "Collectibles",
+          "Entertainment",
+          "Premium"
+        ],
         "image": "assets/img/Project/CollectiblesCard.png",
         "href": "projects/collectibles-card-design.html",
         "ctaLabel": "View Project",

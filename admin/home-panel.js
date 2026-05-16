@@ -44,12 +44,21 @@ function setByPath(obj, path, value) {
 }
 
 const SOCIAL_LABELS = ["Email", "LinkedIn", "Viber", "Zalo", "GitHub", "Facebook", "Instagram"];
+const CONTACT_SOCIAL_LABELS = ["LinkedIn", "Zalo", "Facebook", "Instagram"];
 
 function renderSocialRow(s, i) {
   return `<div class="admin-repeater__card" data-social-index="${i}">
     <strong>Mạng xã hội ${i + 1}</strong>
     ${field("Nhãn (aria-label)", `social.${i}.label`, s?.label || SOCIAL_LABELS[i] || "")}
     ${field("Link", `social.${i}.href`, s?.href || "")}
+  </div>`;
+}
+
+function renderContactSocialRow(s, i) {
+  return `<div class="admin-repeater__card" data-contact-social-index="${i}">
+    <strong>${CONTACT_SOCIAL_LABELS[i] || `Social ${i + 1}`}</strong>
+    ${field("Nhãn (aria-label)", `contact.social.${i}.label`, s?.label || CONTACT_SOCIAL_LABELS[i] || "")}
+    ${field("Link", `contact.social.${i}.href`, s?.href || "")}
   </div>`;
 }
 
@@ -116,6 +125,8 @@ export function renderHomePanel(cms, panel) {
   const ds = h.designSystem || {};
   const prod = h.productShowcase || {};
   const contact = h.contact || {};
+  const contactSocial = contact.social || [];
+  const contactForm = contact.form || {};
   const social = h.social || [];
   const education = h.education || [];
   const experiences = h.experiences || [];
@@ -127,6 +138,9 @@ export function renderHomePanel(cms, panel) {
   while (steps.length < 6) steps.push({ title: "", body: "", image: "assets/img/placeholders/process-1.svg" });
   while (slides.length < 5) slides.push({ src: "assets/img/placeholders/project.svg", alt: "" });
   while (prodImgs.length < 5) prodImgs.push({ src: "assets/img/placeholders/project.svg", alt: "" });
+  while (contactSocial.length < 4) {
+    contactSocial.push({ label: CONTACT_SOCIAL_LABELS[contactSocial.length] || "", href: "" });
+  }
 
   panel.innerHTML = `
     <div class="admin-group">
@@ -235,7 +249,21 @@ export function renderHomePanel(cms, panel) {
       ${field("Email (hiển thị)", "contact.email", contact.email || "")}
       ${field("Link mail (mailto:…)", "contact.emailHref", contact.emailHref || "")}
       ${field("Tiêu đề social", "contact.socialTitle", contact.socialTitle || "Follow me on social")}
-      <p class="admin-hint">Social footer contact dùng chung link với mục Email/LinkedIn/Zalo ở hero (3 link đầu trong danh sách social).</p>
+      <h3 class="admin-subhead">Social — Contact (4 icon)</h3>
+      <div class="admin-repeater">
+        ${contactSocial.slice(0, 4).map((s, i) => renderContactSocialRow(s, i)).join("")}
+      </div>
+      <h3 class="admin-subhead">Form — Get in touch</h3>
+      ${field("Tiêu đề form", "contact.form.title", contactForm.title || "Get in touch")}
+      ${field("Nút gửi", "contact.form.submitLabel", contactForm.submitLabel || "Start a Project")}
+      ${field("Tên — nhãn", "contact.form.name.label", contactForm.name?.label || "Your Name")}
+      ${field("Tên — placeholder", "contact.form.name.placeholder", contactForm.name?.placeholder || "Enter your full name")}
+      ${field("SĐT — nhãn", "contact.form.phone.label", contactForm.phone?.label || "Your Number")}
+      ${field("SĐT — placeholder", "contact.form.phone.placeholder", contactForm.phone?.placeholder || "Enter your phone number")}
+      ${field("Email — nhãn", "contact.form.email.label", contactForm.email?.label || "Your Email")}
+      ${field("Email — placeholder", "contact.form.email.placeholder", contactForm.email?.placeholder || "Enter your email address")}
+      ${field("Tin nhắn — nhãn", "contact.form.message.label", contactForm.message?.label || "Your Message")}
+      ${field("Tin nhắn — placeholder", "contact.form.message.placeholder", contactForm.message?.placeholder || "Tell me about your project, goals, or collaboration idea...")}
     </div>
   `;
 
@@ -350,5 +378,8 @@ export function applyHomeExtras(cms) {
   }
   if (h.productShowcase?.images) {
     h.productShowcase.images = h.productShowcase.images.slice(0, 5);
+  }
+  if (h.contact?.social) {
+    h.contact.social = h.contact.social.slice(0, 4);
   }
 }

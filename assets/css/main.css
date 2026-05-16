@@ -1629,9 +1629,12 @@ body::-webkit-scrollbar {
   background: #fff;
   box-shadow: 0 4px 12px rgba(55, 35, 232, 0.08);
 }
-.hero-stats__tools-icon svg {
+.hero-stats__tools-icon svg,
+.hero-stats__tools-icon img {
   width: 24px;
   height: 24px;
+  display: block;
+  object-fit: contain;
 }
 
 /* Bottom skills + experience — Figma 460 + 764 + gap 20 */
@@ -2047,6 +2050,9 @@ body::-webkit-scrollbar {
 }
 
 .design-process__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   text-align: center;
   max-width: 900px;
   margin-inline: auto;
@@ -2589,6 +2595,16 @@ body::-webkit-scrollbar {
   width: 100%;
   max-width: 980px;
   margin-inline: auto;
+}
+.pd-hero__eyebrow {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #3723e8;
+  margin: 0;
+  text-align: center;
 }
 .pd-hero__title {
   font-family: "Inter", system-ui, sans-serif;
@@ -3790,6 +3806,7 @@ body:has(> main.pd-page--graphic) .pd-progress {
 .pd-lightbox__flip-btn.pd-lightbox__icon-btn svg {
   width: 22px;
   height: 22px;
+  transform: rotate(90deg);
 }
 
 .pd-back {

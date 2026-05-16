@@ -212,15 +212,62 @@ export function buildGridSection(detail, rootDir) {
   return buildGallerySection(d.imageFolder, label, rootDir);
 }
 
+const CLOSE_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+
+const NAV_PREV_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+const NAV_NEXT_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+const FLIP_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 16V4M7 4L3 8M7 4L11 8M17 8V20M17 20L21 16M17 20L13 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/** Masonry / single-image project detail lightbox */
+export const GALLERY_LIGHTBOX_HTML = `  <div class="pd-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="pd-lightbox__close" type="button" aria-label="Close image preview">
+      ${CLOSE_SVG}
+    </button>
+    <img class="pd-lightbox__img" src="" alt="" />
+  </div>`;
+
+/** Card showcase flip gallery (used with card-showcase.js) */
+export const CARD_LIGHTBOX_HTML = `  <div class="pd-lightbox pd-lightbox--card" role="dialog" aria-modal="true" aria-label="Card preview">
+    <button class="pd-lightbox__close" type="button" aria-label="Close card preview">
+      ${CLOSE_SVG}
+    </button>
+    <button class="pd-lightbox__nav pd-lightbox__prev pd-lightbox__cardnav" type="button" hidden aria-label="Previous card">
+      ${NAV_PREV_SVG}
+    </button>
+    <button class="pd-lightbox__nav pd-lightbox__next pd-lightbox__cardnav" type="button" hidden aria-label="Next card">
+      ${NAV_NEXT_SVG}
+    </button>
+    <div class="pd-lightbox__cardflip-wrap">
+      <div class="pd-lightbox__cardflip">
+        <div class="pd-lightbox__face pd-lightbox__face--front">
+          <img class="pd-lightbox__img" src="" alt="" />
+        </div>
+        <div class="pd-lightbox__face pd-lightbox__face--back">
+          <img class="pd-lightbox__img" src="" alt="" />
+        </div>
+      </div>
+    </div>
+    <button class="pd-lightbox__flip-btn pd-lightbox__icon-btn" type="button" aria-label="Xem mặt sau">
+      ${FLIP_SVG}
+    </button>
+  </div>`;
+
 export function buildGraphicPageHtml(card, detail, rootDir = process.cwd()) {
   const d = ensureGraphicDetail({ ...card, detail });
   const t = esc(card.title);
   const meta = esc(card.description || card.title || "");
-  const tags = (card.tags || []).slice(0, 4);
+  const tags = (card.tags || []).slice(0, 3);
   const tagsHtml = tags.map((tag) => `            <span class="pd-tag">${esc(tag)}</span>`).join("\n");
   const grid = buildGridSection(d, rootDir);
   const extraScript =
     d.layout === "cards" ? '\n  <script src="../assets/js/card-showcase.js"></script>' : "";
+  const lightboxHtml = d.layout === "cards" ? CARD_LIGHTBOX_HTML : GALLERY_LIGHTBOX_HTML;
 
   let html = `<!DOCTYPE html>
 <html lang="en">
@@ -260,12 +307,7 @@ ${grid}
     </div>
   </main>
 
-  <div class="pd-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button class="pd-lightbox__close" aria-label="Close image preview">
-      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    </button>
-    <img class="pd-lightbox__img" src="" alt="" />
-  </div>
+${lightboxHtml}
 
   <footer class="site-footer" data-include="../components/footer-inner.html"></footer>
   <div data-include="../components/backtotop.html"></div>

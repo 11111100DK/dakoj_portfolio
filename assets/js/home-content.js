@@ -259,12 +259,42 @@ export function applyHomeContent(home) {
       const st = document.querySelector(".contact-section__social-title");
       if (st) st.textContent = c.socialTitle;
     }
-    const contactSocial = document.querySelectorAll(".contact-section__social a");
-    (home.social || []).slice(0, contactSocial.length).forEach((s, i) => {
-      const a = contactSocial[i];
+    const contactSocialLinks = document.querySelectorAll(".contact-section__social a");
+    const socialItems = c.social?.length ? c.social : (home.social || []).filter((s) =>
+      ["linkedin", "zalo", "facebook", "instagram"].includes(String(s?.icon || "").toLowerCase())
+    );
+    socialItems.slice(0, contactSocialLinks.length).forEach((s, i) => {
+      const a = contactSocialLinks[i];
       if (!a || !s?.href) return;
       a.href = s.href;
       if (s.label) a.setAttribute("aria-label", s.label);
+      if (s.href.startsWith("http")) {
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      } else {
+        a.removeAttribute("target");
+        a.removeAttribute("rel");
+      }
     });
+
+    const formCfg = c.form;
+    if (formCfg) {
+      setText(".contact-form__title", formCfg.title);
+      const form = document.getElementById("contact-form");
+      const applyField = (id, field) => {
+        if (!field) return;
+        const input = document.getElementById(id);
+        if (!input) return;
+        const label = form?.querySelector(`label[for="${id}"]`);
+        if (field.label && label) label.textContent = field.label;
+        if (field.placeholder) input.placeholder = field.placeholder;
+      };
+      applyField("contact-name", formCfg.name);
+      applyField("contact-phone", formCfg.phone);
+      applyField("contact-email", formCfg.email);
+      applyField("contact-message", formCfg.message);
+      const submitLabel = form?.querySelector('button[type="submit"] span');
+      if (submitLabel && formCfg.submitLabel) submitLabel.textContent = formCfg.submitLabel;
+    }
   }
 }

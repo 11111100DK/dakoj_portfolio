@@ -19,9 +19,10 @@ function buildCard(project, variant) {
   const ctaLabel = project.ctaLabel || "View Case Study";
   const external = String(project.href || "").startsWith("http");
   const openInNewTab = external || variant === "ui" || variant === "graphic";
-  const linkAttrs = openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : "";
+  const newTabAttr = openInNewTab ? ' data-open-new-tab="true"' : "";
+  const cardClick = openInNewTab ? ' onclick="return window.portfolioNavigateProject(event)"' : "";
   return `
-<a class="project-card project-card--${variant}${tall}" href="${project.href}"${linkAttrs} data-project-card>
+<a class="project-card project-card--${variant}${tall}" href="${project.href}"${newTabAttr}${cardClick} data-project-card>
   <div class="project-card__bg" style="background-image:url('${project.image}')"></div>
   <div class="project-card__overlay" aria-hidden="true"></div>
   <div class="project-card__content">
@@ -245,6 +246,9 @@ function initNavActiveState() {
 }
 
 async function boot() {
+  if (window.__portfolioHomeBooted) return;
+  window.__portfolioHomeBooted = true;
+
   initIntroSplash();
   initOverlayScrollbar();
   initImageProtect();

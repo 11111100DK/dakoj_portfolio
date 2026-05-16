@@ -301,7 +301,7 @@ export function buildCaseStudyHtml(card, detail) {
   const sections = [];
 
   if (isVisible(vis, "hero")) {
-    sections.push(`        <section class="pd-hero" id="pd-hero" data-label="Overview" data-reveal>
+    sections.push(`        <section class="pd-hero" id="pd-hero" data-label="Intro" data-reveal>
           <div class="pd-tags pd-tags--center" data-reveal-stagger>
 ${tagsHtml(tags)}
           </div>
@@ -543,7 +543,7 @@ export function writeCaseStudyPage(rootDir, slug, html) {
 export function regenerateUiUxFromCms(cms, options = {}) {
   const rootDir = options.rootDir || process.cwd();
   const slugFilter = options.slug ? String(options.slug) : null;
-  const skip = new Set([REFERENCE_SLUG, ...(options.skipSlugs || [])]);
+  const skip = new Set(options.skipSlugs || []);
   const list = [...(cms.projects?.uiUx || [])].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const written = [];
 

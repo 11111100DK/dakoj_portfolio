@@ -300,6 +300,7 @@ async function saveCms() {
         syncProjects: true,
         regenerateUiUx: true,
         regenerateGraphic: true,
+        regenerateIndex: true,
       }),
     });
     if (res.status === 404) {
@@ -312,6 +313,7 @@ async function saveCms() {
     const parts = ["Đã lưu cms.json + projects-data.js"];
     if (nu > 0) parts.push(`${nu} trang UI/UX`);
     if (ng > 0) parts.push(`${ng} trang Graphic`);
+    if (body.indexHtmlWritten) parts.push("index.html");
     setStatus(parts.join(" + "), "ok");
   } catch (e) {
     setStatus(e.message, "err");

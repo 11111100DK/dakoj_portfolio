@@ -17,6 +17,7 @@ import {
   syncProjectsDataFile,
   syncUiUxCaseStudyPages,
   syncGraphicProjectPages,
+  syncIndexHtmlFromCms,
   UPLOAD_DIR,
   CMS_PATH,
 } from "./scripts/cms-lib.mjs";
@@ -219,6 +220,20 @@ async function handleAdminCmsPut(req, res) {
         );
       }
     }
+    let indexHtml = null;
+    if (payload.regenerateIndex !== false) {
+      try {
+        indexHtml = await syncIndexHtmlFromCms(payload.data);
+      } catch (e) {
+        res.writeHead(500);
+        return res.end(
+          JSON.stringify({
+            ok: false,
+            error: `Lưu cms OK nhưng ghi index.html lỗi: ${e.message || e}`,
+          })
+        );
+      }
+    }
     res.writeHead(200);
     return res.end(
       JSON.stringify({
@@ -226,6 +241,7 @@ async function handleAdminCmsPut(req, res) {
         updatedAt: payload.data.updatedAt,
         uiUxPagesWritten: uiUxPages?.written?.length ?? 0,
         graphicPagesWritten: graphicPages?.written?.length ?? 0,
+        indexHtmlWritten: indexHtml?.written === true,
       })
     );
   } catch (e) {

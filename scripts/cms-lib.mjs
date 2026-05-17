@@ -94,3 +94,9 @@ export async function syncGraphicProjectPages(cms, options = {}) {
   const { regenerateGraphicFromCms } = await import("./graphic-detail-lib.mjs");
   return regenerateGraphicFromCms(cms, { rootDir: process.cwd(), ...options });
 }
+
+/** Bake cms.home into index.html (same fields as runtime home-content.js). */
+export async function syncIndexHtmlFromCms(cms, options = {}) {
+  const { syncIndexHtmlFromCms: sync } = await import("./home-index-lib.mjs");
+  return sync(cms, { rootDir: process.cwd(), ...options });
+}

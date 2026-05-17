@@ -8,6 +8,14 @@ import { applyHomeContent } from "../assets/js/home-content-apply.mjs";
 
 const SYNC_MARKER = "<!-- cms-home-sync -->";
 
+function upsertSyncComment(html) {
+  const comment = `${SYNC_MARKER}`;
+  if (html.includes(SYNC_MARKER)) {
+    return html.replace(/<!-- cms-home-sync[^>]*-->\s*/g, `${comment}\n  `);
+  }
+  return html.replace(/<head>/i, `<head>\n  ${comment}\n  `);
+}
+
 export function syncIndexHtmlFromCms(cms, options = {}) {
   const rootDir = options.rootDir || process.cwd();
   const indexPath = path.join(rootDir, "index.html");
@@ -33,17 +41,7 @@ export function syncIndexHtmlFromCms(cms, options = {}) {
   let out = doctype + htmlEl.outerHTML;
   if (!out.endsWith("\n")) out += "\n";
 
-  if (!out.includes(SYNC_MARKER)) {
-    out = out.replace(
-      /<head>/i,
-      `<head>\n  ${SYNC_MARKER} last synced from data/cms.json`,
-    );
-  } else {
-    out = out.replace(
-      /<!-- cms-home-sync -->[^\n]*/,
-      `${SYNC_MARKER} last synced from data/cms.json`,
-    );
-  }
+  out = upsertSyncComment(out);
 
   fs.writeFileSync(indexPath, out, "utf8");
   return { path: indexPath, written: true };

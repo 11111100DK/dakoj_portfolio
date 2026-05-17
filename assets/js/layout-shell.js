@@ -6,33 +6,44 @@ import { initImageProtect } from "./image-protect.js";
 import { initImageLightbox } from "./image-lightbox.js";
 
 async function initMobileNav() {
+  const header = document.querySelector(".site-header");
   const toggle = document.querySelector(".nav-toggle");
   const drawer = document.querySelector(".mobile-drawer");
   if (!toggle || !drawer) return;
 
   const panel = drawer.querySelector(".mobile-drawer__panel");
+  const closeBtn = drawer.querySelector("[data-mobile-drawer-close]");
+
+  const closeMenu = () => {
+    toggle.setAttribute("aria-expanded", "false");
+    drawer.classList.remove("is-open");
+    header?.classList.remove("is-menu-open");
+    document.body.style.overflow = "";
+  };
 
   toggle.addEventListener("click", () => {
     const open = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!open));
-    drawer.classList.toggle("is-open", !open);
-    document.body.style.overflow = !open ? "hidden" : "";
+    if (open) {
+      closeMenu();
+      return;
+    }
+    toggle.setAttribute("aria-expanded", "true");
+    drawer.classList.add("is-open");
+    header?.classList.add("is-menu-open");
+    header?.classList.remove("is-hidden");
+    document.body.style.overflow = "hidden";
   });
 
   drawer.addEventListener("click", (e) => {
     if (e.target === drawer) {
-      toggle.setAttribute("aria-expanded", "false");
-      drawer.classList.remove("is-open");
-      document.body.style.overflow = "";
+      closeMenu();
     }
   });
 
+  closeBtn?.addEventListener("click", closeMenu);
+
   panel?.querySelectorAll("a").forEach((a) => {
-    a.addEventListener("click", () => {
-      toggle.setAttribute("aria-expanded", "false");
-      drawer.classList.remove("is-open");
-      document.body.style.overflow = "";
-    });
+    a.addEventListener("click", closeMenu);
   });
 }
 

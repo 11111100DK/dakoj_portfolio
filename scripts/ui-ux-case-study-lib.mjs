@@ -4,7 +4,7 @@
 import fs from "fs";
 import path from "path";
 
-export const REFERENCE_SLUG = "connectortag";
+export const REFERENCE_SLUG = "sampleproject";
 
 export const SECTION_KEYS = [
   "hero",
@@ -16,8 +16,16 @@ export const SECTION_KEYS = [
   "wireframes",
   "uidesign",
   "designsystem",
+  "impact",
   "explore",
 ];
+
+const META_ICONS = {
+  platform: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" stroke="#888" stroke-width="1.5"/><path d="M6 10h8M6 7h8M6 13h5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  industry: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  team: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="7" r="2.5" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="8" r="2" stroke="#888" stroke-width="1.5"/><path d="M3 16c0-2.761 2.239-4 5-4s5 1.239 5 4" stroke="#888" stroke-width="1.5"/><path d="M14 13c1.657 0 3 .895 3 2.5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  timeline: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+};
 
 const BTN_ICON = `<svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>`;
 
@@ -78,7 +86,9 @@ export function createDefaultDetail(card, next) {
   return {
     sectionVisibility: defaultSectionVisibility(),
     hero: {
+      eyebrow: lead,
       exploreUrl: "#",
+      exploreCta: "Explore Project",
       coverImages: [defaultImage(heroSrc, `${title} — Hero cover`)],
     },
     overview: {
@@ -86,8 +96,10 @@ export function createDefaultDetail(card, next) {
       platform: "Web App",
       industry: "Digital Product",
       team: "4 Members",
+      timeline: "3 Months",
+      teamStructure: ["1 Product Manager", "2 Developers", "1 Product Designer (Me)"],
       logoImage: "assets/img/placeholders/logo-client.svg",
-      role: "Product Designer - End-to-End",
+      role: "Product Designer — End-to-End",
       checklist: [
         "Led discovery, IA, and UX strategy",
         "Designed user flows, wireframes, and UI",
@@ -99,23 +111,31 @@ export function createDefaultDetail(card, next) {
       hmw: `How might we make ${title} simple, clear, and reliable?`,
     },
     problem: {
-      intro: "Users need a focused product experience that respects their time and mental load.",
+      intro: "",
       pains: DEFAULT_PAINS.map((p) => ({ ...p })),
-      goalsIntro:
-        "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
       bizGoals: ["Validate product-market fit", "Improve activation and retention", "Reduce support load"],
-      projGoals: ["Ship a focused MVP", "Design scalable UI patterns", "Enable fast iteration post-launch"],
       userGoals: ["Complete tasks with confidence", "Understand system status", "Achieve outcomes faster"],
     },
     research: {
-      featureIntro:
+      summaryIntro:
         "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-      featureImages: [ph("research-feature-analysis.svg", `${title} feature analysis`)],
-      worksWell: DEFAULT_WORKS_WELL.map((w) => ({ ...w })),
-      functionalNeeds: "Users need reliable paths to complete their primary jobs with minimal friction.",
-      painItems: ["Friction in core flows", "Unclear status and feedback", "Fragmented tools"],
-      gainItems: ["Faster outcomes", "Confidence in system state", "One place to get work done"],
-      emotionalNeeds: "Users want clarity, trust, and a sense of control — especially on mobile.",
+      featureImages: [ph("research-feature-analysis.svg", `${title} research summary`)],
+      keyInsights: [
+        { label: "Insight 01", body: "Users prefer transparency in how the product works." },
+        { label: "Insight 02", body: "Shared context creates stronger engagement." },
+        { label: "Insight 03", body: "Reduced cognitive load improves completion rates." },
+      ],
+      userQuotes: [
+        '"The current flow takes too many steps."',
+        '"I need clarity before I commit."',
+        '"I want one place to get this done."',
+      ],
+      functionalNeedsList: [
+        "Reliable paths to complete primary jobs",
+        "Clear status and feedback",
+        "Fast setup with minimal friction",
+      ],
+      emotionalNeedsList: ["Clarity", "Trust", "Confidence", "Efficiency"],
     },
     sitemap: {
       intro: "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
@@ -141,10 +161,21 @@ export function createDefaultDetail(card, next) {
       intro: "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
       images: [ph("design-system.svg", `${title} design system`)],
     },
+    impact: {
+      outcomes: [
+        "Simplified core user flows",
+        "Reduced friction in key tasks",
+        "Improved clarity for stakeholders",
+        "Built scalable MVP foundation",
+      ],
+      improvements: ["Clearer information hierarchy", "Faster discovery paths", "Better engagement potential"],
+      future: ["AI-assisted recommendations", "Expanded modules", "Deeper personalization", "Community features"],
+    },
     explore: {
-      title: "Explore Website",
-      text: lead,
+      title: "Explore Product",
+      text: `Explore the live experience of ${title} and see how the product works in practice.`,
       exploreUrl: "#",
+      ctaLabel: "Visit Website",
       images: [ph("product-live.svg", `${title} live product`)],
     },
     next: next
@@ -190,13 +221,82 @@ export function ensureProjectDetail(card, orderedUiUx) {
   return createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
 }
 
+function asLines(val) {
+  if (Array.isArray(val)) return val.filter(Boolean);
+  if (typeof val === "string" && val.trim()) return [val.trim()];
+  return [];
+}
+
+/** Migrate legacy CMS detail fields → sample-project layout schema. */
+export function migrateDetail(detail, base) {
+  const d = { ...detail };
+  const hero = { ...base.hero, ...(d.hero || {}) };
+  if (!hero.eyebrow) hero.eyebrow = base.hero.eyebrow;
+  if (!hero.exploreCta) hero.exploreCta = "Explore Project";
+
+  const overview = { ...base.overview, ...(d.overview || {}) };
+  if (!overview.timeline) overview.timeline = base.overview.timeline;
+  if (!overview.teamStructure?.length) overview.teamStructure = base.overview.teamStructure;
+
+  const problem = { ...base.problem, ...(d.problem || {}) };
+  if (!problem.bizGoals?.length && d.problem?.projGoals?.length) {
+    problem.bizGoals = [...(d.problem.projGoals || [])];
+  }
+
+  const research = { ...base.research, ...(d.research || {}) };
+  if (!research.summaryIntro) research.summaryIntro = d.research?.featureIntro || base.research.summaryIntro;
+  if (!research.keyInsights?.length && d.research?.worksWell?.length) {
+    research.keyInsights = d.research.worksWell.map((w, i) => ({
+      label: String(w.title || `Insight ${String(i + 1).padStart(2, "0")}`).replace(/^\d+\.\s*/, "Insight "),
+      body: w.body || "",
+    }));
+  }
+  if (!research.userQuotes?.length) research.userQuotes = base.research.userQuotes;
+  if (!research.functionalNeedsList?.length) {
+    research.functionalNeedsList =
+      asLines(d.research?.functionalNeedsList).length > 0
+        ? asLines(d.research.functionalNeedsList)
+        : asLines(d.research?.functionalNeeds).length > 0
+          ? asLines(d.research.functionalNeeds)
+          : asLines(d.research?.painItems).length > 0
+            ? asLines(d.research.painItems)
+            : base.research.functionalNeedsList;
+  }
+  if (!research.emotionalNeedsList?.length) {
+    research.emotionalNeedsList =
+      asLines(d.research?.emotionalNeedsList).length > 0
+        ? asLines(d.research.emotionalNeedsList)
+        : asLines(d.research?.emotionalNeeds).length > 0
+          ? asLines(d.research.emotionalNeeds)
+          : asLines(d.research?.gainItems).length > 0
+            ? asLines(d.research.gainItems)
+            : base.research.emotionalNeedsList;
+  }
+
+  const impact = { ...base.impact, ...(d.impact || {}) };
+  const explore = { ...base.explore, ...(d.explore || {}) };
+  if (!explore.title || explore.title === "Explore Website") explore.title = "Explore Product";
+  if (!explore.ctaLabel) explore.ctaLabel = "Visit Website";
+
+  return {
+    ...d,
+    hero,
+    overview,
+    problem,
+    research,
+    impact,
+    explore,
+  };
+}
+
 export function normalizeDetail(card, detail, orderedUiUx) {
   const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
   const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
   const base = createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
   const d = detail && typeof detail === "object" ? detail : {};
-  const vis = { ...base.sectionVisibility, ...(d.sectionVisibility || {}) };
-  const merge = (key, fallback) => ({ ...fallback, ...(d[key] || {}) });
+  const migrated = migrateDetail(d, base);
+  const vis = { ...base.sectionVisibility, ...(migrated.sectionVisibility || {}) };
+  const merge = (key, fallback) => ({ ...fallback, ...(migrated[key] || {}) });
   return {
     sectionVisibility: vis,
     hero: merge("hero", base.hero),
@@ -208,8 +308,9 @@ export function normalizeDetail(card, detail, orderedUiUx) {
     wireframes: merge("wireframes", base.wireframes),
     uidesign: merge("uidesign", base.uidesign),
     designsystem: merge("designsystem", base.designsystem),
+    impact: merge("impact", base.impact),
     explore: merge("explore", base.explore),
-    next: { ...base.next, ...(d.next || {}) },
+    next: { ...base.next, ...(migrated.next || {}) },
   };
 }
 
@@ -285,6 +386,26 @@ function isVisible(vis, key) {
   return vis[key] !== false;
 }
 
+function metaCard(label, value, iconKey) {
+  const icon = META_ICONS[iconKey] || META_ICONS.platform;
+  return `            <div class="pd-card"><div class="pd-card__label-row">${icon}<span class="pd-card__label">${esc(label)}</span></div><p class="pd-card__value">${esc(value)}</p></div>`;
+}
+
+function insightCards(items) {
+  return (items || [])
+    .map(
+      (x) =>
+        `            <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">${esc(x.label)}</p><p class="pd-card__body">${esc(x.body)}</p></div>`
+    )
+    .join("\n");
+}
+
+function quoteCards(quotes) {
+  return (quotes || [])
+    .map((q) => `            <div class="pd-card pd-card--highlight"><p class="pd-card__note">${esc(q)}</p></div>`)
+    .join("\n");
+}
+
 export function buildCaseStudyHtml(card, detail) {
   const d = detail;
   const vis = d.sectionVisibility || defaultSectionVisibility();
@@ -294,6 +415,9 @@ export function buildCaseStudyHtml(card, detail) {
   const heroImg = toPageSrc((d.hero.coverImages || [])[0]?.src || card.image);
   const exploreHero = esc(d.hero.exploreUrl || "#");
   const exploreFooter = esc(d.explore.exploreUrl || d.hero.exploreUrl || "#");
+  const heroEyebrow = esc(d.hero.eyebrow || card.description || "");
+  const heroCta = esc(d.hero.exploreCta || "Explore Project");
+  const exploreCta = esc(d.explore.ctaLabel || "Visit Website");
   const pains = (d.problem.pains || []).map((x, i) => painCard(x, String(i + 1)));
   const nextSlug = esc(d.next?.slug || "");
   const nextTitle = esc(d.next?.title || "");
@@ -307,12 +431,12 @@ ${tagsHtml(tags)}
           </div>
           <div class="pd-hero__text">
             <h1 class="pd-hero__title">${t}</h1>
-            <p class="pd-hero__lead">${meta}</p>
+            <p class="pd-hero__eyebrow">${heroEyebrow}</p>
           </div>
           <div class="pd-hero__cover-wrap">
-            <img class="pd-hero__img" src="${esc(heroImg)}" alt="${t} - Hero cover" width="1244" height="700" loading="lazy" />
+            <img class="pd-hero__img" src="${esc(heroImg)}" alt="${t} — Hero cover" width="1244" height="700" loading="lazy" />
             <a href="${exploreHero}" target="_blank" rel="noopener noreferrer" class="pd-hero__cta btn" aria-label="Explore live project">
-              <span>Explore</span>
+              <span>${heroCta}</span>
               <span class="btn__icon-wrap">${BTN_ICON}</span>
             </a>
           </div>
@@ -326,10 +450,17 @@ ${tagsHtml(tags)}
           <div class="pd-body">
 ${bodyParagraphs(ov.paragraphs)}
           </div>
-          <div class="pd-grid-3" data-reveal-stagger>
-            <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" stroke="#888" stroke-width="1.5"/><path d="M6 10h8M6 7h8M6 13h5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Platform</span></div><p class="pd-card__value">${esc(ov.platform)}</p></div>
-            <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Industry</span></div><p class="pd-card__value">${esc(ov.industry)}</p></div>
-            <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="7" r="2.5" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="8" r="2" stroke="#888" stroke-width="1.5"/><path d="M3 16c0-2.761 2.239-4 5-4s5 1.239 5 4" stroke="#888" stroke-width="1.5"/><path d="M14 13c1.657 0 3 .895 3 2.5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Team Size</span></div><p class="pd-card__value">${esc(ov.team)}</p></div>
+          <div class="pd-overview-meta-row" data-reveal-stagger>
+            <div class="pd-overview-meta-grid">
+${metaCard("Platform", ov.platform, "platform")}
+${metaCard("Industry", ov.industry, "industry")}
+${metaCard("Team Size", ov.team, "team")}
+${metaCard("Timeline", ov.timeline, "timeline")}
+            </div>
+            <div class="pd-card pd-card--highlight pd-overview-team">
+              <p class="pd-card__label pd-card__label--primary">Team Structure</p>
+              <ul class="pd-card__list pd-card__list--lg">${li(ov.teamStructure).replace(/^\s+/gm, "")}</ul>
+            </div>
           </div>
           <div class="pd-two-cols" data-reveal-stagger>
             <div class="pd-two-cols__col">
@@ -362,55 +493,47 @@ ${li(ov.users)}
   if (isVisible(vis, "problem")) {
     const pr = d.problem;
     sections.push(`        <section class="pd-section" id="pd-problem" data-label="Problem" data-reveal>
-          <h2 class="pd-section__title">Problem</h2>
+          <h2 class="pd-section__title">Problem &amp; Goals</h2>
           <h3 class="pd-section__subtitle">User Pain Points</h3>
-          <div class="pd-body"><p>${esc(pr.intro)}</p></div>
           <div class="pd-grid-3" data-reveal-stagger>
 ${pains.join("\n")}
           </div>
           <h3 class="pd-section__subtitle">Project Goals</h3>
-          <div class="pd-body"><p>${esc(pr.goalsIntro)}</p></div>
-          <div class="pd-grid-3" data-reveal-stagger>
-            <div class="pd-card pd-card--sm-radius"><p class="pd-card__label pd-card__label--primary">Business Goals</p><ul class="pd-card__list">${li(pr.bizGoals).replace(/^\s+/gm, "")}</ul></div>
-            <div class="pd-card pd-card--highlight pd-card--sm-radius"><p class="pd-card__label pd-card__label--primary">Project Goals</p><ul class="pd-card__list">${li(pr.projGoals).replace(/^\s+/gm, "")}</ul></div>
-            <div class="pd-card pd-card--sm-radius"><p class="pd-card__label pd-card__label--primary">User Goals</p><ul class="pd-card__list">${li(pr.userGoals).replace(/^\s+/gm, "")}</ul></div>
+          <div class="pd-grid-2" data-reveal-stagger>
+            <div class="pd-card pd-card--sm-radius"><p class="pd-card__label pd-card__label--primary">Business Goals</p><ul class="pd-card__list pd-card__list--lg">${li(pr.bizGoals).replace(/^\s+/gm, "")}</ul></div>
+            <div class="pd-card pd-card--highlight pd-card--sm-radius"><p class="pd-card__label pd-card__label--primary">User Goals</p><ul class="pd-card__list pd-card__list--lg">${li(pr.userGoals).replace(/^\s+/gm, "")}</ul></div>
           </div>
         </section>`);
   }
 
   if (isVisible(vis, "research")) {
     const r = d.research;
-    const works = (r.worksWell || [])
-      .map(
-        (w) =>
-          `            <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">${esc(w.title)}</p><p class="pd-card__body">${esc(w.body)}</p><p class="pd-card__note">${esc(w.note)}</p></div>`
-      )
-      .join("\n");
     sections.push(`        <section class="pd-section" id="pd-research" data-label="Research" data-reveal>
           <h2 class="pd-section__title">Research &amp; Insights</h2>
-          <h3 class="pd-section__subtitle">Feature Analysis</h3>
-          <div class="pd-body"><p>${esc(r.featureIntro)}</p></div>
+          <h3 class="pd-section__subtitle">Research Summary</h3>
+          <div class="pd-body"><p>${esc(r.summaryIntro)}</p></div>
 ${imagesStack(r.featureImages, "tall")}
-          <h3 class="pd-section__subtitle">What Works Well</h3>
+          <h3 class="pd-section__subtitle">Key Insights</h3>
           <div class="pd-grid-3--gap24" data-reveal-stagger>
-${works}
+${insightCards(r.keyInsights)}
+          </div>
+          <h3 class="pd-section__subtitle">User Quotes</h3>
+          <div class="pd-grid-3--gap24" data-reveal-stagger>
+${quoteCards(r.userQuotes)}
           </div>
           <h3 class="pd-section__subtitle">User Needs</h3>
-          <div class="pd-three-cols" data-reveal-stagger>
-            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><p class="pd-card__body">${esc(r.functionalNeeds)}</p></div>
-            <div class="pd-three-cols__col">
-              <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">Pain</p><ul class="pd-card__list pd-card__list--italic">${li(r.painItems).replace(/^\s+/gm, "")}</ul></div>
-              <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">Gain</p><ul class="pd-card__list pd-card__list--italic">${li(r.gainItems).replace(/^\s+/gm, "")}</ul></div>
-            </div>
-            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><p class="pd-card__body">${esc(r.emotionalNeeds)}</p></div>
+          <div class="pd-grid-2" data-reveal-stagger>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.functionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.emotionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
           </div>
         </section>`);
   }
 
+
   if (isVisible(vis, "sitemap")) {
     const s = d.sitemap;
-    sections.push(`        <section class="pd-section" id="pd-sitemap" data-label="Site Map" data-reveal>
-          <h2 class="pd-section__title">Site Map</h2>
+    sections.push(`        <section class="pd-section" id="pd-sitemap" data-label="IA" data-reveal>
+          <h2 class="pd-section__title">Information Architecture</h2>
           <div class="pd-body"><p>${esc(s.intro)}</p></div>
 ${imagesStack(s.images, "wide")}
         </section>`);
@@ -420,7 +543,9 @@ ${imagesStack(s.images, "wide")}
     const u = d.userflow;
     sections.push(`        <section class="pd-section" id="pd-userflow" data-label="User Flow" data-reveal>
           <h2 class="pd-section__title">User Flow</h2>
-          <div class="pd-body"><p>${esc(u.intro)}</p></div>
+          <div class="pd-body">
+            <p>${esc(u.intro)}</p>
+          </div>
 ${imagesStack(u.images, "wide")}
         </section>`);
   }
@@ -436,19 +561,14 @@ ${imagesStack(w.images, "wide")}
 
   if (isVisible(vis, "uidesign")) {
     const ui = d.uidesign;
-    const grid = (ui.gridImages || []).filter((img) => img?.src);
-    const gridHtml = grid.length
-      ? `          <div class="pd-grid-2" data-reveal-stagger>
-${grid.map((img) => `            <div class="pd-image pd-image--wide" data-lightbox><img src="${esc(toPageSrc(img.src))}" alt="${esc(img.alt)}" loading="lazy" /></div>`).join("\n")}
-          </div>`
-      : "";
+    const uiAll = [...(ui.images || []), ...(ui.gridImages || [])].filter((img) => img?.src);
     sections.push(`        <section class="pd-section" id="pd-uidesign" data-label="UI Design" data-reveal>
           <h2 class="pd-section__title">UI Design</h2>
           <div class="pd-body"><p>${esc(ui.intro)}</p></div>
-${imagesStack(ui.images, "wide")}
-${gridHtml}
+${imagesStack(uiAll, "wide")}
         </section>`);
   }
+
 
   if (isVisible(vis, "designsystem")) {
     const ds = d.designsystem;
@@ -459,14 +579,27 @@ ${imagesStack(ds.images, "wide")}
         </section>`);
   }
 
+  if (isVisible(vis, "impact")) {
+    const im = d.impact;
+    sections.push(`        <section class="pd-section" id="pd-impact" data-label="Impact" data-reveal>
+          <h2 class="pd-section__title">Impact</h2>
+          <h3 class="pd-section__subtitle">Product Impact</h3>
+          <div class="pd-grid-3--gap24" data-reveal-stagger>
+            <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">Outcomes</p><ul class="pd-card__list">${li(im.outcomes).replace(/^\s+/gm, "")}</ul></div>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Product Improvements</p><ul class="pd-card__list">${li(im.improvements).replace(/^\s+/gm, "")}</ul></div>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Future Expansion</p><ul class="pd-card__list">${li(im.future).replace(/^\s+/gm, "")}</ul></div>
+          </div>
+        </section>`);
+  }
+
   if (isVisible(vis, "explore")) {
     const ex = d.explore;
     sections.push(`        <section class="pd-section" id="pd-explore" data-label="Live Product" data-reveal>
-          <h2 class="pd-section__title">${esc(ex.title || "Explore Website")}</h2>
+          <h2 class="pd-section__title">${esc(ex.title || "Explore Product")}</h2>
           <div class="pd-cta-row">
             <p class="pd-cta-row__text">${esc(ex.text || meta)}</p>
             <a href="${exploreFooter}" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Explore live product">
-              <span>Explore</span>
+              <span>${exploreCta}</span>
               <span class="btn__icon-wrap">${BTN_ICON}</span>
             </a>
           </div>

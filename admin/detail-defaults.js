@@ -21,24 +21,6 @@ const DEFAULT_PAINS = [
   },
 ];
 
-const DEFAULT_WORKS_WELL = [
-  {
-    title: "1. Clear Task Focus",
-    body: "Primary journeys are prioritized over edge cases in the MVP.",
-    note: "→ Users complete key tasks with fewer steps.",
-  },
-  {
-    title: "2. Predictable Patterns",
-    body: "Shared components reduce learning cost across screens.",
-    note: "→ Faster build and QA for the team.",
-  },
-  {
-    title: "3. Scalable Structure",
-    body: "IA and UI system support future modules without redesigning the shell.",
-    note: "→ Room to grow post-launch.",
-  },
-];
-
 function defaultImage(src, alt) {
   return { src, alt: alt || "" };
 }
@@ -60,6 +42,7 @@ export function createDefaultDetail(card, next) {
       "wireframes",
       "uidesign",
       "designsystem",
+      "impact",
       "explore",
     ].map((k) => [k, true])
   );
@@ -67,7 +50,9 @@ export function createDefaultDetail(card, next) {
   return {
     sectionVisibility,
     hero: {
+      eyebrow: lead,
       exploreUrl: "#",
+      exploreCta: "Explore Project",
       coverImages: [defaultImage(heroSrc, `${title} — Hero cover`)],
     },
     overview: {
@@ -75,8 +60,10 @@ export function createDefaultDetail(card, next) {
       platform: "Web App",
       industry: "Digital Product",
       team: "4 Members",
+      timeline: "3 Months",
+      teamStructure: ["1 Product Manager", "2 Developers", "1 Product Designer (Me)"],
       logoImage: "assets/img/placeholders/logo-client.svg",
-      role: "Product Designer - End-to-End",
+      role: "Product Designer — End-to-End",
       checklist: [
         "Led discovery, IA, and UX strategy",
         "Designed user flows, wireframes, and UI",
@@ -88,23 +75,31 @@ export function createDefaultDetail(card, next) {
       hmw: `How might we make ${title} simple, clear, and reliable?`,
     },
     problem: {
-      intro: "Users need a focused product experience that respects their time and mental load.",
+      intro: "",
       pains: DEFAULT_PAINS.map((p) => ({ ...p })),
-      goalsIntro:
-        "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
       bizGoals: ["Validate product-market fit", "Improve activation and retention", "Reduce support load"],
-      projGoals: ["Ship a focused MVP", "Design scalable UI patterns", "Enable fast iteration post-launch"],
       userGoals: ["Complete tasks with confidence", "Understand system status", "Achieve outcomes faster"],
     },
     research: {
-      featureIntro:
+      summaryIntro:
         "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-      featureImages: [ph("research-feature-analysis.svg", `${title} feature analysis`)],
-      worksWell: DEFAULT_WORKS_WELL.map((w) => ({ ...w })),
-      functionalNeeds: "Users need reliable paths to complete their primary jobs with minimal friction.",
-      painItems: ["Friction in core flows", "Unclear status and feedback", "Fragmented tools"],
-      gainItems: ["Faster outcomes", "Confidence in system state", "One place to get work done"],
-      emotionalNeeds: "Users want clarity, trust, and a sense of control — especially on mobile.",
+      featureImages: [ph("research-feature-analysis.svg", `${title} research summary`)],
+      keyInsights: [
+        { label: "Insight 01", body: "Users prefer transparency in how the product works." },
+        { label: "Insight 02", body: "Shared context creates stronger engagement." },
+        { label: "Insight 03", body: "Reduced cognitive load improves completion rates." },
+      ],
+      userQuotes: [
+        '"The current flow takes too many steps."',
+        '"I need clarity before I commit."',
+        '"I want one place to get this done."',
+      ],
+      functionalNeedsList: [
+        "Reliable paths to complete primary jobs",
+        "Clear status and feedback",
+        "Fast setup with minimal friction",
+      ],
+      emotionalNeedsList: ["Clarity", "Trust", "Confidence", "Efficiency"],
     },
     sitemap: {
       intro: "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
@@ -130,18 +125,103 @@ export function createDefaultDetail(card, next) {
       intro: "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
       images: [ph("design-system.svg", `${title} design system`)],
     },
+    impact: {
+      outcomes: [
+        "Simplified core user flows",
+        "Reduced friction in key tasks",
+        "Improved clarity for stakeholders",
+        "Built scalable MVP foundation",
+      ],
+      improvements: ["Clearer information hierarchy", "Faster discovery paths", "Better engagement potential"],
+      future: ["AI-assisted recommendations", "Expanded modules", "Deeper personalization", "Community features"],
+    },
     explore: {
-      title: "Explore Website",
-      text: lead,
+      title: "Explore Product",
+      text: `Explore the live experience of ${title} and see how the product works in practice.`,
       exploreUrl: "#",
+      ctaLabel: "Visit Website",
       images: [ph("product-live.svg", `${title} live product`)],
     },
     next: next ? { slug: next.slug, title: next.title } : { slug: "", title: "" },
   };
 }
 
+function asLines(val) {
+  if (Array.isArray(val)) return val.filter(Boolean);
+  if (typeof val === "string" && val.trim()) return [val.trim()];
+  return [];
+}
+
+/** Align legacy detail JSON with sample-project schema (browser admin). */
+export function migrateDetailForAdmin(detail, card, orderedUiUx) {
+  const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
+  const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
+  const base = createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
+  const d = detail && typeof detail === "object" ? { ...detail } : {};
+  const vis = { ...base.sectionVisibility, ...(d.sectionVisibility || {}) };
+
+  const hero = { ...base.hero, ...(d.hero || {}) };
+  if (!hero.eyebrow) hero.eyebrow = card.description || base.hero.eyebrow;
+  if (!hero.exploreCta) hero.exploreCta = "Explore Project";
+
+  const overview = { ...base.overview, ...(d.overview || {}) };
+  if (!overview.timeline) overview.timeline = base.overview.timeline;
+  if (!overview.teamStructure?.length) overview.teamStructure = base.overview.teamStructure;
+
+  const problem = { ...base.problem, ...(d.problem || {}) };
+
+  const research = { ...base.research, ...(d.research || {}) };
+  if (!research.summaryIntro) research.summaryIntro = d.research?.featureIntro || base.research.summaryIntro;
+  if (!research.keyInsights?.length && d.research?.worksWell?.length) {
+    research.keyInsights = d.research.worksWell.map((w, i) => ({
+      label: String(w.title || `Insight ${String(i + 1).padStart(2, "0")}`),
+      body: w.body || "",
+    }));
+  }
+  if (!research.functionalNeedsList?.length) {
+    research.functionalNeedsList =
+      asLines(d.research?.functionalNeeds).length > 0
+        ? asLines(d.research.functionalNeeds)
+        : asLines(d.research?.painItems).length > 0
+          ? asLines(d.research.painItems)
+          : base.research.functionalNeedsList;
+  }
+  if (!research.emotionalNeedsList?.length) {
+    research.emotionalNeedsList =
+      asLines(d.research?.emotionalNeeds).length > 0
+        ? asLines(d.research.emotionalNeeds)
+        : asLines(d.research?.gainItems).length > 0
+          ? asLines(d.research.gainItems)
+          : base.research.emotionalNeedsList;
+  }
+  if (!research.userQuotes?.length) research.userQuotes = base.research.userQuotes;
+
+  const impact = { ...base.impact, ...(d.impact || {}) };
+  const explore = { ...base.explore, ...(d.explore || {}) };
+  if (!explore.title || explore.title === "Explore Website") explore.title = "Explore Product";
+  if (!explore.ctaLabel) explore.ctaLabel = "Visit Website";
+
+  return {
+    sectionVisibility: vis,
+    hero,
+    overview,
+    problem,
+    research,
+    sitemap: { ...base.sitemap, ...(d.sitemap || {}) },
+    userflow: { ...base.userflow, ...(d.userflow || {}) },
+    wireframes: { ...base.wireframes, ...(d.wireframes || {}) },
+    uidesign: { ...base.uidesign, ...(d.uidesign || {}) },
+    designsystem: { ...base.designsystem, ...(d.designsystem || {}) },
+    impact,
+    explore,
+    next: { ...base.next, ...(d.next || {}) },
+  };
+}
+
 export function ensureDetailForCard(card, orderedUiUx) {
-  if (card.detail && typeof card.detail === "object") return card.detail;
+  if (card.detail && typeof card.detail === "object") {
+    return migrateDetailForAdmin(card.detail, card, orderedUiUx);
+  }
   const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
   const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
   return createDefaultDetail(card, next && next.slug !== card.slug ? next : null);

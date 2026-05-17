@@ -8,20 +8,22 @@ const SECTION_KEYS = [
   "wireframes",
   "uidesign",
   "designsystem",
+  "impact",
   "explore",
 ];
 
 const SECTION_LABELS = {
   hero: "Hero",
   overview: "Overview",
-  problem: "Problem",
+  problem: "Problem & Goals",
   research: "Research",
-  sitemap: "Site Map",
+  sitemap: "Information Architecture",
   userflow: "User Flow",
   wireframes: "Wireframes",
   uidesign: "UI Design",
   designsystem: "Design System",
-  explore: "Explore / Live",
+  impact: "Impact",
+  explore: "Explore Product",
 };
 
 function esc(s) {
@@ -69,14 +71,13 @@ function painRows(pains) {
   );
 }
 
-function worksRows(items) {
+function insightRows(items) {
   return (items || []).map(
-    (w, i) => `
-    <fieldset class="detail-sub" data-work-i="${i}">
-      <legend>Điểm mạnh ${i + 1}</legend>
-      <label>Tiêu đề <input data-work-field="title" value="${esc(w.title)}" /></label>
-      <label>Nội dung <textarea data-work-field="body" rows="2">${esc(w.body)}</textarea></label>
-      <label>Ghi chú <input data-work-field="note" value="${esc(w.note)}" /></label>
+    (x, i) => `
+    <fieldset class="detail-sub" data-insight-i="${i}">
+      <legend>${esc(x.label || `Insight ${i + 1}`)}</legend>
+      <label>Nhãn <input data-insight-field="label" value="${esc(x.label)}" /></label>
+      <label>Nội dung <textarea data-insight-field="body" rows="2">${esc(x.body)}</textarea></label>
     </fieldset>`
   );
 }
@@ -91,12 +92,14 @@ export function renderDetailForm(detail) {
 
   return `
     <div class="detail-form" id="detail-form-root">
-      <p class="detail-form__hint">Bố cục giống Connector Tag. Bỏ tick section để ẩn trên trang chi tiết. Ảnh xếp chồng theo thứ tự thêm.</p>
+      <p class="detail-form__hint">Bố cục case study mẫu (sample project). Bỏ tick section để ẩn trên trang chi tiết.</p>
       <div class="detail-vis-grid">${sectionToggles}</div>
 
       <details class="detail-block" open>
         <summary>${SECTION_LABELS.hero}</summary>
+        <label>Eyebrow (dòng phụ dưới tiêu đề) <textarea data-path="hero.eyebrow" rows="2">${esc(d.hero?.eyebrow)}</textarea></label>
         <label>URL Explore <input data-path="hero.exploreUrl" value="${esc(d.hero?.exploreUrl)}" /></label>
+        <label>Nút hero <input data-path="hero.exploreCta" value="${esc(d.hero?.exploreCta || "Explore Project")}" /></label>
         ${imageListHtml("hero.coverImages", d.hero?.coverImages)}
       </details>
 
@@ -106,7 +109,9 @@ export function renderDetailForm(detail) {
         <label>Đoạn 2 <textarea data-path="overview.paragraphs.1" rows="2">${esc(d.overview?.paragraphs?.[1])}</textarea></label>
         <label>Platform <input data-path="overview.platform" value="${esc(d.overview?.platform)}" /></label>
         <label>Industry <input data-path="overview.industry" value="${esc(d.overview?.industry)}" /></label>
-        <label>Team <input data-path="overview.team" value="${esc(d.overview?.team)}" /></label>
+        <label>Team Size <input data-path="overview.team" value="${esc(d.overview?.team)}" /></label>
+        <label>Timeline <input data-path="overview.timeline" value="${esc(d.overview?.timeline)}" /></label>
+        <label>Team Structure (mỗi dòng) <textarea data-path="overview.teamStructure" rows="4">${lines(d.overview?.teamStructure)}</textarea></label>
         <label class="field-row">Logo <input data-path="overview.logoImage" value="${esc(d.overview?.logoImage)}" /><button type="button" class="btn btn--ghost btn-path-upload" data-path="overview.logoImage">Upload</button></label>
         <label>Role <input data-path="overview.role" value="${esc(d.overview?.role)}" /></label>
         <label>Checklist (mỗi dòng) <textarea data-path="overview.checklist" rows="4">${lines(d.overview?.checklist)}</textarea></label>
@@ -117,23 +122,20 @@ export function renderDetailForm(detail) {
 
       <details class="detail-block">
         <summary>${SECTION_LABELS.problem}</summary>
-        <label>Intro <textarea data-path="problem.intro" rows="2">${esc(d.problem?.intro)}</textarea></label>
         <div class="detail-pains">${painRows(d.problem?.pains)}</div>
-        <label>Goals intro <textarea data-path="problem.goalsIntro" rows="2">${esc(d.problem?.goalsIntro)}</textarea></label>
         <label>Business goals <textarea data-path="problem.bizGoals" rows="3">${lines(d.problem?.bizGoals)}</textarea></label>
-        <label>Project goals <textarea data-path="problem.projGoals" rows="3">${lines(d.problem?.projGoals)}</textarea></label>
         <label>User goals <textarea data-path="problem.userGoals" rows="3">${lines(d.problem?.userGoals)}</textarea></label>
       </details>
 
       <details class="detail-block">
         <summary>${SECTION_LABELS.research}</summary>
-        <label>Feature intro <textarea data-path="research.featureIntro" rows="2">${esc(d.research?.featureIntro)}</textarea></label>
+        <label>Research summary <textarea data-path="research.summaryIntro" rows="2">${esc(d.research?.summaryIntro || d.research?.featureIntro)}</textarea></label>
         ${imageListHtml("research.featureImages", d.research?.featureImages)}
-        <div class="detail-works">${worksRows(d.research?.worksWell)}</div>
-        <label>Functional needs <textarea data-path="research.functionalNeeds" rows="2">${esc(d.research?.functionalNeeds)}</textarea></label>
-        <label>Pain items <textarea data-path="research.painItems" rows="3">${lines(d.research?.painItems)}</textarea></label>
-        <label>Gain items <textarea data-path="research.gainItems" rows="3">${lines(d.research?.gainItems)}</textarea></label>
-        <label>Emotional needs <textarea data-path="research.emotionalNeeds" rows="2">${esc(d.research?.emotionalNeeds)}</textarea></label>
+        <p class="detail-form__hint">Key Insights</p>
+        <div class="detail-insights">${insightRows(d.research?.keyInsights)}</div>
+        <label>User quotes (mỗi dòng, có thể có dấu ngoặc) <textarea data-path="research.userQuotes" rows="4">${lines(d.research?.userQuotes)}</textarea></label>
+        <label>Functional needs (mỗi dòng) <textarea data-path="research.functionalNeedsList" rows="4">${lines(d.research?.functionalNeedsList)}</textarea></label>
+        <label>Emotional needs (mỗi dòng) <textarea data-path="research.emotionalNeedsList" rows="3">${lines(d.research?.emotionalNeedsList)}</textarea></label>
       </details>
 
       <details class="detail-block">
@@ -157,9 +159,9 @@ export function renderDetailForm(detail) {
       <details class="detail-block">
         <summary>${SECTION_LABELS.uidesign}</summary>
         <label>Intro <textarea data-path="uidesign.intro" rows="2">${esc(d.uidesign?.intro)}</textarea></label>
-        <p class="detail-form__hint">Ảnh chính (xếp dọc):</p>
+        <p class="detail-form__hint">Ảnh chính + ảnh phụ (xếp dọc trên trang):</p>
         ${imageListHtml("uidesign.images", d.uidesign?.images)}
-        <p class="detail-form__hint">Lưới 2 cột (tùy chọn):</p>
+        <p class="detail-form__hint">Ảnh bổ sung (thêm sau ảnh chính):</p>
         ${imageListHtml("uidesign.gridImages", d.uidesign?.gridImages)}
       </details>
 
@@ -170,10 +172,18 @@ export function renderDetailForm(detail) {
       </details>
 
       <details class="detail-block">
+        <summary>${SECTION_LABELS.impact}</summary>
+        <label>Outcomes (mỗi dòng) <textarea data-path="impact.outcomes" rows="4">${lines(d.impact?.outcomes)}</textarea></label>
+        <label>Product improvements <textarea data-path="impact.improvements" rows="3">${lines(d.impact?.improvements)}</textarea></label>
+        <label>Future expansion <textarea data-path="impact.future" rows="3">${lines(d.impact?.future)}</textarea></label>
+      </details>
+
+      <details class="detail-block">
         <summary>${SECTION_LABELS.explore}</summary>
         <label>Tiêu đề section <input data-path="explore.title" value="${esc(d.explore?.title)}" /></label>
         <label>Text CTA <textarea data-path="explore.text" rows="2">${esc(d.explore?.text)}</textarea></label>
         <label>URL Explore <input data-path="explore.exploreUrl" value="${esc(d.explore?.exploreUrl)}" /></label>
+        <label>Nút CTA <input data-path="explore.ctaLabel" value="${esc(d.explore?.ctaLabel || "Visit Website")}" /></label>
         ${imageListHtml("explore.images", d.explore?.images)}
       </details>
 
@@ -209,6 +219,20 @@ function collectImages(container, key, detail) {
   setNested(detail, key, images);
 }
 
+const LINE_ARRAY_PATHS = new Set([
+  "overview.checklist",
+  "overview.users",
+  "overview.teamStructure",
+  "problem.bizGoals",
+  "problem.userGoals",
+  "research.userQuotes",
+  "research.functionalNeedsList",
+  "research.emotionalNeedsList",
+  "impact.outcomes",
+  "impact.improvements",
+  "impact.future",
+]);
+
 export function collectDetailForm(container, baseDetail) {
   const detail = JSON.parse(JSON.stringify(baseDetail));
   detail.sectionVisibility = detail.sectionVisibility || {};
@@ -220,17 +244,7 @@ export function collectDetailForm(container, baseDetail) {
     const path = el.dataset.path;
     if (!path) return;
     let val = el.value;
-    if (
-      path.endsWith("checklist") ||
-      path.endsWith("users") ||
-      path.endsWith("bizGoals") ||
-      path.endsWith("projGoals") ||
-      path.endsWith("userGoals") ||
-      path.endsWith("painItems") ||
-      path.endsWith("gainItems")
-    ) {
-      val = parseLines(val);
-    }
+    if (LINE_ARRAY_PATHS.has(path)) val = parseLines(val);
     setNested(detail, path, val);
   });
 
@@ -245,12 +259,12 @@ export function collectDetailForm(container, baseDetail) {
     detail.problem.pains[i].n = i + 1;
   });
 
-  container.querySelectorAll("[data-work-i]").forEach((fs) => {
-    const i = Number(fs.dataset.workI);
-    if (!detail.research.worksWell[i]) detail.research.worksWell[i] = {};
-    detail.research.worksWell[i].title = fs.querySelector('[data-work-field="title"]')?.value || "";
-    detail.research.worksWell[i].body = fs.querySelector('[data-work-field="body"]')?.value || "";
-    detail.research.worksWell[i].note = fs.querySelector('[data-work-field="note"]')?.value || "";
+  container.querySelectorAll("[data-insight-i]").forEach((fs) => {
+    const i = Number(fs.dataset.insightI);
+    if (!detail.research.keyInsights) detail.research.keyInsights = [];
+    if (!detail.research.keyInsights[i]) detail.research.keyInsights[i] = {};
+    detail.research.keyInsights[i].label = fs.querySelector('[data-insight-field="label"]')?.value || "";
+    detail.research.keyInsights[i].body = fs.querySelector('[data-insight-field="body"]')?.value || "";
   });
 
   for (const key of [
@@ -268,6 +282,9 @@ export function collectDetailForm(container, baseDetail) {
   }
 
   if (!detail.overview.paragraphs) detail.overview.paragraphs = ["", ""];
+  if (!detail.research.summaryIntro && detail.research.featureIntro) {
+    detail.research.summaryIntro = detail.research.featureIntro;
+  }
   return detail;
 }
 
@@ -302,6 +319,14 @@ export function bindDetailForm(container, { onUpload }) {
         <button type="button" class="btn btn--ghost btn-detail-upload" data-upload-key="${key}" data-upload-i="${i}">Upload</button>
         <button type="button" class="btn btn--danger btn-img-remove">Xóa</button>`;
       addBtn.before(el);
+      if (el.tagName === "MOTION") {
+        const div = document.createElement("div");
+        div.className = el.className;
+        div.dataset.imgKey = el.dataset.imgKey;
+        div.dataset.imgI = el.dataset.imgI;
+        div.innerHTML = el.innerHTML;
+        el.replaceWith(div);
+      }
       return;
     }
 

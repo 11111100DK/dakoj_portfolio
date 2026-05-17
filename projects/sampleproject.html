@@ -25,12 +25,11 @@
             <span class="pd-tag">Social</span>
             <span class="pd-tag">Matching</span>
             <span class="pd-tag">UX</span>
-            <span class="pd-tag">System Design</span>
           </div>
           <div class="pd-hero__text">
-            <p class="pd-hero__eyebrow">Connector Tags</p>
-            <h1 class="pd-hero__title">Matching people through shared interests — not endless swiping.</h1>
-            <p class="pd-hero__lead">A social platform designed to create meaningful connections through a tag-based matching system instead of traditional swipe mechanics.</p>
+            <h1 class="pd-hero__title">Connector Tag</h1>
+
+            <p class="pd-hero__eyebrow">Matching people through shared interests — not endless swiping.</p>
           </div>
           <div class="pd-hero__cover-wrap">
             <img class="pd-hero__img" src="../assets/img/Project/ConnectorTag.png" alt="Connector Tags — Hero cover" width="1244" height="700" loading="lazy" />
@@ -47,15 +46,17 @@
             <p>Connector Tags is a web-based social platform that helps users connect through shared interests using a smart tag-based matching system.</p>
             <p>Unlike traditional swipe-heavy platforms, Connector Tags focuses on passive discovery — allowing users to define themselves through interests while the system automatically generates meaningful matches.</p>
           </div>
-          <div class="pd-grid-2" data-reveal-stagger>
+          <div class="pd-overview-meta-row" data-reveal-stagger>
+            <div class="pd-overview-meta-grid">
             <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" stroke="#888" stroke-width="1.5"/><path d="M6 10h8M6 7h8M6 13h5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Platform</span></div><p class="pd-card__value">Web App</p></div>
             <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Industry</span></div><p class="pd-card__value">Social Matching / Community</p></div>
             <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="7" r="2.5" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="8" r="2" stroke="#888" stroke-width="1.5"/><path d="M3 16c0-2.761 2.239-4 5-4s5 1.239 5 4" stroke="#888" stroke-width="1.5"/><path d="M14 13c1.657 0 3 .895 3 2.5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Team Size</span></div><p class="pd-card__value">4 Members</p></div>
             <div class="pd-card"><div class="pd-card__label-row"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg><span class="pd-card__label">Timeline</span></div><p class="pd-card__value">3 Months</p></div>
-          </div>
-          <div class="pd-card pd-card--highlight" style="margin-top:20px" data-reveal>
-            <p class="pd-card__label pd-card__label--primary">Team Structure</p>
-            <ul class="pd-card__list"><li>1 Product Manager</li><li>2 Developers</li><li>1 Product Designer (Me)</li></ul>
+            </div>
+            <div class="pd-card pd-card--highlight pd-overview-team">
+              <p class="pd-card__label pd-card__label--primary">Team Structure</p>
+              <ul class="pd-card__list pd-card__list--lg"><li>1 Product Manager</li><li>2 Developers</li><li>1 Product Designer (Me)</li></ul>
+            </div>
           </div>
           <div class="pd-two-cols" data-reveal-stagger>
             <div class="pd-two-cols__col">
@@ -159,8 +160,8 @@
           </div>
           <h3 class="pd-section__subtitle">User Needs</h3>
           <div class="pd-grid-2" data-reveal-stagger>
-            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><ul class="pd-card__list"><li>Quick tag setup</li><li>Relevant matching</li><li>Easy conversation start</li><li>Flexible identity management</li></ul></div>
-            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><ul class="pd-card__list"><li>Clarity</li><li>Belonging</li><li>Confidence</li><li>Efficiency</li></ul></div>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><ul class="pd-card__list pd-card__list--lg"><li>Quick tag setup</li><li>Relevant matching</li><li>Easy conversation start</li><li>Flexible identity management</li></ul></div>
+            <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><ul class="pd-card__list pd-card__list--lg"><li>Clarity</li><li>Belonging</li><li>Confidence</li><li>Efficiency</li></ul></div>
           </div>
         </section>
 
@@ -174,14 +175,6 @@
           <h2 class="pd-section__title">User Flow</h2>
           <div class="pd-body">
             <p>The user flow focuses on minimizing friction from onboarding to first conversation.</p>
-            <ul class="pd-card__list" style="margin: 16px 0 24px">
-              <li>Create Account</li>
-              <li>Select Interests</li>
-              <li>Generate Matches</li>
-              <li>View Shared Tags</li>
-              <li>Start Conversation</li>
-            </ul>
-            <p class="pd-card__body"><strong>Edge cases:</strong> no matching users, empty tag setup, duplicate interests, location mismatch.</p>
           </div>
           <div class="pd-image pd-image--wide" data-lightbox><img src="../assets/img/placeholders/user-flow.svg" alt="Connector Tags user flow" loading="lazy" /></div>
         </section>
@@ -196,27 +189,16 @@
           <h2 class="pd-section__title">UI Design</h2>
           <div class="pd-body"><p>The final interface balances social interaction, visual clarity, and scalable component usage — modern, minimal, and social with soft gradients and clean hierarchy.</p></div>
           
-          <h3 class="pd-section__subtitle">Design Direction</h3>
-          <div class="pd-tags" data-reveal-stagger style="margin-bottom:24px">
-            <span class="pd-tag">Modern</span><span class="pd-tag">Minimal</span><span class="pd-tag">Social</span><span class="pd-tag">Soft gradients</span><span class="pd-tag">Clean hierarchy</span>
-          </div>
-          <h3 class="pd-section__subtitle">UI Highlights</h3>
-          <ul class="pd-card__list pd-body" style="margin-bottom:24px"><li>Tag-first identity system</li><li>Match cards</li><li>Shared interest indicators</li><li>Minimal conversation UI</li></ul>
           <div class="pd-image pd-image--wide" data-lightbox><img src="../assets/img/placeholders/ui-screens.svg" alt="Connector Tags UI design" loading="lazy" /></div>
-          <div class="pd-grid-2" data-reveal-stagger>
             <div class="pd-image pd-image--wide" data-lightbox><img src="../assets/img/placeholders/ui-detail-1.svg" alt="Connector Tags UI detail" loading="lazy" /></div>
             <div class="pd-image pd-image--wide" data-lightbox><img src="../assets/img/placeholders/ui-detail-2.svg" alt="Connector Tags UI detail 2" loading="lazy" /></div>
-          </div>
         </section>
 
         <section class="pd-section" id="pd-designsystem" data-label="Design System" data-reveal>
           <h2 class="pd-section__title">Design System</h2>
           <div class="pd-body"><p>A scalable component system was created to maintain consistency and accelerate future development — typography, color tokens, spacing, components, and interaction states.</p></div>
           <div class="pd-image pd-image--wide" data-lightbox><img src="../assets/img/placeholders/design-system.svg" alt="Connector Tags design system" loading="lazy" /></div>
-          <h3 class="pd-section__subtitle">Components</h3>
-          <div class="pd-tags" data-reveal-stagger style="margin-top:24px">
-            <span class="pd-tag">Buttons</span><span class="pd-tag">Inputs</span><span class="pd-tag">Tags</span><span class="pd-tag">Match cards</span><span class="pd-tag">Navigation</span><span class="pd-tag">Modals</span>
-          </div>
+         
         
         </section>
 
@@ -231,13 +213,6 @@
           </div>
         </section>
 
-        <section class="pd-section" id="pd-reflection" data-label="Reflection" data-reveal>
-          <h2 class="pd-section__title">Reflection</h2>
-          <div class="pd-body">
-            <p>Connector Tags helped me explore how product systems, user psychology, and scalable UX patterns can work together to create more meaningful social experiences.</p>
-            <p>This project strengthened my skills in product thinking, system design, and end-to-end UX execution.</p>
-          </div>
-        </section>
 
         <section class="pd-section" id="pd-explore" data-label="Live Product" data-reveal>
           <h2 class="pd-section__title">Explore Product</h2>

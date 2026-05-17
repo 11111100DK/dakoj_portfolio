@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-17T02:53:30.869Z",
+  "updatedAt": "2026-05-17T13:22:02.295Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -310,10 +310,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A social app that connects users through a smart tag-based matching system.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/ConnectorTag.png",
@@ -329,6 +332,12 @@
             "platform": "Web App",
             "industry": "Digital Product",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -375,31 +384,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Connector Tag feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -463,6 +503,10 @@
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
                 "alt": "Connector Tag UI design"
+              },
+              {
+                "src": "assets/img/placeholders/ui-screens.svg",
+                "alt": "Connector Tag UI design2"
               }
             ],
             "gridImages": [
@@ -485,10 +529,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A social app that connects users through a smart tag-based matching system.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -528,10 +592,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/QTablePOS.png",
@@ -547,6 +614,12 @@
             "platform": "Mobile App",
             "industry": "Retail / SMB",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -594,31 +667,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "QTable POS feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -704,10 +808,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -747,10 +871,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A corporate website showcasing NetIQ's technology services and solutions.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/NetIQ.png",
@@ -766,6 +893,12 @@
             "platform": "Marketing Website",
             "industry": "Technology / B2B",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -813,31 +946,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "NetIQ feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -923,10 +1087,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A corporate website showcasing NetIQ's technology services and solutions.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -966,10 +1150,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A mobile app for booking services and purchasing products for motorcycle care.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/TrueMotoCareApp.png",
@@ -985,6 +1172,12 @@
             "platform": "iOS and Android",
             "industry": "Automotive / Services",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -1032,31 +1225,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "True Moto Care App feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -1142,10 +1366,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A mobile app for booking services and purchasing products for motorcycle care.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -1185,10 +1429,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A wedding website platform with built-in content and guest management system.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/Weddi.png",
@@ -1204,6 +1451,12 @@
             "platform": "Web App",
             "industry": "Wedding / Events",
             "team": "5 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Lead Product Designer",
             "checklist": [
@@ -1251,31 +1504,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Weddi feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -1361,10 +1645,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A wedding website platform with built-in content and guest management system.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -1404,10 +1708,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A scalable e-commerce platform built as a template/plugin system for brands.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/FeelShop.png",
@@ -1423,6 +1730,12 @@
             "platform": "Web Platform",
             "industry": "E-Commerce",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -1470,31 +1783,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "FeelShop feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -1580,10 +1924,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A scalable e-commerce platform built as a template/plugin system for brands.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -1623,10 +1987,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "An educational website for student enrollment and program introduction.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/SBSSchool.png",
@@ -1642,6 +2009,12 @@
             "platform": "Website",
             "industry": "Education",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -1689,31 +2062,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "SBS School feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -1799,10 +2203,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "An educational website for student enrollment and program introduction.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -1842,10 +2266,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A service booking website for motorcycle maintenance and repair.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/TMCBooking.png",
@@ -1861,6 +2288,12 @@
             "platform": "Website",
             "industry": "Automotive Services",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -1908,31 +2341,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "TMC Booking feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -2018,10 +2482,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A service booking website for motorcycle maintenance and repair.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2061,10 +2545,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A booking platform with a management dashboard for service-based businesses.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/QTableBooking.png",
@@ -2080,6 +2567,12 @@
             "platform": "Web App (SaaS)",
             "industry": "Hospitality / Services",
             "team": "5 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -2127,31 +2620,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "QTable Booking feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -2237,10 +2761,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A booking platform with a management dashboard for service-based businesses.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2280,10 +2824,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A corporate website presenting Talentnet's services and brand identity.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/Talentnet.png",
@@ -2299,6 +2846,12 @@
             "platform": "Marketing Website",
             "industry": "HR / Corporate",
             "team": "3 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -2346,31 +2899,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Talentnet feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -2456,10 +3040,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A corporate website presenting Talentnet's services and brand identity.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2499,10 +3103,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A data-driven dashboard for managing agricultural harvesting and traceability.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/EUDRDashboard.png",
@@ -2518,6 +3125,12 @@
             "platform": "Web Dashboard",
             "industry": "Agriculture / Compliance",
             "team": "6 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -2565,31 +3178,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "EUDR Dashboard feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -2675,10 +3319,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A data-driven dashboard for managing agricultural harvesting and traceability.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2718,10 +3382,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A personal landing page showcasing Dr. Duy Dang Pham's profile, articles, and professional insights.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/DrDuyDangPham.png",
@@ -2737,6 +3404,12 @@
             "platform": "Website",
             "industry": "Healthcare / Personal Brand",
             "team": "2 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -2784,31 +3457,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Dr. Duy Dang Pham feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -2894,10 +3598,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A personal landing page showcasing Dr. Duy Dang Pham's profile, articles, and professional insights.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2937,10 +3661,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A branding-focused website for a metal processing and manufacturing company.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/EtchLab.png",
@@ -2956,6 +3683,12 @@
             "platform": "Website",
             "industry": "Manufacturing / Industrial",
             "team": "3 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -3003,31 +3736,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Etch Lab feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -3113,10 +3877,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A branding-focused website for a metal processing and manufacturing company.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -3156,10 +3940,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A community-driven website designed to connect and engage users.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/DearOurCommunity.png",
@@ -3175,6 +3962,12 @@
             "platform": "Website",
             "industry": "Community / Non-profit",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -3222,31 +4015,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Dear Our Community feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -3332,10 +4156,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A community-driven website designed to connect and engage users.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -3375,10 +4219,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A technology website presenting CyberBase's platform and solutions.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/CyberBase.png",
@@ -3394,6 +4241,12 @@
             "platform": "Marketing Website",
             "industry": "Cybersecurity / Tech",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -3441,31 +4294,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "CyberBase feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -3551,10 +4435,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A technology website presenting CyberBase's platform and solutions.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -3594,10 +4498,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A set of e-commerce plugins supporting login, reviews, and Zalo OA integration.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/FeelPlugin.png",
@@ -3613,6 +4520,12 @@
             "platform": "WordPress Plugins",
             "industry": "E-Commerce",
             "team": "4 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -3660,31 +4573,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "FeelPlugin feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -3770,10 +4714,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A set of e-commerce plugins supporting login, reviews, and Zalo OA integration.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -3813,10 +4777,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A corporate website with a strong focus on brand identity and presentation.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/DoubleL.png",
@@ -3832,6 +4799,12 @@
             "platform": "Website",
             "industry": "Corporate / Brand",
             "team": "3 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -3879,31 +4852,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "DoubleL feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -3989,10 +4993,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A corporate website with a strong focus on brand identity and presentation.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -4032,10 +5056,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A system for managing and synchronizing Zalo OA communication for businesses.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/OmniSync.png",
@@ -4051,6 +5078,12 @@
             "platform": "Web Dashboard",
             "industry": "Messaging / SaaS",
             "team": "5 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -4098,31 +5131,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "OmniSync feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -4208,10 +5272,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A system for managing and synchronizing Zalo OA communication for businesses.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -4251,10 +5335,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A landing page introducing the Paywiz payment plugin.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/TabbPaywiz.png",
@@ -4270,6 +5357,12 @@
             "platform": "Landing Page",
             "industry": "Fintech / Plugin",
             "team": "2 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -4317,31 +5410,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "Tabb Paywiz feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -4427,10 +5551,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A landing page introducing the Paywiz payment plugin.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -4470,10 +5614,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A rewards platform where users can redeem gifts and manage benefits.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/WhiteCoat.png",
@@ -4489,6 +5636,12 @@
             "platform": "Web Platform",
             "industry": "Healthcare / Rewards",
             "team": "5 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -4536,31 +5689,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "WhiteCoat feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -4646,10 +5830,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A rewards platform where users can redeem gifts and manage benefits.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -4689,10 +5893,13 @@
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
+            "impact": true,
             "explore": true
           },
           "hero": {
+            "eyebrow": "A blog platform focused on workflows and productivity content.",
             "exploreUrl": "#",
+            "exploreCta": "Explore Project",
             "coverImages": [
               {
                 "src": "assets/img/Project/StartFlow.png",
@@ -4708,6 +5915,12 @@
             "platform": "Website / Blog",
             "industry": "Media / Productivity",
             "team": "3 Members",
+            "timeline": "3 Months",
+            "teamStructure": [
+              "1 Product Manager",
+              "2 Developers",
+              "1 Product Designer (Me)"
+            ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
             "role": "Product Designer - End-to-End",
             "checklist": [
@@ -4755,31 +5968,62 @@
                 ]
               }
             ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
             "bizGoals": [
               "Validate product-market fit",
               "Improve activation and retention",
               "Reduce support load"
             ],
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
-            ],
             "userGoals": [
               "Complete tasks with confidence",
               "Understand system status",
               "Achieve outcomes faster"
+            ],
+            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
+            "projGoals": [
+              "Ship a focused MVP",
+              "Design scalable UI patterns",
+              "Enable fast iteration post-launch"
             ]
           },
           "research": {
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "featureImages": [
               {
                 "src": "assets/img/placeholders/research-feature-analysis.svg",
                 "alt": "StartFlow feature analysis"
               }
             ],
+            "keyInsights": [
+              {
+                "label": "Insight 01",
+                "body": "Users prefer transparency in how the product works."
+              },
+              {
+                "label": "Insight 02",
+                "body": "Shared context creates stronger engagement."
+              },
+              {
+                "label": "Insight 03",
+                "body": "Reduced cognitive load improves completion rates."
+              }
+            ],
+            "userQuotes": [
+              "\"The current flow takes too many steps.\"",
+              "\"I need clarity before I commit.\"",
+              "\"I want one place to get this done.\""
+            ],
+            "functionalNeedsList": [
+              "Reliable paths to complete primary jobs",
+              "Clear status and feedback",
+              "Fast setup with minimal friction"
+            ],
+            "emotionalNeedsList": [
+              "Clarity",
+              "Trust",
+              "Confidence",
+              "Efficiency"
+            ],
+            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
                 "title": "1. Clear Task Focus",
@@ -4865,10 +6109,30 @@
               }
             ]
           },
+          "impact": {
+            "outcomes": [
+              "Simplified core user flows",
+              "Reduced friction in key tasks",
+              "Improved clarity for stakeholders",
+              "Built scalable MVP foundation"
+            ],
+            "improvements": [
+              "Clearer information hierarchy",
+              "Faster discovery paths",
+              "Better engagement potential"
+            ],
+            "future": [
+              "AI-assisted recommendations",
+              "Expanded modules",
+              "Deeper personalization",
+              "Community features"
+            ]
+          },
           "explore": {
-            "title": "Explore Website",
+            "title": "Explore Product",
             "text": "A blog platform focused on workflows and productivity content.",
             "exploreUrl": "#",
+            "ctaLabel": "Visit Website",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",

@@ -1,6 +1,12 @@
 /**
- * Contact form → Google Forms (via /api/contact when using dev-server, else iframe + fbzx).
+ * Contact form → Google Form
+ * 1. Google Apps Script URL (GitHub Pages / production)
+ * 2. /api/contact (npm run dev)
+ * 3. Hidden iframe fallback
  */
+
+/** Dán URL Web App sau khi deploy scripts/google-apps-script/ContactFormRelay.gs */
+const GOOGLE_SCRIPT_URL = "";
 
 const GOOGLE_FORM_ACTION =
   "https://docs.google.com/forms/d/e/1FAIpQLScWbO6DYPrHuSH-RK-ILx9KF8fZjhsriE6XhIxhmaa-0x55Cw/formResponse";
@@ -52,7 +58,7 @@ async function loadGoogleFormMeta() {
     const data = await res.json();
     if (data?.fbzx) cachedFbzx = data.fbzx;
   } catch {
-    /* static host without API */
+    /* static host */
   }
 }
 
@@ -104,7 +110,22 @@ function postToGoogleFormIframe(values, fbzx) {
   window.setTimeout(() => gForm.remove(), 2000);
 }
 
-async function submitContact(values) {
+/** Google Apps Script — works on GitHub Pages (text/plain avoids CORS preflight). */
+async function submitViaAppsScript(values) {
+  const url = GOOGLE_SCRIPT_URL.trim();
+  if (!url) return null;
+
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(values),
+  });
+
+  const data = await res.json().catch(() => ({}));
+  return { ok: !!data.ok, via: "apps-script" };
+}
+
+async function submitViaLocalApi(values) {
   try {
     const res = await fetch("/api/contact", {
       method: "POST",
@@ -112,14 +133,23 @@ async function submitContact(values) {
       body: JSON.stringify(values),
     });
     const data = await res.json().catch(() => ({}));
-    if (res.ok && data.ok) return { ok: true };
+    if (res.ok && data.ok) return { ok: true, via: "local-api" };
   } catch {
-    /* no dev-server — fallback below */
+    /* not on dev-server */
   }
+  return null;
+}
+
+async function submitContact(values) {
+  const gas = await submitViaAppsScript(values);
+  if (gas) return gas;
+
+  const local = await submitViaLocalApi(values);
+  if (local) return local;
 
   if (!cachedFbzx) await loadGoogleFormMeta();
   postToGoogleFormIframe(values, cachedFbzx);
-  return { ok: true, fallback: true };
+  return { ok: true, via: "iframe", fallback: true };
 }
 
 export function initContactForm(form) {
@@ -186,12 +216,6 @@ export function initContactForm(form) {
 
     if (!valid) {
       showToast("Please fix the highlighted fields.", "error");
-      return;
-    }
-
-    if (GOOGLE_FORM_ACTION.includes("REPLACE")) {
-      showToast("Form endpoint not configured — demo success.", "success");
-      form.reset();
       return;
     }
 

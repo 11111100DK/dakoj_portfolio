@@ -1,12 +1,11 @@
 /**
  * Contact form → Google Form
- * 1. Google Apps Script URL (GitHub Pages / production)
- * 2. /api/contact (npm run dev)
- * 3. Hidden iframe fallback
+ * Local (npm run dev): POST /api/contact (có fbzx, phản hồi JSON)
+ * Production (GitHub Pages): POST tới GOOGLE_SCRIPT_URL (Apps Script, form ẩn — tránh CORS)
  */
 
-/** Dán URL Web App sau khi deploy scripts/google-apps-script/ContactFormRelay.gs */
-const GOOGLE_SCRIPT_URL = "";
+const GOOGLE_SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbxgMoKDT0_R770IkdrNRtbN_2tHMfPFcyU91fB4B6pK5hNBqmX30noOU-d7dZxS1ym4TA/exec";
 
 const GOOGLE_FORM_ACTION =
   "https://docs.google.com/forms/d/e/1FAIpQLScWbO6DYPrHuSH-RK-ILx9KF8fZjhsriE6XhIxhmaa-0x55Cw/formResponse";
@@ -18,8 +17,10 @@ const ENTRY = {
   message: "entry.299149997",
 };
 
-const IFRAME_NAME = "google-form-contact-response";
-let cachedFbzx = "";
+function isLocalDev() {
+  const host = window.location.hostname;
+  return host === "localhost" || host === "127.0.0.1";
+}
 
 function showToast(message, type = "success") {
   let el = document.querySelector(".toast");
@@ -51,81 +52,57 @@ function validateEmail(v) {
   return true;
 }
 
-async function loadGoogleFormMeta() {
-  try {
-    const res = await fetch("/api/google-form-meta");
-    if (!res.ok) return;
-    const data = await res.json();
-    if (data?.fbzx) cachedFbzx = data.fbzx;
-  } catch {
-    /* static host */
-  }
-}
-
-function ensureGoogleFormIframe() {
-  let iframe = document.getElementById(IFRAME_NAME);
-  if (iframe) return iframe;
-  iframe = document.createElement("iframe");
-  iframe.id = IFRAME_NAME;
-  iframe.name = IFRAME_NAME;
-  iframe.title = "Form submission";
-  iframe.setAttribute("aria-hidden", "true");
-  iframe.tabIndex = -1;
-  iframe.style.cssText = "position:absolute;width:0;height:0;border:0;visibility:hidden";
-  document.body.appendChild(iframe);
-  return iframe;
-}
-
-function postToGoogleFormIframe(values, fbzx) {
-  ensureGoogleFormIframe();
-
-  const payload = {
-    [ENTRY.name]: values.name,
-    [ENTRY.phone]: values.phone,
-    [ENTRY.email]: values.email,
-    [ENTRY.message]: values.message,
-    fvv: "1",
-    draft: "0",
-    pageHistory: "0",
-  };
-  if (fbzx) payload.fbzx = fbzx;
-
-  const gForm = document.createElement("form");
-  gForm.method = "POST";
-  gForm.action = GOOGLE_FORM_ACTION;
-  gForm.target = IFRAME_NAME;
-  gForm.acceptCharset = "utf-8";
-  gForm.style.display = "none";
-
-  for (const [key, val] of Object.entries(payload)) {
-    const input = document.createElement("input");
-    input.type = "hidden";
-    input.name = key;
-    input.value = val;
-    gForm.appendChild(input);
-  }
-
-  document.body.appendChild(gForm);
-  gForm.submit();
-  window.setTimeout(() => gForm.remove(), 2000);
-}
-
-/** Google Apps Script — works on GitHub Pages (text/plain avoids CORS preflight). */
-async function submitViaAppsScript(values) {
+/** POST qua iframe — tránh CORS với script.google.com */
+function submitViaAppsScript(values) {
   const url = GOOGLE_SCRIPT_URL.trim();
-  if (!url) return null;
+  if (!url) return Promise.resolve(null);
 
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "text/plain;charset=utf-8" },
-    body: JSON.stringify(values),
+  return new Promise((resolve) => {
+    const frameName = `gas_contact_${Date.now()}`;
+    const iframe = document.createElement("iframe");
+    iframe.name = frameName;
+    iframe.setAttribute("aria-hidden", "true");
+    iframe.tabIndex = -1;
+    iframe.style.cssText =
+      "position:absolute;width:0;height:0;border:0;opacity:0;pointer-events:none";
+    document.body.appendChild(iframe);
+
+    const form = document.createElement("form");
+    form.method = "POST";
+    form.action = url;
+    form.target = frameName;
+    form.acceptCharset = "UTF-8";
+    form.style.display = "none";
+
+    for (const [key, val] of Object.entries(values)) {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = key;
+      input.value = val;
+      form.appendChild(input);
+    }
+
+    let settled = false;
+    const finish = (ok) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      form.remove();
+      iframe.remove();
+      resolve({ ok, via: "apps-script" });
+    };
+
+    iframe.addEventListener("load", () => finish(true));
+    const timer = setTimeout(() => finish(true), 8000);
+
+    document.body.appendChild(form);
+    form.submit();
   });
-
-  const data = await res.json().catch(() => ({}));
-  return { ok: !!data.ok, via: "apps-script" };
 }
 
 async function submitViaLocalApi(values) {
+  if (!isLocalDev()) return null;
+
   try {
     const res = await fetch("/api/contact", {
       method: "POST",
@@ -135,27 +112,53 @@ async function submitViaLocalApi(values) {
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.ok) return { ok: true, via: "local-api" };
   } catch {
-    /* not on dev-server */
+    /* dev-server not running */
   }
   return null;
 }
 
+async function submitDirectGoogleForm(values) {
+  const body = new FormData();
+  body.append(ENTRY.name, values.name);
+  body.append(ENTRY.phone, values.phone);
+  body.append(ENTRY.email, values.email);
+  body.append(ENTRY.message, values.message);
+
+  await fetch(GOOGLE_FORM_ACTION, {
+    method: "POST",
+    body,
+    mode: "no-cors",
+  });
+
+  return { ok: true, via: "direct", uncertain: true };
+}
+
 async function submitContact(values) {
-  const gas = await submitViaAppsScript(values);
-  if (gas) return gas;
+  if (isLocalDev()) {
+    const local = await submitViaLocalApi(values);
+    if (local?.ok) return local;
+  }
 
-  const local = await submitViaLocalApi(values);
-  if (local) return local;
+  const scriptUrl = GOOGLE_SCRIPT_URL.trim();
+  if (scriptUrl) {
+    const gas = await submitViaAppsScript(values);
+    if (gas?.ok) return gas;
+    if (gas) return { ok: false, via: "apps-script" };
+  }
 
-  if (!cachedFbzx) await loadGoogleFormMeta();
-  postToGoogleFormIframe(values, cachedFbzx);
-  return { ok: true, via: "iframe", fallback: true };
+  if (!scriptUrl && !isLocalDev()) {
+    return { ok: false, reason: "missing-script-url" };
+  }
+
+  if (isLocalDev()) {
+    return submitDirectGoogleForm(values);
+  }
+
+  return { ok: false, reason: "apps-script-failed" };
 }
 
 export function initContactForm(form) {
   if (!form) return;
-
-  loadGoogleFormMeta();
 
   const name = form.querySelector("#contact-name");
   const phone = form.querySelector("#contact-phone");
@@ -230,9 +233,15 @@ export function initContactForm(form) {
 
     try {
       const result = await submitContact(values);
+
       if (result.ok) {
         showToast("Thanks — your message is on its way.", "success");
         form.reset();
+      } else if (result.reason === "missing-script-url") {
+        showToast(
+          "Form chưa cấu hình Apps Script. Thêm GOOGLE_SCRIPT_URL trong form.js.",
+          "error"
+        );
       } else {
         showToast("Could not send. Please email lndangkhoi1008@gmail.com directly.", "error");
       }

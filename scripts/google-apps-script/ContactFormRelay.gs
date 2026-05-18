@@ -35,8 +35,20 @@ function doGet() {
 }
 
 function parseBody_(e) {
+  if (e.parameter && (e.parameter.name || e.parameter.email)) {
+    return {
+      name: e.parameter.name,
+      phone: e.parameter.phone,
+      email: e.parameter.email,
+      message: e.parameter.message,
+    };
+  }
   var raw = e.postData && e.postData.contents ? e.postData.contents : "{}";
-  return JSON.parse(raw);
+  try {
+    return JSON.parse(raw);
+  } catch (err) {
+    return {};
+  }
 }
 
 function fetchFbzx_() {

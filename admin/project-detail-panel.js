@@ -112,7 +112,7 @@ export function renderDetailForm(detail) {
         <label>Team Size <input data-path="overview.team" value="${esc(d.overview?.team)}" /></label>
         <label>Timeline <input data-path="overview.timeline" value="${esc(d.overview?.timeline)}" /></label>
         <label>Team Structure (mỗi dòng) <textarea data-path="overview.teamStructure" rows="4">${lines(d.overview?.teamStructure)}</textarea></label>
-        <label class="field-row">Logo <input data-path="overview.logoImage" value="${esc(d.overview?.logoImage)}" /><button type="button" class="btn btn--ghost btn-path-upload" data-path="overview.logoImage">Upload</button></label>
+        <label class="field-row">Logo <input data-path="overview.logoImage" value="${esc(d.overview?.logoImage)}" /><button type="button" class="btn btn--ghost btn-path-upload" data-upload-for="overview.logoImage">Upload</button></label>
         <label>Role <input data-path="overview.role" value="${esc(d.overview?.role)}" /></label>
         <label>Checklist (mỗi dòng) <textarea data-path="overview.checklist" rows="4">${lines(d.overview?.checklist)}</textarea></label>
         <label>Users (mỗi dòng) <textarea data-path="overview.users" rows="3">${lines(d.overview?.users)}</textarea></label>
@@ -240,11 +240,14 @@ export function collectDetailForm(container, baseDetail) {
     detail.sectionVisibility[el.dataset.vis] = el.checked;
   });
 
-  container.querySelectorAll("[data-path]").forEach((el) => {
+  container.querySelectorAll("input[data-path], textarea[data-path]").forEach((el) => {
     const path = el.dataset.path;
     if (!path) return;
     let val = el.value;
     if (LINE_ARRAY_PATHS.has(path)) val = parseLines(val);
+    if (typeof val === "string" && path.toLowerCase().includes("image")) {
+      val = val.trim().replace(/\\/g, "/");
+    }
     setNested(detail, path, val);
   });
 
@@ -294,8 +297,8 @@ export function bindDetailForm(container, { onUpload }) {
     if (uploadBtn && onUpload) {
       e.preventDefault();
       if (uploadBtn.classList.contains("btn-path-upload")) {
-        const path = uploadBtn.dataset.path;
-        onUpload(container.querySelector(`[data-path="${path}"]`));
+        const path = uploadBtn.dataset.uploadFor;
+        onUpload(container.querySelector(`input[data-path="${path}"]`));
         return;
       }
       const row = uploadBtn.closest(".detail-img-row");

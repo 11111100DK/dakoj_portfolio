@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-17T13:22:02.295Z",
+  "updatedAt": "2026-05-18T14:24:13.603Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -152,7 +152,7 @@
         {
           "title": "Research & Analysis",
           "body": "Understanding user needs, product goals, and real-world problems before jumping into solutions.",
-          "image": ""
+          "image": "assets/img/cms/1779114228594-01.jpg"
         },
         {
           "title": "User Flow & Structure",
@@ -212,24 +212,24 @@
       "lead": "A collection of physical card designs and collectible products created for passionate sports and gaming fans.",
       "images": [
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/product/01.jpg",
+          "alt": "01"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/product/02.jpg",
+          "alt": "02"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/product/03.jpg",
+          "alt": "03"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/product/04.jpg",
+          "alt": "04"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/product/05.jpg",
+          "alt": "05"
         }
       ]
     },

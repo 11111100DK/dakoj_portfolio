@@ -24,7 +24,7 @@ function field(label, key, value = "", type = "text", rows, fieldName = "") {
 function imageField(label, path, value = "") {
   return `<label class="field-row">${label}
     <input data-path="${path}" value="${escapeAttr(value)}" />
-    <button type="button" class="btn btn--ghost btn-upload" data-path="${path}">Upload</button>
+    <button type="button" class="btn btn--ghost btn-upload" data-upload-for="${path}">Upload</button>
   </label>`;
 }
 
@@ -291,8 +291,8 @@ function bindRepeaterRemove(listEl) {
 function bindHomePanelEvents(panel, h) {
   panel.querySelectorAll(".btn-upload").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const path = btn.getAttribute("data-path");
-      const input = panel.querySelector(`[data-path="${path}"]`);
+      const path = btn.getAttribute("data-upload-for");
+      const input = panel.querySelector(`input[data-path="${path}"]`);
       if (input) panel.dispatchEvent(new CustomEvent("home-upload", { detail: { input }, bubbles: true }));
     });
   });
@@ -335,10 +335,13 @@ function collectExperiencesFromPanel(panel) {
 export function collectHomePanel(cms, panel) {
   if (!cms.home) cms.home = {};
 
-  panel.querySelectorAll("[data-path]").forEach((el) => {
+  panel.querySelectorAll("input[data-path], textarea[data-path]").forEach((el) => {
     const path = el.getAttribute("data-path");
     let val = el.value;
     if (el.type === "number") val = Number(val);
+    if (typeof val === "string" && /\.(src|image|portrait)$/.test(path)) {
+      val = val.trim().replace(/\\/g, "/");
+    }
     setByPath(cms.home, path, val);
   });
 

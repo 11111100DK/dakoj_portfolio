@@ -27,6 +27,10 @@ import {
   writeGraphicPage,
   ensureGraphicDetail,
 } from "./scripts/graphic-detail-lib.mjs";
+import {
+  fetchGoogleFormMeta,
+  submitGoogleFormResponse,
+} from "./scripts/google-form-contact.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
@@ -487,6 +491,52 @@ const server = http.createServer(async (req, res) => {
 
   if (pathname === "/api/admin/generate-graphic-page" && req.method === "POST") {
     return handleAdminGenerateGraphicPage(req, res);
+  }
+
+  if (pathname === "/api/google-form-meta" && req.method === "GET") {
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    res.setHeader("Access-Control-Allow-Origin", "*");
+    try {
+      const meta = await fetchGoogleFormMeta();
+      res.writeHead(200);
+      return res.end(JSON.stringify({ ok: true, fbzx: meta.fbzx || "" }));
+    } catch (e) {
+      res.writeHead(500);
+      return res.end(JSON.stringify({ ok: false, error: String(e.message || e) }));
+    }
+  }
+
+  if (pathname === "/api/contact" && req.method === "OPTIONS") {
+    res.setHeader("Access-Control-Allow-Origin", "*");
+    res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    res.writeHead(204);
+    return res.end();
+  }
+
+  if (pathname === "/api/contact" && req.method === "POST") {
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    res.setHeader("Access-Control-Allow-Origin", "*");
+    try {
+      const body = JSON.parse((await readBody(req)) || "{}");
+      const result = await submitGoogleFormResponse({
+        name: body.name,
+        phone: body.phone,
+        email: body.email,
+        message: body.message,
+      });
+      res.writeHead(result.ok ? 200 : 502);
+      return res.end(
+        JSON.stringify({
+          ok: result.ok,
+          status: result.status,
+          error: result.ok ? undefined : "Google Form rejected the submission",
+        })
+      );
+    } catch (e) {
+      res.writeHead(500);
+      return res.end(JSON.stringify({ ok: false, error: String(e.message || e) }));
+    }
   }
 
   if (pathname.includes("..")) {

@@ -1,20 +1,19 @@
 /**
- * Contact validation + Google Form POST.
- *
- * Replace GOOGLE_FORM_ACTION and entry IDs with your live form:
- * 1. Create a Google Form → Send → link icon → shorten URL
- * 2. Inspect form HTML or use pre-filled link to discover entry.XXXXX keys
+ * Contact form → Google Forms (via /api/contact when using dev-server, else iframe + fbzx).
  */
 
 const GOOGLE_FORM_ACTION =
-  "https://docs.google.com/forms/d/e/1FAIpQLSf_REPLACE_WITH_YOUR_FORM_ID/formResponse";
+  "https://docs.google.com/forms/d/e/1FAIpQLScWbO6DYPrHuSH-RK-ILx9KF8fZjhsriE6XhIxhmaa-0x55Cw/formResponse";
 
 const ENTRY = {
-  name: "entry.0000000",
-  phone: "entry.0000001",
-  email: "entry.0000002",
-  message: "entry.0000003",
+  name: "entry.426633371",
+  phone: "entry.358146300",
+  email: "entry.672948851",
+  message: "entry.299149997",
 };
+
+const IFRAME_NAME = "google-form-contact-response";
+let cachedFbzx = "";
 
 function showToast(message, type = "success") {
   let el = document.querySelector(".toast");
@@ -46,13 +45,93 @@ function validateEmail(v) {
   return true;
 }
 
+async function loadGoogleFormMeta() {
+  try {
+    const res = await fetch("/api/google-form-meta");
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data?.fbzx) cachedFbzx = data.fbzx;
+  } catch {
+    /* static host without API */
+  }
+}
+
+function ensureGoogleFormIframe() {
+  let iframe = document.getElementById(IFRAME_NAME);
+  if (iframe) return iframe;
+  iframe = document.createElement("iframe");
+  iframe.id = IFRAME_NAME;
+  iframe.name = IFRAME_NAME;
+  iframe.title = "Form submission";
+  iframe.setAttribute("aria-hidden", "true");
+  iframe.tabIndex = -1;
+  iframe.style.cssText = "position:absolute;width:0;height:0;border:0;visibility:hidden";
+  document.body.appendChild(iframe);
+  return iframe;
+}
+
+function postToGoogleFormIframe(values, fbzx) {
+  ensureGoogleFormIframe();
+
+  const payload = {
+    [ENTRY.name]: values.name,
+    [ENTRY.phone]: values.phone,
+    [ENTRY.email]: values.email,
+    [ENTRY.message]: values.message,
+    fvv: "1",
+    draft: "0",
+    pageHistory: "0",
+  };
+  if (fbzx) payload.fbzx = fbzx;
+
+  const gForm = document.createElement("form");
+  gForm.method = "POST";
+  gForm.action = GOOGLE_FORM_ACTION;
+  gForm.target = IFRAME_NAME;
+  gForm.acceptCharset = "utf-8";
+  gForm.style.display = "none";
+
+  for (const [key, val] of Object.entries(payload)) {
+    const input = document.createElement("input");
+    input.type = "hidden";
+    input.name = key;
+    input.value = val;
+    gForm.appendChild(input);
+  }
+
+  document.body.appendChild(gForm);
+  gForm.submit();
+  window.setTimeout(() => gForm.remove(), 2000);
+}
+
+async function submitContact(values) {
+  try {
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(values),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.ok) return { ok: true };
+  } catch {
+    /* no dev-server — fallback below */
+  }
+
+  if (!cachedFbzx) await loadGoogleFormMeta();
+  postToGoogleFormIframe(values, cachedFbzx);
+  return { ok: true, fallback: true };
+}
+
 export function initContactForm(form) {
   if (!form) return;
+
+  loadGoogleFormMeta();
 
   const name = form.querySelector("#contact-name");
   const phone = form.querySelector("#contact-phone");
   const email = form.querySelector("#contact-email");
   const message = form.querySelector("#contact-message");
+  const submitBtn = form.querySelector('button[type="submit"]');
 
   const fields = [
     {
@@ -72,8 +151,7 @@ export function initContactForm(form) {
       el: email,
       err: form.querySelector('[data-error-for="email"]'),
       test: validateEmail,
-      msg:
-        "Email address is invalid. Example: yourname@gmail.com",
+      msg: "Email address is invalid. Example: yourname@gmail.com",
     },
     {
       el: message,
@@ -90,7 +168,6 @@ export function initContactForm(form) {
     return pass;
   };
 
-  // Validate on blur for immediate, detailed feedback
   fields.forEach((field) => {
     if (!field.el) return;
     field.el.addEventListener("blur", () => runFieldValidation(field));
@@ -102,13 +179,12 @@ export function initContactForm(form) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    let ok = true;
+    let valid = true;
     fields.forEach((field) => {
-      const pass = runFieldValidation(field);
-      if (!pass) ok = false;
+      if (!runFieldValidation(field)) valid = false;
     });
 
-    if (!ok) {
+    if (!valid) {
       showToast("Please fix the highlighted fields.", "error");
       return;
     }
@@ -119,23 +195,27 @@ export function initContactForm(form) {
       return;
     }
 
-    const body = new URLSearchParams();
-    body.append(ENTRY.name, name.value.trim());
-    body.append(ENTRY.phone, phone.value.trim());
-    body.append(ENTRY.email, email.value.trim());
-    body.append(ENTRY.message, message.value.trim());
+    const values = {
+      name: name.value.trim(),
+      phone: phone.value.trim(),
+      email: email.value.trim(),
+      message: message.value.trim(),
+    };
+
+    if (submitBtn) submitBtn.disabled = true;
 
     try {
-      await fetch(GOOGLE_FORM_ACTION, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: body.toString(),
-      });
-      showToast("Thanks — your message is on its way.", "success");
-      form.reset();
+      const result = await submitContact(values);
+      if (result.ok) {
+        showToast("Thanks — your message is on its way.", "success");
+        form.reset();
+      } else {
+        showToast("Could not send. Please email lndangkhoi1008@gmail.com directly.", "error");
+      }
     } catch {
       showToast("Something went wrong. Try again or email directly.", "error");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
   });
 }

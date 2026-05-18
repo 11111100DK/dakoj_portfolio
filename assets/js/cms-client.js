@@ -1,6 +1,8 @@
 /**
  * Load site content from data/cms.json (dev) with fallback to bundled projects-data.
  */
+import { sitePath } from "./site-base.js";
+
 let cache = null;
 
 async function fallbackCms() {
@@ -37,7 +39,7 @@ export async function loadCms({ force = false } = {}) {
   if (cache && !force) return cache;
 
   try {
-    const res = await fetch("/data/cms.json", { cache: "no-store" });
+    const res = await fetch(sitePath("data/cms.json"), { cache: "no-store" });
     if (res.ok) {
       cache = await res.json();
       return cache;

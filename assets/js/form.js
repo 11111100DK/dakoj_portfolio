@@ -3,6 +3,7 @@
  * Local (npm run dev): POST /api/contact (có fbzx, phản hồi JSON)
  * Production (GitHub Pages): POST tới GOOGLE_SCRIPT_URL (Apps Script, form ẩn — tránh CORS)
  */
+import { sitePath } from "./site-base.js";
 
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbxgMoKDT0_R770IkdrNRtbN_2tHMfPFcyU91fB4B6pK5hNBqmX30noOU-d7dZxS1ym4TA/exec";
@@ -104,7 +105,7 @@ async function submitViaLocalApi(values) {
   if (!isLocalDev()) return null;
 
   try {
-    const res = await fetch("/api/contact", {
+    const res = await fetch(sitePath("api/contact"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(values),

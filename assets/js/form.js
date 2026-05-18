@@ -103,7 +103,7 @@ export function initContactForm(form) {
     });
 
     if (!valid) {
-      showToast("Vui lòng điền đầy đủ thông tin trước khi gửi!", "error");
+      showToast("Almost there — please fix the highlighted fields and try again.", "error");
       return;
     }
 
@@ -126,11 +126,14 @@ export function initContactForm(form) {
       mode: "no-cors",
     })
       .then(() => {
-        showToast("Gửi thành công!", "success");
+        showToast("Thanks — your message is on its way. I'll be in touch soon.", "success");
         form.reset();
       })
       .catch(() => {
-        showToast("Có lỗi xảy ra! Kiểm tra lại Google Form hoặc email trực tiếp.", "error");
+        showToast(
+          "We couldn't send your message. Please try again or email me at lndangkhoi1008@gmail.com.",
+          "error",
+        );
       })
       .finally(() => {
         if (submitBtn) submitBtn.disabled = false;

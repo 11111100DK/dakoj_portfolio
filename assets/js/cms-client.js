@@ -5,6 +5,11 @@ import { sitePath } from "./site-base.js";
 
 let cache = null;
 
+/** index.html baked via cms-home-sync — skip 250KB+ cms.json fetch on GitHub Pages */
+function isHomeContentBaked() {
+  return document.head?.innerHTML.includes("cms-home-sync") ?? false;
+}
+
 async function fallbackCms() {
   try {
     const { uiUxProjects, graphicProjects, feProjects } = await import("./projects-data.js");
@@ -38,8 +43,16 @@ async function fallbackCms() {
 export async function loadCms({ force = false } = {}) {
   if (cache && !force) return cache;
 
+  const isLocal =
+    location.hostname === "localhost" || location.hostname === "127.0.0.1";
+
+  if (!force && isHomeContentBaked() && !isLocal) {
+    cache = await fallbackCms();
+    return cache;
+  }
+
   try {
-    const res = await fetch(sitePath("data/cms.json"), { cache: "no-store" });
+    const res = await fetch(sitePath("data/cms.json"));
     if (res.ok) {
       cache = await res.json();
       return cache;

@@ -457,6 +457,7 @@ body {
 .project-card__bg {
   position: absolute;
   inset: 0;
+  background-color: #e8eaf0;
   background-size: cover;
   background-position: center;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
@@ -1251,6 +1252,10 @@ body::-webkit-scrollbar {
   top: clamp(72px, 9vw, 126px);
   animation-delay: -3.4s;
 }
+.hero-stats__deco svg {
+  display: block;
+  height: auto;
+}
 .hero-stats__deco-pointer {
   width: 28px;
   height: 28px;
@@ -1290,6 +1295,12 @@ body::-webkit-scrollbar {
     gap: 4px;
     animation-duration: 6.4s;
     z-index: 1;
+  }
+  .hero-stats__deco--l svg {
+    width: 65px;
+  }
+  .hero-stats__deco--r svg {
+    width: 69px;
   }
   .hero-stats__deco-pointer {
     width: 13px;

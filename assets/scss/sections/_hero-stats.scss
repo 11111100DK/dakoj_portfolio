@@ -171,6 +171,11 @@
     animation-delay: -3.4s;
   }
 
+  svg {
+    display: block;
+    height: auto;
+  }
+
   &-pointer {
     width: 28px;
     height: 28px;
@@ -218,6 +223,14 @@
     gap: 4px;
     animation-duration: 6.4s;
     z-index: 1;
+
+    &--l svg {
+      width: 65px;
+    }
+
+    &--r svg {
+      width: 69px;
+    }
 
     &-pointer {
       width: 13px;

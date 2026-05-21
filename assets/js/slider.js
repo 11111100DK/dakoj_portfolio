@@ -18,10 +18,36 @@ export function initSlider(root) {
 
   const len = slides.length;
 
+  const loadSlideImage = (i) => {
+    const img = slides[i]?.querySelector("img");
+    if (!img) return;
+    const src = img.dataset.src;
+    if (!src || img.src) return;
+    img.src = src;
+    img.removeAttribute("data-src");
+  };
+
+  slides.forEach((slide, i) => {
+    const img = slide.querySelector("img");
+    if (!img) return;
+    const src = img.getAttribute("src");
+    if (!src) return;
+    if (i === 0) {
+      img.loading = "eager";
+      if ("fetchPriority" in img) img.fetchPriority = "high";
+      return;
+    }
+    img.dataset.src = src;
+    img.removeAttribute("src");
+    img.loading = "lazy";
+  });
+
   const go = (i) => {
     index = ((i % len) + len) % len;
     track.style.transform = `translateX(-${index * 100}%)`;
     dots.forEach((d, di) => d.classList.toggle("is-active", di === index));
+    loadSlideImage(index);
+    loadSlideImage((index + 1) % len);
   };
 
   const nextSlide = () => go(index + 1);
@@ -60,6 +86,7 @@ export function initSlider(root) {
 
   armTimer();
   go(0);
+  loadSlideImage(1);
 
   return () => clearInterval(timer);
 }

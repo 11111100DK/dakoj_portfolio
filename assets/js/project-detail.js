@@ -135,10 +135,13 @@ function initGraphicProgressiveImageLoad() {
     if (i < 4 && "fetchPriority" in img) img.fetchPriority = "high";
   });
 
-  Promise.all(priority.map(waitGraphicImage)).then(() => {
-    deferred.forEach((img) => {
-      activateGraphicImage(img);
-    });
+  const DEFERRED_BATCH = 4;
+
+  Promise.all(priority.map(waitGraphicImage)).then(async () => {
+    for (let i = 0; i < deferred.length; i += DEFERRED_BATCH) {
+      const batch = deferred.slice(i, i + DEFERRED_BATCH);
+      await Promise.all(batch.map(activateGraphicImage));
+    }
   });
 }
 

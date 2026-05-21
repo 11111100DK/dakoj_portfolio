@@ -13,7 +13,11 @@
     "cms:migrate-graphic-detail": "node scripts/migrate-cms-graphic-detail.mjs",
     "cms:migrate-graphic-meta": "node scripts/migrate-cms-graphic-meta.mjs",
     "cms:gen-ui-ux": "node scripts/generate-ui-ux-case-studies.mjs",
-    "cms:sync-index": "node scripts/sync-index-from-cms.mjs"
+    "cms:sync-index": "node scripts/sync-index-from-cms.mjs",
+    "images:optimize": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
   },
   "dependencies": {
     "linkedom": "^0.18.12"

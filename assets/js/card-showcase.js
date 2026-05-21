@@ -28,8 +28,8 @@
     const cap = tile.querySelector(".card-tile__caption");
     if (!frontImg || !backImg) return null;
     return {
-      front: frontImg.currentSrc || frontImg.src,
-      back: backImg.currentSrc || backImg.src,
+      front: frontImg.currentSrc || frontImg.src || frontImg.dataset.src || "",
+      back: backImg.currentSrc || backImg.src || backImg.dataset.src || "",
       caption: cap ? cap.textContent.trim() : "",
     };
   }

@@ -72,6 +72,77 @@ function initReveal() {
 }
 
 // =============================================
+// GRAPHIC GALLERY — progressive image load (first 12, then rest)
+// =============================================
+
+const GRAPHIC_PRIORITY_COUNT = 12;
+
+function graphicImageSrc(img) {
+  if (!img) return "";
+  return img.currentSrc || img.src || img.dataset.src || "";
+}
+
+function waitGraphicImage(img, timeoutMs = 45000) {
+  return new Promise((resolve) => {
+    if (img.complete && img.naturalWidth > 0) {
+      resolve();
+      return;
+    }
+    const timer = window.setTimeout(resolve, timeoutMs);
+    const done = () => {
+      window.clearTimeout(timer);
+      resolve();
+    };
+    img.addEventListener("load", done, { once: true });
+    img.addEventListener("error", done, { once: true });
+  });
+}
+
+function deferGraphicImage(img) {
+  const src = img.getAttribute("src");
+  if (!src || img.dataset.src) return;
+  img.dataset.src = src;
+  img.removeAttribute("src");
+  img.loading = "lazy";
+  img.classList.add("is-deferred");
+}
+
+function activateGraphicImage(img) {
+  const src = img.dataset.src;
+  if (!src) return Promise.resolve();
+  img.src = src;
+  img.removeAttribute("data-src");
+  img.classList.remove("is-deferred");
+  return waitGraphicImage(img);
+}
+
+function collectGraphicGalleryImages() {
+  const main = document.querySelector("main.pd-page--graphic");
+  if (!main) return [];
+  return Array.from(main.querySelectorAll(".illustration-masonry img, .card-showcase img"));
+}
+
+function initGraphicProgressiveImageLoad() {
+  const imgs = collectGraphicGalleryImages();
+  if (!imgs.length) return;
+
+  const priority = imgs.slice(0, GRAPHIC_PRIORITY_COUNT);
+  const deferred = imgs.slice(GRAPHIC_PRIORITY_COUNT);
+
+  deferred.forEach(deferGraphicImage);
+  priority.forEach((img, i) => {
+    img.loading = "eager";
+    if (i < 4 && "fetchPriority" in img) img.fetchPriority = "high";
+  });
+
+  Promise.all(priority.map(waitGraphicImage)).then(() => {
+    deferred.forEach((img) => {
+      activateGraphicImage(img);
+    });
+  });
+}
+
+// =============================================
 // LIGHTBOX
 // =============================================
 
@@ -107,7 +178,7 @@ function initLightbox() {
   function applyGallerySlide() {
     const img = galleryImgs[galleryIndex];
     if (!img) return;
-    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.src = graphicImageSrc(img);
     lightboxImg.alt = img.alt || "";
   }
 
@@ -174,14 +245,14 @@ function initLightbox() {
     if (!img) return;
 
     wrap.addEventListener("click", () => {
-      open(img.currentSrc || img.src, img.alt);
+      open(graphicImageSrc(img), img.alt);
     });
     wrap.setAttribute("role", "button");
     wrap.setAttribute("tabindex", "0");
     wrap.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        open(img.currentSrc || img.src, img.alt);
+        open(graphicImageSrc(img), img.alt);
       }
     });
   });
@@ -481,6 +552,7 @@ function initIllustrationMasonry() {
 // =============================================
 
 document.addEventListener("DOMContentLoaded", () => {
+  initGraphicProgressiveImageLoad();
   initProjectIntroFallback();
   initReveal();
   initProgressNav();

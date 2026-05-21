@@ -123,10 +123,15 @@ export function buildGallerySection(subfolder, ariaLabel, rootDir) {
   const folder = normalizeImageFolder(subfolder);
   const imgDir = path.join(rootDir, "assets", "img", ...folder.split("/"));
   const files = listImageFiles(imgDir);
+  const PRIORITY = 12;
   const items = files
-    .map((name) => {
+    .map((name, i) => {
       const src = toPageSrc(folder, name);
-      return `            <div class="illustration-masonry__item" data-lightbox><img src="${esc(src)}" alt="" loading="lazy" decoding="async" /></div>`;
+      if (i < PRIORITY) {
+        const priority = i < 4 ? ' fetchpriority="high"' : "";
+        return `            <div class="illustration-masonry__item" data-lightbox><img src="${esc(src)}" alt="" loading="eager" decoding="async"${priority} /></div>`;
+      }
+      return `            <div class="illustration-masonry__item" data-lightbox><img data-src="${esc(src)}" alt="" loading="lazy" decoding="async" class="is-deferred" /></div>`;
     })
     .join("\n");
 
@@ -145,7 +150,16 @@ ${inner}
         <!-- gallery:generated:end -->`;
 }
 
-function buildDecadeHtml(pairs, subfolder) {
+function buildDecadeHtml(pairs, subfolder, imgCounter) {
+  const imgAttrs = (src) => {
+    const i = imgCounter.value++;
+    if (i < 12) {
+      const priority = i < 4 ? ' fetchpriority="high"' : "";
+      return `src="${esc(src)}" loading="eager" decoding="async"${priority}`;
+    }
+    return `data-src="${esc(src)}" loading="lazy" decoding="async" class="is-deferred"`;
+  };
+
   const tiles = pairs
     .map((p) => {
       const srcF = toPageSrc(subfolder, p.front);
@@ -155,10 +169,10 @@ function buildDecadeHtml(pairs, subfolder) {
               <div class="card-tile__glass">
                 <div class="card-tile__flip">
                   <div class="card-tile__face card-tile__face--front">
-                    <div class="card-tile__media"><img src="${esc(srcF)}" alt="" loading="lazy" decoding="async" /></div>
+                    <div class="card-tile__media"><img ${imgAttrs(srcF)} alt="" /></div>
                   </div>
                   <div class="card-tile__face card-tile__face--back">
-                    <div class="card-tile__media"><img src="${esc(srcB)}" alt="" loading="lazy" decoding="async" /></div>
+                    <div class="card-tile__media"><img ${imgAttrs(srcB)} alt="" /></div>
                   </div>
                 </div>
                 <p class="card-tile__caption">${label}</p>
@@ -177,13 +191,14 @@ export function buildCardShowcaseSection(subfolder, ariaLabel, rootDir) {
   const imgDir = path.join(rootDir, "assets", "img", ...folder.split("/"));
   const pairs = getCardPairs(imgDir);
   const decades = [];
+  const imgCounter = { value: 0 };
   let off = 0;
   while (off + 10 <= pairs.length) {
-    decades.push(buildDecadeHtml(pairs.slice(off, off + 10), folder));
+    decades.push(buildDecadeHtml(pairs.slice(off, off + 10), folder, imgCounter));
     off += 10;
   }
   if (off < pairs.length) {
-    const tail = buildDecadeHtml(pairs.slice(off), folder).replace(
+    const tail = buildDecadeHtml(pairs.slice(off), folder, imgCounter).replace(
       'class="card-grid-decade"',
       'class="card-grid-decade card-grid-decade--tail"'
     );

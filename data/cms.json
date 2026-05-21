@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-18T14:24:13.603Z",
+  "updatedAt": "2026-05-20T14:51:51.164Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -152,32 +152,32 @@
         {
           "title": "Research & Analysis",
           "body": "Understanding user needs, product goals, and real-world problems before jumping into solutions.",
-          "image": "assets/img/cms/1779114228594-01.jpg"
+          "image": "assets/img/cms/1779288695003-Step_1.png"
         },
         {
           "title": "User Flow & Structure",
           "body": "Mapping user journeys, information architecture, and edge cases to create clear and scalable product flows.",
-          "image": ""
+          "image": "assets/img/cms/1779288697646-Step_2.png"
         },
         {
           "title": "Wireframe & Exploration",
           "body": "Exploring layouts and low-fi flows early to validate ideas, align teams, and reduce friction later on.",
-          "image": ""
+          "image": "assets/img/cms/1779288700258-Step_3.png"
         },
         {
           "title": "UI & Design System",
           "body": "Building scalable UI systems with reusable components, clear visual hierarchy, and consistent interactions.",
-          "image": ""
+          "image": "assets/img/cms/1779288702478-Step_4.png"
         },
         {
           "title": "AI-assisted Development",
           "body": "Using modern tools and AI-assisted workflows to speed up iteration, improve collaboration, and bring ideas closer to production.",
-          "image": ""
+          "image": "assets/img/cms/1779288704707-Step_5.png"
         },
         {
           "title": "Testing & Refinement",
           "body": "Refining details through testing, feedback, and iteration until the experience feels simple and intuitive.",
-          "image": ""
+          "image": "assets/img/cms/1779288706951-Step_6.png"
         }
       ]
     },
@@ -186,24 +186,24 @@
       "lead": "Building scalable design systems and reusable UI components that keep products consistent, flexible, and easier to grow.",
       "slides": [
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/cms/1779287398030-UI1__1_.png",
+          "alt": "UI1"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/cms/1779287401016-UI2.png",
+          "alt": "UI2"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/cms/1779287403413-UI3.png",
+          "alt": "UI3"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/cms/1779287405677-UI4.png",
+          "alt": "UI4"
         },
         {
-          "src": "",
-          "alt": ""
+          "src": "assets/img/cms/1779287407873-UI5.png",
+          "alt": "UI5"
         }
       ]
     },

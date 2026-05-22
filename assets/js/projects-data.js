@@ -15,10 +15,10 @@ function withLayoutRows(list) {
 export const uiUxProjects = withLayoutRows([
   {
     slug: "connectortag",
-    title: "Connector Tag",
+    title: "Connector Tags",
     ctaLabel: "View Case Study",
     tags: ["Social","Matching","UX"],
-    description: "A social app that connects users through a smart tag-based matching system.",
+    description: "A web-based social platform that connects people through shared interests using a smart tag-based matching system.",
     image: "assets/img/Project/ConnectorTag.png",
     href: "projects/connectortag.html",
   },

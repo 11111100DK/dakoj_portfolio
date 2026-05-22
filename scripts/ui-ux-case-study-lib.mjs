@@ -363,14 +363,13 @@ ${li(p.symptoms)}
             </div>`;
 }
 
-function imagesStack(images, variant = "wide") {
+function imagesStack(images) {
   const list = (images || []).filter((img) => img?.src);
   if (!list.length) return "";
-  const mod = variant === "tall" ? "pd-image--tall" : "pd-image--wide";
   return list
     .map(
       (img) =>
-        `          <div class="pd-image ${mod}" data-lightbox><img src="${esc(toPageSrc(img.src))}" alt="${esc(img.alt)}" loading="lazy" /></div>`
+        `          <div class="pd-image" data-lightbox><img src="${esc(toPageSrc(img.src))}" alt="${esc(img.alt)}" loading="lazy" /></div>`
     )
     .join("\n");
 }
@@ -434,7 +433,7 @@ ${tagsHtml(tags)}
             <p class="pd-hero__eyebrow">${heroEyebrow}</p>
           </div>
           <div class="pd-hero__cover-wrap">
-            <img class="pd-hero__img" src="${esc(heroImg)}" alt="${t} — Hero cover" width="1244" height="700" loading="lazy" />
+            <img class="pd-hero__img" src="${esc(heroImg)}" alt="${t} — Hero cover" loading="lazy" />
             <a href="${exploreHero}" target="_blank" rel="noopener noreferrer" class="pd-hero__cta btn" aria-label="Explore live project">
               <span>${heroCta}</span>
               <span class="btn__icon-wrap">${BTN_ICON}</span>

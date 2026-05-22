@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-20T14:51:51.164Z",
+  "updatedAt": "2026-05-21T15:51:14.389Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -287,8 +287,8 @@
       {
         "id": "connectortag",
         "slug": "connectortag",
-        "title": "Connector Tag",
-        "description": "A social app that connects users through a smart tag-based matching system.",
+        "title": "Connector Tags",
+        "description": "A web-based social platform that connects people through shared interests using a smart tag-based matching system.",
         "tags": [
           "Social",
           "Matching",
@@ -307,30 +307,30 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
             "explore": true
           },
           "hero": {
-            "eyebrow": "A social app that connects users through a smart tag-based matching system.",
+            "eyebrow": "Matching people through shared interests — not endless swiping.",
             "exploreUrl": "#",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/ConnectorTag.png",
-                "alt": "Connector Tag — Hero cover"
+                "src": "assets/img/cms/1779373279321-ChatGPT_Image_21_16_55_21_thg_5__2026.jpg",
+                "alt": "Connector Tags — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "A social app that connects users through a smart tag-based matching system.hihihi",
-              "Add a second paragraph describing scope, users, or outcomes."
+              "Connector Tags is a web-based social platform that helps users connect through shared interests using a smart tag-based matching system.",
+              "Unlike traditional swipe-heavy platforms, Connector Tags focuses on passive discovery — allowing users to define themselves through interests while the system automatically generates meaningful matches."
             ],
             "platform": "Web App",
-            "industry": "Digital Product",
+            "industry": "Social Matching / Community",
             "team": "4 Members",
             "timeline": "3 Months",
             "teamStructure": [
@@ -338,225 +338,194 @@
               "2 Developers",
               "1 Product Designer (Me)"
             ],
-            "logoImage": "",
-            "role": "Product Designer - End-to-End",
+            "logoImage": "assets/img/cms/1779378305587-Logo.svg",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "People seeking meaningful connections",
+              "Users interested in shared hobbies and communities",
+              "Users tired of endless swiping apps"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we make Connector Tag simple, clear, and reliable?"
+            "why": "Most social matching platforms optimize for engagement volume rather than relevance.",
+            "hmw": "How might we help users connect with the right people — not just more people?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary tasks without confusion or rework.",
+                "title": "Irrelevant Matches",
+                "desc": "Most platforms prioritize profile appearance over shared interests, resulting in low-quality connections.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Low conversation quality",
+                  "Weak long-term engagement",
+                  "Random matching experience"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Swipe Fatigue",
+                "desc": "Users spend too much time browsing and swiping without meaningful outcomes.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Mentally exhausting",
+                  "High time investment",
+                  "Low success rate"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "No Conversation Context",
+                "desc": "Users struggle to start conversations because they lack common ground.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Awkward first messages",
+                  "Low reply rates",
+                  "Early conversation drop-off"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Validate the tag-based matching concept",
+              "Increase match-to-conversation conversion",
+              "Encourage long-term engagement",
+              "Build scalable infrastructure for future AI matching"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Find people with shared interests",
+              "Discover relevant connections faster",
+              "Reduce effort in matching",
+              "Feel more confident starting conversations"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To evaluate the MVP experience, I analyzed the product based on usability, matching logic, and behavioral patterns.",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
-                "alt": "Connector Tag feature analysis"
+                "src": "assets/img/cms/1779378671510-Frame_1000006030__1_.png",
+                "alt": "Connector Tags research summary"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Users prefer transparency in matching systems."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Shared interests create stronger conversation starters."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Passive matching reduces cognitive load and swipe fatigue."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I'm tired of meaningless swiping.\"",
+              "\"I want to meet people with similar interests.\"",
+              "\"I need a reason to start conversations.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Quick tag setup",
+              "Relevant matching",
+              "Easy conversation start",
+              "Flexible identity management"
             ],
             "emotionalNeedsList": [
               "Clarity",
-              "Trust",
+              "Belonging",
               "Confidence",
               "Efficiency"
-            ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The platform structure was designed to simplify onboarding, tag management, matching, and communication flows. Core areas include Tag Management, Matching System, Messaging, User Profile, and Discovery System.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
-                "alt": "Connector Tag site map"
+                "alt": "Connector Tags sitemap"
               }
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "The user flow focuses on minimizing friction from onboarding to first conversation.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
-                "alt": "Connector Tag user flow"
+                "alt": "Connector Tags user flow"
               }
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Low-fidelity wireframes were used to validate navigation patterns, layout hierarchy, and interaction flow before visual design — covering onboarding, tag selection, match discovery, and chat.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
-                "alt": "Connector Tag wireframes"
+                "alt": "Connector Tags wireframes"
               }
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The final interface balances social interaction, visual clarity, and scalable component usage — modern, minimal, and social with soft gradients and clean hierarchy.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
-                "alt": "Connector Tag UI design"
-              },
-              {
-                "src": "assets/img/placeholders/ui-screens.svg",
-                "alt": "Connector Tag UI design2"
+                "alt": "Connector Tags UI design"
               }
             ],
             "gridImages": [
               {
                 "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Connector Tag UI detail"
+                "alt": "Connector Tags UI detail"
               },
               {
                 "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Connector Tag UI detail 2"
+                "alt": "Connector Tags UI detail 2"
               }
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "A scalable component system was created to maintain consistency and accelerate future development — typography, color tokens, spacing, components, and interaction states.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
-                "alt": "Connector Tag design system"
+                "alt": "Connector Tags design system"
               }
             ]
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
+              "Simplified onboarding experience",
+              "Reduced matching friction",
+              "Improved conversation context",
               "Built scalable MVP foundation"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Clearer matching logic",
+              "Faster discovery flow",
+              "Better user engagement potential"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "AI-powered recommendations",
+              "Semantic tag grouping",
+              "Smart compatibility scoring",
+              "Community-based discovery"
             ]
           },
           "explore": {
             "title": "Explore Product",
-            "text": "A social app that connects users through a smart tag-based matching system.",
+            "text": "Explore the live experience of Connector Tags and see how the matching system works in practice.",
             "exploreUrl": "#",
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
-                "alt": "Connector Tag live product"
+                "src": "assets/img/cms/1779372604559-CT2.jpg",
+                "alt": "Connector Tags live product"
               }
             ]
           },

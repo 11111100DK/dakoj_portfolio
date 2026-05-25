@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-21T15:51:14.389Z",
+  "updatedAt": "2026-05-25T15:35:04.477Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -315,7 +315,7 @@
           },
           "hero": {
             "eyebrow": "Matching people through shared interests — not endless swiping.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://dev.connectortag.com/login",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
@@ -331,11 +331,12 @@
             ],
             "platform": "Web App",
             "industry": "Social Matching / Community",
-            "team": "4 Members",
-            "timeline": "3 Months",
+            "team": "6 Members",
+            "timeline": "4 Months",
             "teamStructure": [
               "1 Product Manager",
-              "2 Developers",
+              "1 Bussiness Analyst",
+              "3 Developers",
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1779378305587-Logo.svg",
@@ -447,7 +448,7 @@
             "intro": "The platform structure was designed to simplify onboarding, tag management, matching, and communication flows. Core areas include Tag Management, Matching System, Messaging, User Profile, and Discovery System.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1779713477676-Group_1000006782.png",
                 "alt": "Connector Tags sitemap"
               }
             ]
@@ -456,8 +457,16 @@
             "intro": "The user flow focuses on minimizing friction from onboarding to first conversation.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1779718571956-UF1.png",
                 "alt": "Connector Tags user flow"
+              },
+              {
+                "src": "assets/img/cms/1779718575112-UF2.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779718578879-UF3.png",
+                "alt": ""
               }
             ]
           },
@@ -474,27 +483,90 @@
             "intro": "The final interface balances social interaction, visual clarity, and scalable component usage — modern, minimal, and social with soft gradients and clean hierarchy.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1779720204831-Group_1000006784.png",
                 "alt": "Connector Tags UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Connector Tags UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Connector Tags UI detail 2"
+                "src": "assets/img/cms/1779720210263-Group_1000006785.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720214910-Group_1000006786.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720219828-Group_1000006787.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720223980-Group_1000006788.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720229131-Group_1000006789.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720232928-Group_1000006790.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720237161-Group_1000006791.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720241594-Group_1000006792.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720252129-Group_1000006794.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720257710-Group_1000006795.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720273666-Group_1000006793.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779720279708-Group_1000006796.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779723301459-Group_1000006798.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "A scalable component system was created to maintain consistency and accelerate future development — typography, color tokens, spacing, components, and interaction states.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1779720838327-UI1.png",
                 "alt": "Connector Tags design system"
+              },
+              {
+                "src": "assets/img/cms/1779721256357-UI1__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779722969486-UI2__1_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779722974878-UI2__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779722978242-UI2__3_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779722982783-UI2__4_.png",
+                "alt": ""
               }
             ]
           },
@@ -520,7 +592,7 @@
           "explore": {
             "title": "Explore Product",
             "text": "Explore the live experience of Connector Tags and see how the matching system works in practice.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://dev.connectortag.com/login",
             "ctaLabel": "Visit Website",
             "images": [
               {

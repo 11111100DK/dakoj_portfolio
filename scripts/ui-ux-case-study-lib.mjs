@@ -405,12 +405,21 @@ function quoteCards(quotes) {
     .join("\n");
 }
 
+function featureCards(items) {
+  return (items || [])
+    .map(
+      (x) =>
+        `            <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">${esc(x.title)}</p><p class="pd-card__body">${esc(x.body)}</p>${x.note ? `<p class="pd-card__note">${esc(x.note)}</p>` : ""}</div>`
+    )
+    .join("\n");
+}
+
 export function buildCaseStudyHtml(card, detail) {
   const d = detail;
   const vis = d.sectionVisibility || defaultSectionVisibility();
   const t = esc(card.title);
   const meta = esc(card.description || "");
-  const tags = [...(card.tags || []), "UX"].filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
+  const tags = (card.tags || []).filter((x, i, a) => a.indexOf(x) === i);
   const heroImg = toPageSrc((d.hero.coverImages || [])[0]?.src || card.image);
   const exploreHero = esc(d.hero.exploreUrl || "#");
   const exploreFooter = esc(d.explore.exploreUrl || d.hero.exploreUrl || "#");
@@ -463,7 +472,7 @@ ${metaCard("Timeline", ov.timeline, "timeline")}
           </div>
           <div class="pd-two-cols" data-reveal-stagger>
             <div class="pd-two-cols__col">
-              <div class="pd-logo-card"><img src="${esc(toPageSrc(ov.logoImage))}" alt="${t} logo" width="200" height="52" /></div>
+              <div class="pd-logo-card"><img src="${esc(toPageSrc(ov.logoImage))}" alt="${t} logo" /></div>
               <div class="pd-card pd-card--highlight" style="flex:1;">
                 <p class="pd-card__label pd-card__label--dark">My Role</p>
                 <p class="pd-card__title">${esc(ov.role)}</p>
@@ -525,6 +534,10 @@ ${quoteCards(r.userQuotes)}
             <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.functionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
             <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.emotionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
           </div>
+${(r.worksWell || []).length ? `          <h3 class="pd-section__subtitle">Core Features</h3>
+          <div class="pd-grid-3--gap24" data-reveal-stagger>
+${featureCards(r.worksWell)}
+          </div>` : ""}
         </section>`);
   }
 

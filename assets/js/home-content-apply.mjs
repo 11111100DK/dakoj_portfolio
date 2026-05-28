@@ -1,6 +1,17 @@
 /**
  * Apply cms.home to a Document (browser or linkedom). Shared by home-content.js and index sync.
  */
+
+const BADGE_TEACHER_ICON = `<svg class="hero-stats__badge-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+  <path opacity="0.4" d="M15.3167 10.7V14.8083C15.3167 15.8667 14.4917 17 13.5 17.3333L10.8417 18.2167C10.375 18.375 9.61667 18.375 9.15833 18.2167L6.5 17.3333C5.5 17 4.68333 15.8667 4.68333 14.8083L4.69167 10.7L8.375 13.1C9.275 13.6917 10.7583 13.6917 11.6583 13.1L15.3167 10.7Z" fill="#3723E8"/>
+  <path d="M16.65 5.38336L11.6583 2.10836C10.7583 1.5167 9.275 1.5167 8.375 2.10836L3.35833 5.38336C1.75 6.42503 1.75 8.78336 3.35833 9.83336L4.69167 10.7L8.375 13.1C9.275 13.6917 10.7583 13.6917 11.6583 13.1L15.3167 10.7L16.4583 9.95003V12.5C16.4583 12.8417 16.7417 13.125 17.0833 13.125C17.425 13.125 17.7083 12.8417 17.7083 12.5V8.40003C18.0417 7.32503 17.7 6.07503 16.65 5.38336Z" fill="#3723E8"/>
+</svg>`;
+
+function renderBadge(label) {
+  if (!label) return "";
+  return `<span class="hero-stats__status-badge">${BADGE_TEACHER_ICON}${label}</span>`;
+}
+
 export function applyHomeContent(home, doc) {
   if (!home || !doc) return;
 
@@ -112,7 +123,7 @@ export function applyHomeContent(home, doc) {
         .map(
           (e) => `
         <div class="hero-stats__edu-block">
-          <span class="hero-stats__edu-badge">${e.badge || ""}</span>
+          ${renderBadge(e.badge)}
           <p class="hero-stats__edu-school">${e.school || ""}</p>
           <p class="hero-stats__edu-sub">${e.sub || ""}</p>
           <p class="hero-stats__edu-dates">${e.dates || ""}</p>
@@ -137,6 +148,27 @@ export function applyHomeContent(home, doc) {
           </div>
         </div>`,
         )
+        .join("");
+    }
+  }
+
+  if (home.languages?.length) {
+    const grid = doc.querySelector(".hero-stats__lang-grid");
+    if (grid) {
+      grid.innerHTML = home.languages
+        .map((lang, i) => {
+          const divider =
+            i > 0
+              ? `<div class="hero-stats__lang-divider" aria-hidden="true"></div>`
+              : "";
+          const badge = renderBadge(lang.badge);
+          return `${divider}
+        <div class="hero-stats__lang-item">
+          <p class="hero-stats__lang-name">${lang.name || ""}</p>
+          <p class="hero-stats__lang-level">${lang.level || ""}</p>
+          ${badge}
+        </div>`;
+        })
         .join("");
     }
   }

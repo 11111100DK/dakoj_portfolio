@@ -147,8 +147,28 @@ code {
   align-items: end;
 }
 
-.field-row input { grid-column: 1 / -1; }
-.field-row .btn-upload { grid-column: 2; }
+.field-row input {
+  width: 100%;
+}
+
+.field-row--upload > label {
+  grid-column: 1 / -1;
+  display: block;
+}
+
+.field-row--upload > label input {
+  display: block;
+  margin-top: 6px;
+}
+
+.field-row .btn-upload,
+.field-row .btn-path-upload {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  position: relative;
+  z-index: 1;
+}
 
 .field-check {
   display: flex !important;

@@ -45,6 +45,13 @@ function parseLines(text) {
     .filter(Boolean);
 }
 
+function fieldUploadRow(label, path, value = "") {
+  return `<div class="field-row field-row--upload">
+    <label>${label}<input data-path="${path}" value="${esc(value)}" /></label>
+    <button type="button" class="btn btn--ghost btn-upload btn-path-upload" data-upload-for="${path}">Upload</button>
+  </div>`;
+}
+
 function imageListHtml(key, images) {
   const rows = (images || []).map(
     (img, i) => `
@@ -112,7 +119,7 @@ export function renderDetailForm(detail) {
         <label>Team Size <input data-path="overview.team" value="${esc(d.overview?.team)}" /></label>
         <label>Timeline <input data-path="overview.timeline" value="${esc(d.overview?.timeline)}" /></label>
         <label>Team Structure (mỗi dòng) <textarea data-path="overview.teamStructure" rows="4">${lines(d.overview?.teamStructure)}</textarea></label>
-        <label class="field-row">Logo <input data-path="overview.logoImage" value="${esc(d.overview?.logoImage)}" /><button type="button" class="btn btn--ghost btn-path-upload" data-upload-for="overview.logoImage">Upload</button></label>
+        ${fieldUploadRow("Logo", "overview.logoImage", d.overview?.logoImage)}
         <label>Role <input data-path="overview.role" value="${esc(d.overview?.role)}" /></label>
         <label>Checklist (mỗi dòng) <textarea data-path="overview.checklist" rows="4">${lines(d.overview?.checklist)}</textarea></label>
         <label>Users (mỗi dòng) <textarea data-path="overview.users" rows="3">${lines(d.overview?.users)}</textarea></label>
@@ -291,18 +298,34 @@ export function collectDetailForm(container, baseDetail) {
   return detail;
 }
 
-export function bindDetailForm(container, { onUpload }) {
+export function bindDetailForm(container, { onUpload, onUploadError }) {
+  // Prevent multiple listeners when user opens/closes the same detail dialog.
+  // Without this guard, a single click can trigger `openUpload()` multiple times.
+  container.__detailUploadHandlers = { onUpload, onUploadError };
+  if (container.dataset.detailUploadBound === "1") return;
+  container.dataset.detailUploadBound = "1";
+
   container.addEventListener("click", (e) => {
-    const uploadBtn = e.target.closest(".btn-detail-upload, .btn-path-upload");
-    if (uploadBtn && onUpload) {
+    const handlers = container.__detailUploadHandlers || {};
+    const currentOnUpload = handlers.onUpload;
+    const currentOnUploadError = handlers.onUploadError;
+
+    const uploadBtn = e.target.closest(".btn-detail-upload, .btn-path-upload, .btn-upload[data-upload-for]");
+    if (uploadBtn && currentOnUpload) {
       e.preventDefault();
-      if (uploadBtn.classList.contains("btn-path-upload")) {
+      e.stopPropagation();
+      if (uploadBtn.dataset.uploadFor) {
         const path = uploadBtn.dataset.uploadFor;
-        onUpload(container.querySelector(`input[data-path="${path}"]`));
+        const input = container.querySelector(`input[data-path="${CSS.escape(path)}"]`);
+        if (!input) {
+          currentOnUploadError?.(`Không tìm thấy ô ảnh: ${path}`);
+          return;
+        }
+        currentOnUpload(input);
         return;
       }
       const row = uploadBtn.closest(".detail-img-row");
-      onUpload(row?.querySelector('[data-field="src"]'));
+      currentOnUpload(row?.querySelector('[data-field="src"]'));
       return;
     }
 

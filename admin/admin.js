@@ -114,6 +114,8 @@ function setByPath(obj, path, value) {
 }
 
 function bindHomeUpload(panel) {
+  if (panel.dataset.homeUploadBound === "1") return;
+  panel.dataset.homeUploadBound = "1";
   panel.addEventListener("home-upload", (e) => {
     if (e.detail?.input) openUpload(e.detail.input);
   });
@@ -205,7 +207,10 @@ async function openDetailDialog(listKey, slug) {
     const list = orderedUiUx();
     detailBase = ensureDetailForCard(card, list);
     detailFormBody.innerHTML = renderDetailForm(detailBase);
-    bindDetailForm(detailFormBody, { onUpload: openUpload });
+    bindDetailForm(detailFormBody, {
+      onUpload: openUpload,
+      onUploadError: (msg) => setStatus(msg, "err"),
+    });
     $("#detail-dialog-title").textContent = `Chi tiết UI/UX: ${card.title}`;
   }
   detailDialog.showModal();

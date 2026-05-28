@@ -9,7 +9,7 @@
 .pd-page {
   padding-top: 180px;
   padding-bottom: 120px;
-  background: $color-white;
+  background: $color-bg;
 
   @media (max-width: 1023px) {
     padding-top: 140px;
@@ -615,11 +615,13 @@
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  min-height: 100px;
+  width: 100%;
 
   img {
-    max-height: 52px;
-    max-width: 260px;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    display: block;
     object-fit: contain;
   }
 

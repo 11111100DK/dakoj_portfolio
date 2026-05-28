@@ -24,7 +24,7 @@ function painsFor(topic) {
 }
 
 function base(p) {
-  const tags = [...(p.tags || []), "UX"].filter((t, i, a) => a.indexOf(t) === i).slice(0, 4);
+  const tags = (p.tags || []).filter((t, i, a) => a.indexOf(t) === i).slice(0, 6);
   return {
     platform: "Web App",
     industry: "Digital Product",

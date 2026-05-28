@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-25T15:35:04.477Z",
+  "updatedAt": "2026-05-28T08:50:13.569Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -127,6 +127,23 @@
         "org": "",
         "dates": "August 2020 – Present",
         "body": "• Designed branding and visual assets for digital campaigns <br>\n• Created websites, landing pages, and UI concepts <br>\n• Worked on social media, sports visuals, and promotional materials <br>\n• Collaborated directly with clients from concept to delivery <br>\n• Supported both visual identity and user experience design needs <br>"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Vietnamese",
+        "level": "Native",
+        "badge": ""
+      },
+      {
+        "name": "English",
+        "level": "Professional Working Proficiency",
+        "badge": "TOEIC 785"
+      },
+      {
+        "name": "Chinese",
+        "level": "Elementary Working Proficiency",
+        "badge": ""
       }
     ],
     "quote": "Happiness is doing what you love, and success is loving what you do.",
@@ -611,11 +628,11 @@
         "id": "qtablepos",
         "slug": "qtablepos",
         "title": "QTable POS",
-        "description": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
+        "description": "Fast, touch-first POS designed for modern retail operations.",
         "tags": [
-          "POS",
-          "Mobile",
-          "SMB"
+          "Point of Sale",
+          "Retail Operations",
+          "Sales Management"
         ],
         "image": "assets/img/Project/QTablePOS.png",
         "href": "projects/qtablepos.html",
@@ -630,190 +647,205 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
             "explore": true
           },
           "hero": {
-            "eyebrow": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
-            "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "eyebrow": "Fast, touch-first POS designed for modern retail operations.",
+            "exploreUrl": "https://qtable.vn/",
+            "exploreCta": "Explore the Product",
             "coverImages": [
               {
-                "src": "assets/img/Project/QTablePOS.png",
+                "src": "assets/img/cms/1779805348183-ChatGPT_Image_21_22_02_26_thg_5__2026.png",
                 "alt": "QTable POS — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "QTable POS is a mobile point-of-sale system for small restaurants and cafes: fast checkout, simple order management, and clear daily sales reporting.hihihi",
-              "The product focuses on speed at the counter with fewer taps per order and a dashboard owners can read in seconds."
+              "QTable POS is a mobile-first POS application within the QTable ecosystem, designed for retail stores, cafes, service businesses, and small operational teams. The product focuses on fast checkout interactions, simplified inventory management, and flexible QR payment experiences.",
+              "The challenge was creating a lightweight POS experience that remained powerful enough for operational workflows while still being easy for new staff to learn within minutes."
             ],
-            "platform": "Mobile App",
-            "industry": "Retail / SMB",
-            "team": "4 Members",
-            "timeline": "3 Months",
+            "platform": "iOS, Android, Tablet POS",
+            "industry": "RetailTech / POS / Operations",
+            "team": "Small Product Team",
+            "timeline": "~3 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Product Designer",
+              "Developers",
+              "Stakeholders"
             ],
-            "logoImage": "",
-            "role": "Product Designer - End-to-End",
+            "logoImage": "assets/img/cms/1779805669075-Logo__1_.svg",
+            "role": "Product Designer",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "UX Research",
+              "Product Strategy",
+              "User Flow",
+              "Wireframing",
+              "UI Design",
+              "Design System"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Cashiers, Store Owners, Retail Staff, Small Businesses",
+              "Fashion stores, accessory shops, cafes, booking services"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we give small shops a POS that is fast to learn and fast at the register?"
+            "why": "Many small businesses still rely on fragmented POS tools, slow checkout systems, or manual workflows that reduce operational efficiency during busy hours. QTable POS was created to provide a faster, touch-optimized experience that centralizes sales, customers, inventory, and payments into one scalable system.",
+            "hmw": "How might we design a fast and intuitive POS experience that reduces operational friction while remaining scalable for multiple business types?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Slow Checkout Operations",
+                "desc": "Busy stores struggled with inefficient order creation and payment workflows.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Too many manual actions",
+                  "Slow product searching",
+                  "Delayed payment handling"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Difficult Inventory Visibility",
+                "desc": "Staff lacked quick access to accurate stock information during sales operations.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Inventory mismatches",
+                  "Weak stock tracking",
+                  "Poor product organization"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Complex POS Interfaces",
+                "desc": "Many POS systems felt overwhelming for new employees.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Dense dashboards",
+                  "High learning curve",
+                  "Inconsistent mobile usability"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Improve checkout speed",
+              "Reduce operational friction",
+              "Support QR-based payments",
+              "Centralize sales management",
+              "Create scalable POS infrastructure"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Create orders faster",
+              "Find products instantly",
+              "Process payments smoothly",
+              "Reduce training time",
+              "Manage operations on mobile/tablet"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research focused on retail cashier workflows, mobile POS behaviors, and operational bottlenecks during high-traffic hours. Methods included POS competitor analysis, workflow observation, store operation interviews, and mobile usability reviews.",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1779890053174-Frame_1618873513.png",
                 "alt": "QTable POS feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Speed was more important than feature density — cashiers prioritized fast interactions over advanced configurations."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Scanning reduced checkout friction — barcode and QR scanning significantly improved operational speed."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Touch-optimized layouts improved accuracy — large touch targets reduced mistakes during fast-paced sales operations."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I need to create orders in seconds, not minutes.\"",
+              "\"Searching products manually slows down the whole line.\"",
+              "\"Simple interfaces help new staff adapt much faster.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Fast order creation",
+              "Barcode & QR scanning",
+              "Inventory visibility",
+              "Customer tracking",
+              "Flexible payment handling",
+              "Mobile accessibility"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Confidence during busy hours",
+              "Faster customer service",
+              "Lower operational stress",
+              "Simpler onboarding experience"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Fast Order Creation",
+                "body": "Touch-first order flow optimized for speed and minimal taps.",
+                "note": "→ Reduces checkout time during peak hours."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Barcode & QR Scanning",
+                "body": "Supports camera scanning and external scanner devices.",
+                "note": "→ Improves product discovery and operational accuracy."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. QR Payment System",
+                "body": "Generate dynamic payment QR codes directly from orders.",
+                "note": "→ Creates a seamless cashless payment experience."
+              },
+              {
+                "title": "4. Customer Management",
+                "body": "Track customer profiles, purchase history, and loyalty data.",
+                "note": "→ Supports repeat purchases and personalized service."
+              },
+              {
+                "title": "5. Inventory Monitoring",
+                "body": "Real-time stock visibility with low-stock alerts.",
+                "note": "→ Helps businesses manage inventory proactively."
+              },
+              {
+                "title": "6. Dashboard Analytics",
+                "body": "Sales overview with operational and revenue insights.",
+                "note": "→ Provides quick visibility into business performance."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The IA focused on high-frequency cashier actions and reducing navigation depth. Core actions remained reachable within 1–2 interactions to support fast-paced retail environments.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1779890733206-Group_1000006799.png",
                 "alt": "QTable POS site map"
               }
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "The flows prioritized speed, minimal interaction cost, and touch-first usability. Most high-frequency actions were optimized for fast completion within busy retail environments.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1779958202082-UF2__1_.png",
                 "alt": "QTable POS user flow"
+              },
+              {
+                "src": "assets/img/cms/1779958206083-UF2__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1779958209402-UF2__3_.png",
+                "alt": ""
               }
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes focused heavily on checkout efficiency, touch interactions, and reducing operational friction during busy sales periods.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -822,7 +854,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The interface was designed to feel fast, lightweight, and operationally clear. The UI prioritized visibility, touch accessibility, and quick interaction scanning.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -841,7 +873,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system was built for scalability across multiple business types and operational workflows.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -851,31 +883,34 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Faster checkout experience",
+              "Reduced cashier interaction steps",
+              "Improved mobile POS usability",
+              "Simplified QR payment operations"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Better operational visibility",
+              "Faster onboarding for new staff",
+              "Improved stock management flow",
+              "Cleaner payment experience"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "AI sales recommendations",
+              "Offline POS mode",
+              "Kitchen display integration",
+              "Multi-branch analytics",
+              "Staff performance tracking",
+              "Smart inventory forecasting"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A mobile POS solution designed to help small business owners manage sales easily and efficiently.",
-            "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "title": "Live Product",
+            "text": "QTable POS was designed to simplify modern retail operations through a fast, touch-first checkout experience optimized for mobile and tablet environments.",
+            "exploreUrl": "https://qtable.vn/",
+            "ctaLabel": "View Product",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1779805333748-ChatGPT_Image_21_22_07_26_thg_5__2026.png",
                 "alt": "QTable POS live product"
               }
             ]
@@ -2020,16 +2055,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "An educational website for student enrollment and program introduction.",
@@ -2304,7 +2339,7 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
@@ -2857,16 +2892,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A corporate website presenting Talentnet's services and brand identity.",
@@ -3415,16 +3450,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
             "wireframes": true,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A personal landing page showcasing Dr. Duy Dang Pham's profile, articles, and professional insights.",
@@ -4252,16 +4287,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A technology website presenting CyberBase's platform and solutions.",
@@ -4810,16 +4845,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A corporate website with a strong focus on brand identity and presentation.",
@@ -5085,7 +5120,7 @@
         "href": "projects/omnisync.html",
         "ctaLabel": "View Case Study",
         "visible": true,
-        "order": 17,
+        "order": 8,
         "detail": {
           "sectionVisibility": {
             "hero": true,
@@ -5095,7 +5130,7 @@
             "sitemap": true,
             "userflow": true,
             "wireframes": true,
-            "uidesign": true,
+            "uidesign": false,
             "designsystem": true,
             "impact": true,
             "explore": true
@@ -5368,16 +5403,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A landing page introducing the Paywiz payment plugin.",
@@ -5647,16 +5682,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A rewards platform where users can redeem gifts and manage benefits.",
@@ -5926,16 +5961,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A blog platform focused on workflows and productivity content.",

@@ -22,10 +22,10 @@ function field(label, key, value = "", type = "text", rows, fieldName = "") {
 }
 
 function imageField(label, path, value = "") {
-  return `<label class="field-row">${label}
-    <input data-path="${path}" value="${escapeAttr(value)}" />
+  return `<div class="field-row field-row--upload">
+    <label>${label}<input data-path="${path}" value="${escapeAttr(value)}" /></label>
     <button type="button" class="btn btn--ghost btn-upload" data-upload-for="${path}">Upload</button>
-  </label>`;
+  </div>`;
 }
 
 function getByPath(obj, path) {
@@ -72,6 +72,18 @@ function renderEduCard(e, i) {
     ${field("Trường", `education.${i}.school`, e?.school || "", "text", 0, "school")}
     ${field("Ngành / khóa", `education.${i}.sub`, e?.sub || "", "text", 0, "sub")}
     ${field("Thời gian", `education.${i}.dates`, e?.dates || "", "text", 0, "dates")}
+  </div>`;
+}
+
+function renderLanguageCard(lang, i) {
+  return `<div class="admin-repeater__card" data-lang-item data-index="${i}">
+    <div class="admin-repeater__card-head">
+      <strong>Ngôn ngữ #${i + 1}</strong>
+      <button type="button" class="btn btn--danger btn--sm" data-remove-lang>Xóa</button>
+    </div>
+    ${field("Ngôn ngữ", `languages.${i}.name`, lang?.name || "", "text", 0, "name")}
+    ${field("Trình độ", `languages.${i}.level`, lang?.level || "", "text", 0, "level")}
+    ${field("Badge (tuỳ chọn, vd. TOEIC 785)", `languages.${i}.badge`, lang?.badge || "", "text", 0, "badge")}
   </div>`;
 }
 
@@ -130,6 +142,7 @@ export function renderHomePanel(cms, panel) {
   const social = h.social || [];
   const education = h.education || [];
   const experiences = h.experiences || [];
+  const languages = h.languages || [];
   const steps = proc.steps || [];
   const slides = ds.slides || [];
   const prodImgs = prod.images || [];
@@ -198,6 +211,12 @@ export function renderHomePanel(cms, panel) {
       <h2>Experiences</h2>
       <div data-exp-list>${experiences.map((e, i) => renderExpCard(e, i)).join("")}</div>
       <button type="button" class="btn btn--ghost" data-add-exp>+ Thêm kinh nghiệm</button>
+    </div>
+
+    <div class="admin-group">
+      <h2>Languages</h2>
+      <div data-lang-list>${languages.map((lang, i) => renderLanguageCard(lang, i)).join("")}</div>
+      <button type="button" class="btn btn--ghost" data-add-lang>+ Thêm ngôn ngữ</button>
       ${field("Quote", "quote", h.quote || "", "textarea", 2)}
     </div>
 
@@ -272,18 +291,21 @@ export function renderHomePanel(cms, panel) {
 
 function reindexCards(listEl, attr, renderFn, items) {
   listEl.innerHTML = items.map((item, i) => renderFn(item, i)).join("");
-  bindRepeaterRemove(listEl);
+  bindRepeaterRemove(listEl, attr);
 }
 
-function bindRepeaterRemove(listEl) {
-  listEl.querySelectorAll("[data-remove-edu]").forEach((btn) => {
+function bindRepeaterRemove(listEl, type) {
+  const selector =
+    type === "edu"
+      ? "[data-remove-edu]"
+      : type === "lang"
+        ? "[data-remove-lang]"
+        : "[data-remove-exp]";
+  const itemSelector =
+    type === "edu" ? "[data-edu-item]" : type === "lang" ? "[data-lang-item]" : "[data-exp-item]";
+  listEl.querySelectorAll(selector).forEach((btn) => {
     btn.onclick = () => {
-      btn.closest("[data-edu-item]")?.remove();
-    };
-  });
-  listEl.querySelectorAll("[data-remove-exp]").forEach((btn) => {
-    btn.onclick = () => {
-      btn.closest("[data-exp-item]")?.remove();
+      btn.closest(itemSelector)?.remove();
     };
   });
 }
@@ -303,7 +325,15 @@ function bindHomePanelEvents(panel, h) {
     items.push({ badge: "", school: "", sub: "", dates: "" });
     reindexCards(eduList, "edu", renderEduCard, items);
   });
-  bindRepeaterRemove(eduList);
+  bindRepeaterRemove(eduList, "edu");
+
+  const langList = panel.querySelector("[data-lang-list]");
+  panel.querySelector("[data-add-lang]")?.addEventListener("click", () => {
+    const items = collectLanguagesFromPanel(panel);
+    items.push({ name: "", level: "", badge: "" });
+    reindexCards(langList, "lang", renderLanguageCard, items);
+  });
+  bindRepeaterRemove(langList, "lang");
 
   const expList = panel.querySelector("[data-exp-list]");
   panel.querySelector("[data-add-exp]")?.addEventListener("click", () => {
@@ -311,7 +341,7 @@ function bindHomePanelEvents(panel, h) {
     items.push({ role: "", org: "", dates: "", body: "" });
     reindexCards(expList, "exp", renderExpCard, items);
   });
-  bindRepeaterRemove(expList);
+  bindRepeaterRemove(expList, "exp");
 }
 
 function collectEducationFromPanel(panel) {
@@ -332,6 +362,14 @@ function collectExperiencesFromPanel(panel) {
   }));
 }
 
+function collectLanguagesFromPanel(panel) {
+  return [...panel.querySelectorAll("[data-lang-item]")].map((card) => ({
+    name: card.querySelector('[data-field="name"]')?.value?.trim() || "",
+    level: card.querySelector('[data-field="level"]')?.value?.trim() || "",
+    badge: card.querySelector('[data-field="badge"]')?.value?.trim() || "",
+  }));
+}
+
 export function collectHomePanel(cms, panel) {
   if (!cms.home) cms.home = {};
 
@@ -347,6 +385,7 @@ export function collectHomePanel(cms, panel) {
 
   cms.home.education = collectEducationFromPanel(panel);
   cms.home.experiences = collectExperiencesFromPanel(panel);
+  cms.home.languages = collectLanguagesFromPanel(panel).filter((l) => l.name || l.level);
 
   applyHomeExtras(cms);
 }

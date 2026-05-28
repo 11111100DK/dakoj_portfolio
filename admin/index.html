@@ -58,11 +58,10 @@
       <label>Tiêu đề <input name="title" required /></label>
       <label>Mô tả <textarea name="description" rows="3"></textarea></label>
       <label>Tags (phẩy) <input name="tags" placeholder="UX, Mobile" /></label>
-      <label class="field-row">
-        Ảnh
-        <input name="image" required />
+      <div class="field-row field-row--upload">
+        <label>Ảnh<input name="image" required /></label>
         <button type="button" class="btn btn--ghost btn-upload" data-target="image">Upload</button>
-      </label>
+      </div>
       <label>Link <input name="href" placeholder="projects/slug.html hoặc https://..." required /></label>
       <label>Nhãn CTA <input name="ctaLabel" placeholder="View Case Study" /></label>
       <label class="field-check"><input type="checkbox" name="visible" checked /> Hiển thị</label>

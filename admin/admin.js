@@ -1,7 +1,18 @@
 import { renderHomePanel as buildHomePanel, collectHomePanel } from "./home-panel.js";
-import { renderDetailForm, collectDetailForm, bindDetailForm } from "./project-detail-panel.js";
+import {
+  renderDetailForm,
+  collectDetailForm,
+  collectCardMetaFromDetailForm,
+  bindDetailForm,
+} from "./project-detail-panel.js";
 import { renderGraphicDetailForm, collectGraphicDetailForm } from "./graphic-detail-panel.js";
-import { ensureDetailForCard, createDefaultDetail } from "./detail-defaults.js";
+import {
+  ensureDetailForCard,
+  createDefaultDetail,
+  syncUiUxCardFromDetail,
+  syncAllUiUxCardsFromDetail,
+  syncAllUiUxNextFromOrder,
+} from "./detail-defaults.js";
 import { ensureGraphicDetailForCard, createDefaultGraphicDetail } from "./graphic-detail-defaults.js";
 
 const TOKEN_KEY = "adminCmsToken";
@@ -204,9 +215,10 @@ async function openDetailDialog(listKey, slug) {
     detailFormBody.innerHTML = renderGraphicDetailForm(detailBase, folders);
     $("#detail-dialog-title").textContent = `Chi tiết Graphic: ${card.title}`;
   } else {
+    syncUiUxCardFromDetail(card);
     const list = orderedUiUx();
     detailBase = ensureDetailForCard(card, list);
-    detailFormBody.innerHTML = renderDetailForm(detailBase);
+    detailFormBody.innerHTML = renderDetailForm(detailBase, card);
     bindDetailForm(detailFormBody, {
       onUpload: openUpload,
       onUploadError: (msg) => setStatus(msg, "err"),
@@ -219,6 +231,7 @@ async function openDetailDialog(listKey, slug) {
 function openProjectDialog(listKey, slug) {
   const items = cms.projects[listKey] || [];
   const index = slug ? findProjectIndex(listKey, slug) : -1;
+  if (listKey === "uiUx" && index >= 0) syncUiUxCardFromDetail(items[index]);
   const p =
     index >= 0
       ? items[index]
@@ -281,6 +294,8 @@ async function loadCms() {
     cms = body.data;
     if (!cms?.home) cms.home = {};
     if (!cms?.projects) cms.projects = { uiUx: [], graphic: [], frontend: [] };
+    syncAllUiUxCardsFromDetail(cms);
+    syncAllUiUxNextFromOrder(cms);
     renderAll();
     setStatus(`Đã tải · ${cms.updatedAt || ""}`, "ok");
   } catch (e) {
@@ -295,6 +310,8 @@ async function saveCms() {
   }
   if (!cms.home) cms.home = {};
   collectHomePanel(cms, $("#panel-home"));
+  syncAllUiUxCardsFromDetail(cms);
+  syncAllUiUxNextFromOrder(cms);
   setStatus("Đang lưu…");
   try {
     const res = await fetch("/api/admin/cms", {
@@ -387,6 +404,7 @@ projectForm.addEventListener("submit", async (e) => {
       list.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
       item.detail = createDefaultDetail(item, list.find((p) => p.slug !== slug) || null);
     }
+    if (item.detail?.hero) item.detail.hero.eyebrow = item.description;
   }
   if (listKey === "graphic") {
     item.detail = prev?.detail;
@@ -434,6 +452,14 @@ detailForm.addEventListener("submit", async (e) => {
     card.detail = collectGraphicDetailForm(detailFormBody, detailBase);
   } else {
     card.detail = collectDetailForm(detailFormBody, detailBase);
+    collectCardMetaFromDetailForm(detailFormBody, card);
+    if (card.detail?.hero) {
+      const eyebrow = String(card.description || card.detail.hero.eyebrow || "").trim();
+      if (eyebrow) {
+        card.detail.hero.eyebrow = eyebrow;
+        card.description = eyebrow;
+      }
+    }
   }
   detailDialog.close();
   renderProjectPanel(PANEL_BY_LIST[listKey]);

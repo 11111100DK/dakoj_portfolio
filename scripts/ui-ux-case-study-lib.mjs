@@ -3,6 +3,7 @@
  */
 import fs from "fs";
 import path from "path";
+import { resolveUiUxNext } from "./cms-lib.mjs";
 
 export const REFERENCE_SLUG = "sampleproject";
 
@@ -22,7 +23,7 @@ export const SECTION_KEYS = [
 
 const META_ICONS = {
   platform: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" stroke="#888" stroke-width="1.5"/><path d="M6 10h8M6 7h8M6 13h5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
-  industry: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  industry: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="1.5" stroke="#888" stroke-width="1.5"/><path d="M7 7V5.5C7 4.67157 7.67157 4 8.5 4H11.5C12.3284 4 13 4.67157 13 5.5V7" stroke="#888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 10h14" stroke="#888" stroke-width="1.5"/></svg>`,
   team: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="7" r="2.5" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="8" r="2" stroke="#888" stroke-width="1.5"/><path d="M3 16c0-2.761 2.239-4 5-4s5 1.239 5 4" stroke="#888" stroke-width="1.5"/><path d="M14 13c1.657 0 3 .895 3 2.5" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
   timeline: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="#888" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="#888" stroke-width="1.5" stroke-linecap="round"/></svg>`,
 };
@@ -47,24 +48,6 @@ const DEFAULT_PAINS = [
     title: "Fragmented experience",
     desc: "Key jobs span multiple tools or screens without a coherent journey.",
     symptoms: ["Duplicate data entry", "Slow outcomes"],
-  },
-];
-
-const DEFAULT_WORKS_WELL = [
-  {
-    title: "1. Clear Task Focus",
-    body: "Primary journeys are prioritized over edge cases in the MVP.",
-    note: "→ Users complete key tasks with fewer steps.",
-  },
-  {
-    title: "2. Predictable Patterns",
-    body: "Shared components reduce learning cost across screens.",
-    note: "→ Faster build and QA for the team.",
-  },
-  {
-    title: "3. Scalable Structure",
-    body: "IA and UI system support future modules without redesigning the shell.",
-    note: "→ Room to grow post-launch.",
   },
 ];
 
@@ -101,10 +84,12 @@ export function createDefaultDetail(card, next) {
       logoImage: "assets/img/placeholders/logo-client.svg",
       role: "Product Designer — End-to-End",
       checklist: [
-        "Led discovery, IA, and UX strategy",
-        "Designed user flows, wireframes, and UI",
-        "Built interactive prototypes for testing",
-        "Collaborated with PM and developers",
+        "Feature research and analysis",
+        "UX strategy and problem definition",
+        "User flow and information architecture",
+        "Wireframes and UI design",
+        "Interactive prototyping",
+        "Design QA and developer collaboration",
       ],
       users: ["Primary users completing core jobs", "Stakeholders reviewing outcomes"],
       why: "Existing tools were fragmented and hard to use at scale.",
@@ -212,13 +197,12 @@ export function legacyProjectToDetail(p) {
   return d;
 }
 
-export function ensureProjectDetail(card, orderedUiUx) {
+export function ensureProjectDetail(card, uiUxList) {
   if (card.detail && typeof card.detail === "object") {
-    return normalizeDetail(card, card.detail, orderedUiUx);
+    return normalizeDetail(card, card.detail, uiUxList);
   }
-  const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
-  const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
-  return createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
+  const nextMeta = resolveUiUxNext(card.slug, uiUxList);
+  return createDefaultDetail(card, nextMeta.slug ? nextMeta : null);
 }
 
 function asLines(val) {
@@ -289,10 +273,9 @@ export function migrateDetail(detail, base) {
   };
 }
 
-export function normalizeDetail(card, detail, orderedUiUx) {
-  const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
-  const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
-  const base = createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
+export function normalizeDetail(card, detail, uiUxList) {
+  const nextMeta = resolveUiUxNext(card.slug, uiUxList);
+  const base = createDefaultDetail(card, nextMeta.slug ? nextMeta : null);
   const d = detail && typeof detail === "object" ? detail : {};
   const migrated = migrateDetail(d, base);
   const vis = { ...base.sectionVisibility, ...(migrated.sectionVisibility || {}) };
@@ -310,7 +293,7 @@ export function normalizeDetail(card, detail, orderedUiUx) {
     designsystem: merge("designsystem", base.designsystem),
     impact: merge("impact", base.impact),
     explore: merge("explore", base.explore),
-    next: { ...base.next, ...(migrated.next || {}) },
+    next: resolveUiUxNext(card.slug, uiUxList),
   };
 }
 
@@ -405,15 +388,6 @@ function quoteCards(quotes) {
     .join("\n");
 }
 
-function featureCards(items) {
-  return (items || [])
-    .map(
-      (x) =>
-        `            <div class="pd-card pd-card--highlight"><p class="pd-card__label pd-card__label--primary">${esc(x.title)}</p><p class="pd-card__body">${esc(x.body)}</p>${x.note ? `<p class="pd-card__note">${esc(x.note)}</p>` : ""}</div>`
-    )
-    .join("\n");
-}
-
 export function buildCaseStudyHtml(card, detail) {
   const d = detail;
   const vis = d.sectionVisibility || defaultSectionVisibility();
@@ -429,6 +403,13 @@ export function buildCaseStudyHtml(card, detail) {
   const pains = (d.problem.pains || []).map((x, i) => painCard(x, String(i + 1)));
   const nextSlug = esc(d.next?.slug || "");
   const nextTitle = esc(d.next?.title || "");
+  const showExplore = isVisible(vis, "explore");
+  const heroCtaHtml = showExplore
+    ? `            <a href="${exploreHero}" target="_blank" rel="noopener noreferrer" class="pd-hero__cta btn" aria-label="Explore live project">
+              <span>${heroCta}</span>
+              <span class="btn__icon-wrap">${BTN_ICON}</span>
+            </a>`
+    : "";
 
   const sections = [];
 
@@ -443,10 +424,7 @@ ${tagsHtml(tags)}
           </div>
           <div class="pd-hero__cover-wrap">
             <img class="pd-hero__img" src="${esc(heroImg)}" alt="${t} — Hero cover" loading="lazy" />
-            <a href="${exploreHero}" target="_blank" rel="noopener noreferrer" class="pd-hero__cta btn" aria-label="Explore live project">
-              <span>${heroCta}</span>
-              <span class="btn__icon-wrap">${BTN_ICON}</span>
-            </a>
+${heroCtaHtml}
           </div>
         </section>`);
   }
@@ -534,10 +512,6 @@ ${quoteCards(r.userQuotes)}
             <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Functional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.functionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
             <div class="pd-card"><p class="pd-card__label pd-card__label--primary">Emotional Needs</p><ul class="pd-card__list pd-card__list--lg">${li(r.emotionalNeedsList).replace(/^\s+/gm, "")}</ul></div>
           </div>
-${(r.worksWell || []).length ? `          <h3 class="pd-section__subtitle">Core Features</h3>
-          <div class="pd-grid-3--gap24" data-reveal-stagger>
-${featureCards(r.worksWell)}
-          </div>` : ""}
         </section>`);
   }
 

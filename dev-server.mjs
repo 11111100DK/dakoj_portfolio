@@ -15,6 +15,8 @@ import {
   readCms,
   writeCms,
   syncProjectsDataFile,
+  syncAllUiUxCardsFromDetail,
+  syncAllUiUxNextFromOrder,
   syncUiUxCaseStudyPages,
   syncGraphicProjectPages,
   syncIndexHtmlFromCms,
@@ -161,7 +163,10 @@ async function handleAdminCmsGet(req, res) {
     return res.end(JSON.stringify({ ok: false, error: "Chưa có data/cms.json — chạy node scripts/seed-cms.mjs" }));
   }
   res.writeHead(200);
-  return res.end(JSON.stringify({ ok: true, data: readCms() }));
+  const data = readCms();
+  syncAllUiUxCardsFromDetail(data);
+  syncAllUiUxNextFromOrder(data);
+  return res.end(JSON.stringify({ ok: true, data }));
 }
 
 async function handleAdminCmsPut(req, res) {

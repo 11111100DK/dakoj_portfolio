@@ -71,8 +71,16 @@ export function cmsToProjectLists(cms) {
       .filter((p) => p.visible !== false)
       .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 
+  const uiUxDescription = (p) => {
+    const eyebrow = String(p.detail?.hero?.eyebrow || "").trim();
+    return eyebrow || String(p.description || "").trim();
+  };
+
   return {
-    uiUx: sortVisible(cms.projects?.uiUx),
+    uiUx: sortVisible(cms.projects?.uiUx).map((p) => ({
+      ...p,
+      description: uiUxDescription(p),
+    })),
     graphic: sortVisible(cms.projects?.graphic),
     frontend: sortVisible(cms.projects?.frontend),
   };

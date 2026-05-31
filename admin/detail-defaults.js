@@ -65,10 +65,12 @@ export function createDefaultDetail(card, next) {
       logoImage: "assets/img/placeholders/logo-client.svg",
       role: "Product Designer — End-to-End",
       checklist: [
-        "Led discovery, IA, and UX strategy",
-        "Designed user flows, wireframes, and UI",
-        "Built interactive prototypes for testing",
-        "Collaborated with PM and developers",
+        "Feature research and analysis",
+        "UX strategy and problem definition",
+        "User flow and information architecture",
+        "Wireframes and UI design",
+        "Interactive prototyping",
+        "Design QA and developer collaboration",
       ],
       users: ["Primary users completing core jobs", "Stakeholders reviewing outcomes"],
       why: "Existing tools were fragmented and hard to use at scale.",
@@ -152,11 +154,25 @@ function asLines(val) {
   return [];
 }
 
+function orderedUiUxForDisplay(list) {
+  return (list || [])
+    .filter((p) => p.visible !== false && p.slug)
+    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+}
+
+function resolveUiUxNext(slug, list) {
+  const ordered = orderedUiUxForDisplay(list);
+  if (ordered.length < 2) return { slug: "", title: "" };
+  const idx = ordered.findIndex((p) => p.slug === slug);
+  if (idx < 0) return { slug: "", title: "" };
+  const next = ordered[(idx + 1) % ordered.length];
+  return { slug: next.slug, title: next.title || "" };
+}
+
 /** Align legacy detail JSON with sample-project schema (browser admin). */
-export function migrateDetailForAdmin(detail, card, orderedUiUx) {
-  const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
-  const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
-  const base = createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
+export function migrateDetailForAdmin(detail, card, uiUxList) {
+  const nextMeta = resolveUiUxNext(card.slug, uiUxList);
+  const base = createDefaultDetail(card, nextMeta.slug ? nextMeta : null);
   const d = detail && typeof detail === "object" ? { ...detail } : {};
   const vis = { ...base.sectionVisibility, ...(d.sectionVisibility || {}) };
 
@@ -214,15 +230,36 @@ export function migrateDetailForAdmin(detail, card, orderedUiUx) {
     designsystem: { ...base.designsystem, ...(d.designsystem || {}) },
     impact,
     explore,
-    next: { ...base.next, ...(d.next || {}) },
+    next: resolveUiUxNext(card.slug, uiUxList),
   };
 }
 
-export function ensureDetailForCard(card, orderedUiUx) {
-  if (card.detail && typeof card.detail === "object") {
-    return migrateDetailForAdmin(card.detail, card, orderedUiUx);
+export function syncAllUiUxNextFromOrder(cms) {
+  const list = cms?.projects?.uiUx || [];
+  for (const card of list) {
+    if (!card.detail || typeof card.detail !== "object") continue;
+    card.detail.next = resolveUiUxNext(card.slug, list);
   }
-  const idx = orderedUiUx.findIndex((x) => x.slug === card.slug);
-  const next = idx >= 0 ? orderedUiUx[(idx + 1) % orderedUiUx.length] : null;
-  return createDefaultDetail(card, next && next.slug !== card.slug ? next : null);
+  return cms;
+}
+
+/** UI/UX card meta mirrors detail hero (eyebrow → description on homepage). */
+export function syncUiUxCardFromDetail(card) {
+  if (!card || typeof card !== "object") return card;
+  const eyebrow = String(card.detail?.hero?.eyebrow || "").trim();
+  if (eyebrow) card.description = eyebrow;
+  return card;
+}
+
+export function syncAllUiUxCardsFromDetail(cms) {
+  for (const card of cms?.projects?.uiUx || []) syncUiUxCardFromDetail(card);
+  return cms;
+}
+
+export function ensureDetailForCard(card, uiUxList) {
+  if (card.detail && typeof card.detail === "object") {
+    return migrateDetailForAdmin(card.detail, card, uiUxList);
+  }
+  const nextMeta = resolveUiUxNext(card.slug, uiUxList);
+  return createDefaultDetail(card, nextMeta.slug ? nextMeta : null);
 }

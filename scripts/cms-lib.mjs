@@ -13,12 +13,58 @@ export function readCms() {
 }
 
 export function writeCms(data) {
+  syncAllUiUxCardsFromDetail(data);
+  syncAllUiUxNextFromOrder(data);
   data.updatedAt = new Date().toISOString();
   fs.mkdirSync(path.dirname(CMS_PATH), { recursive: true });
   fs.writeFileSync(CMS_PATH, JSON.stringify(data, null, 2), "utf8");
 }
 
-export function cmsProjectsToCards(list) {
+/** UI/UX homepage card text mirrors project detail (detail.hero.eyebrow → card.description). */
+export function syncUiUxCardFromDetail(card) {
+  if (!card || typeof card !== "object") return card;
+  const eyebrow = String(card.detail?.hero?.eyebrow || "").trim();
+  if (eyebrow) card.description = eyebrow;
+  return card;
+}
+
+export function syncAllUiUxCardsFromDetail(cms) {
+  for (const card of cms.projects?.uiUx || []) syncUiUxCardFromDetail(card);
+  return cms;
+}
+
+/** Visible UI/UX projects in homepage display order. */
+export function orderedUiUxForDisplay(list) {
+  return (list || [])
+    .filter((p) => p.visible !== false && p.slug)
+    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+}
+
+/** Next project in circular display order (last → first). */
+export function resolveUiUxNext(slug, list) {
+  const ordered = orderedUiUxForDisplay(list);
+  if (ordered.length < 2) return { slug: "", title: "" };
+  const idx = ordered.findIndex((p) => p.slug === slug);
+  if (idx < 0) return { slug: "", title: "" };
+  const next = ordered[(idx + 1) % ordered.length];
+  return { slug: next.slug, title: next.title || "" };
+}
+
+export function syncAllUiUxNextFromOrder(cms) {
+  const list = cms.projects?.uiUx || [];
+  for (const card of list) {
+    if (!card.detail || typeof card.detail !== "object") continue;
+    card.detail.next = resolveUiUxNext(card.slug, list);
+  }
+  return cms;
+}
+
+function uiUxCardDescription(card) {
+  const eyebrow = String(card.detail?.hero?.eyebrow || "").trim();
+  return eyebrow || String(card.description || "").trim();
+}
+
+export function cmsProjectsToCards(list, { fromDetail = false } = {}) {
   const visible = (list || [])
     .filter((p) => p.visible !== false)
     .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
@@ -26,7 +72,7 @@ export function cmsProjectsToCards(list) {
     slug: p.slug,
     title: p.title,
     tags: p.tags || [],
-    description: p.description || "",
+    description: fromDetail ? uiUxCardDescription(p) : p.description || "",
     image: p.image,
     href: p.href,
     ctaLabel: p.ctaLabel,
@@ -53,7 +99,7 @@ function formatProjectList(arr) {
 }
 
 export function generateProjectsDataJs(cms) {
-  const ui = cmsProjectsToCards(cms.projects?.uiUx);
+  const ui = cmsProjectsToCards(cms.projects?.uiUx, { fromDetail: true });
   const graphic = cmsProjectsToCards(cms.projects?.graphic);
   const fe = cmsProjectsToCards(cms.projects?.frontend);
 

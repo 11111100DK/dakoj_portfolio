@@ -89,7 +89,7 @@ function insightRows(items) {
   );
 }
 
-export function renderDetailForm(detail) {
+export function renderDetailForm(detail, card = {}) {
   const d = detail;
   const vis = d.sectionVisibility || {};
   const sectionToggles = SECTION_KEYS.map(
@@ -104,7 +104,10 @@ export function renderDetailForm(detail) {
 
       <details class="detail-block" open>
         <summary>${SECTION_LABELS.hero}</summary>
-        <label>Eyebrow (dòng phụ dưới tiêu đề) <textarea data-path="hero.eyebrow" rows="2">${esc(d.hero?.eyebrow)}</textarea></label>
+        <p class="detail-form__hint">Tiêu đề, tags và eyebrow đồng bộ với form &quot;Sửa project&quot; và thẻ trên trang home.</p>
+        <label>Tiêu đề <input data-card-field="title" value="${esc(card.title)}" /></label>
+        <label>Tags (phẩy) <input data-card-field="tags" value="${esc((card.tags || []).join(", "))}" /></label>
+        <label>Eyebrow (dòng phụ dưới tiêu đề / mô tả thẻ project) <textarea data-path="hero.eyebrow" rows="2">${esc(d.hero?.eyebrow || card.description)}</textarea></label>
         <label>URL Explore <input data-path="hero.exploreUrl" value="${esc(d.hero?.exploreUrl)}" /></label>
         <label>Nút hero <input data-path="hero.exploreCta" value="${esc(d.hero?.exploreCta || "Explore Project")}" /></label>
         ${imageListHtml("hero.coverImages", d.hero?.coverImages)}
@@ -196,8 +199,12 @@ export function renderDetailForm(detail) {
 
       <details class="detail-block">
         <summary>Next project</summary>
-        <label>Slug <input data-path="next.slug" value="${esc(d.next?.slug)}" placeholder="slug-kế-tiếp" /></label>
-        <label>Tiêu đề <input data-path="next.title" value="${esc(d.next?.title)}" /></label>
+        <p class="detail-hint">Tự động theo thứ tự hiển thị trên trang chủ (project cuối quay về đầu). Đổi thứ tự trong danh sách project để cập nhật.</p>
+        ${
+          d.next?.slug
+            ? `<p class="detail-readonly"><strong>Tiếp theo:</strong> ${esc(d.next.title)} (${esc(d.next.slug)})</p>`
+            : `<p class="detail-readonly">Không có project tiếp theo (cần ≥2 project đang hiển thị).</p>`
+        }
       </details>
     </div>`;
 }
@@ -239,6 +246,22 @@ const LINE_ARRAY_PATHS = new Set([
   "impact.improvements",
   "impact.future",
 ]);
+
+export function collectCardMetaFromDetailForm(container, card) {
+  if (!card || typeof card !== "object") return card;
+  const title = container.querySelector('[data-card-field="title"]')?.value.trim();
+  const tagsRaw = container.querySelector('[data-card-field="tags"]')?.value;
+  const eyebrow = container.querySelector('[data-path="hero.eyebrow"]')?.value.trim();
+  if (title) card.title = title;
+  if (tagsRaw != null) {
+    card.tags = String(tagsRaw)
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean);
+  }
+  if (eyebrow) card.description = eyebrow;
+  return card;
+}
 
 export function collectDetailForm(container, baseDetail) {
   const detail = JSON.parse(JSON.stringify(baseDetail));

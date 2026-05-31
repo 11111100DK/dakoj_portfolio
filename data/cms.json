@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-28T08:50:13.569Z",
+  "updatedAt": "2026-05-31T16:13:04.876Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -304,8 +304,8 @@
       {
         "id": "connectortag",
         "slug": "connectortag",
-        "title": "Connector Tags",
-        "description": "A web-based social platform that connects people through shared interests using a smart tag-based matching system.",
+        "title": "Connector Tag",
+        "description": "Matching people through shared interests — not endless swiping.",
         "tags": [
           "Social",
           "Matching",
@@ -425,7 +425,7 @@
             "summaryIntro": "To evaluate the MVP experience, I analyzed the product based on usability, matching logic, and behavioral patterns.",
             "featureImages": [
               {
-                "src": "assets/img/cms/1779378671510-Frame_1000006030__1_.png",
+                "src": "assets/img/cms/1780233644541-Frame_1000006030.png",
                 "alt": "Connector Tags research summary"
               }
             ],
@@ -656,7 +656,7 @@
           "hero": {
             "eyebrow": "Fast, touch-first POS designed for modern retail operations.",
             "exploreUrl": "https://qtable.vn/",
-            "exploreCta": "Explore the Product",
+            "exploreCta": "Explore Product",
             "coverImages": [
               {
                 "src": "assets/img/cms/1779805348183-ChatGPT_Image_21_22_02_26_thg_5__2026.png",
@@ -679,14 +679,14 @@
               "Stakeholders"
             ],
             "logoImage": "assets/img/cms/1779805669075-Logo__1_.svg",
-            "role": "Product Designer",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "UX Research",
-              "Product Strategy",
-              "User Flow",
-              "Wireframing",
-              "UI Design",
-              "Design System"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Cashiers, Store Owners, Retail Staff, Small Businesses",
@@ -857,27 +857,70 @@
             "intro": "The interface was designed to feel fast, lightweight, and operationally clear. The UI prioritized visibility, touch accessibility, and quick interaction scanning.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780062971327-Group_1000006800.png",
                 "alt": "QTable POS UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "QTable POS UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "QTable POS UI detail 2"
+                "src": "assets/img/cms/1780062975969-Group_1000006801.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062979603-Group_1000006802.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062983040-Group_1000006803.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062986635-Group_1000006804.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062991908-Group_1000006805.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062995622-Group_1000006806.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780062998980-Group_1000006807.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780063002750-Group_1000006808.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system was built for scalability across multiple business types and operational workflows.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780067972127-UI1.png",
                 "alt": "QTable POS design system"
+              },
+              {
+                "src": "assets/img/cms/1780067976644-UI2.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780067980823-UI3.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780067984460-UI4.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780067987790-UI4-1.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780067990945-UI4-2.png",
+                "alt": ""
               }
             ]
           },
@@ -925,13 +968,13 @@
         "id": "netiq",
         "slug": "netiq",
         "title": "NetIQ",
-        "description": "A corporate website showcasing NetIQ's technology services and solutions.",
+        "description": "Unlocking organizational intelligence through people, data, and collaboration.",
         "tags": [
-          "Website",
-          "Corporate",
-          "UI"
+          "Landing Page",
+          "Consulting",
+          "Branding"
         ],
-        "image": "assets/img/Project/NetIQ.png",
+        "image": "assets/img/cms/1780148146344-NetIQ.png",
         "href": "projects/netiq.html",
         "ctaLabel": "View Case Study",
         "visible": true,
@@ -943,7 +986,7 @@
             "problem": true,
             "research": true,
             "sitemap": true,
-            "userflow": true,
+            "userflow": false,
             "wireframes": true,
             "uidesign": true,
             "designsystem": true,
@@ -951,165 +994,169 @@
             "explore": true
           },
           "hero": {
-            "eyebrow": "A corporate website showcasing NetIQ's technology services and solutions.",
-            "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "eyebrow": "Unlocking organizational intelligence through people, data, and collaboration.",
+            "exploreUrl": "https://netiq.vn/",
+            "exploreCta": "Explore Product",
             "coverImages": [
               {
-                "src": "assets/img/Project/NetIQ.png",
+                "src": "assets/img/cms/1780215974202-d31eca2b-4260-45e9-9739-3ee88918258c.png",
                 "alt": "NetIQ — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "NetIQ needed a corporate site that communicates complex technology services with clarity and credibility.",
-              "The redesign prioritizes scannable service architecture, proof points, and clear paths to contact."
+              "NetIQ is a corporate website and landing experience designed to introduce the company's consulting, training, and network intelligence services. The platform communicates complex organizational concepts through a more accessible, modern, and trust-driven digital experience.",
+              "The project focused on simplifying service positioning, strengthening brand credibility, and creating a scalable foundation for future content, programs, and consulting offerings."
             ],
-            "platform": "Marketing Website",
-            "industry": "Technology / B2B",
-            "team": "4 Members",
-            "timeline": "3 Months",
+            "platform": "Responsive Landing Page",
+            "industry": "Consulting / AI / Transformation",
+            "team": "Small Design & Development Team",
+            "timeline": "~2 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Stakeholders",
+              "Product Designer",
+              "Developer"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "logoImage": "assets/img/cms/1780234574356-Logo_chi_nh_3x.png",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Business Leaders",
+              "HR Teams",
+              "Managers",
+              "Organizations"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we make enterprise services feel approachable without losing technical credibility?"
+            "why": "NetIQ helps organizations uncover hidden collaboration patterns and improve decision-making through network intelligence and people-centric transformation strategies. The landing page needed to clearly communicate expertise, services, and business value while building trust with potential clients unfamiliar with concepts like ONA and people analytics.",
+            "hmw": "How might we make complex organizational intelligence services feel approachable, credible, and actionable for business leaders?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Complex Service Understanding",
+                "desc": "Many visitors were unfamiliar with organizational network analysis and transformation frameworks.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Abstract terminology",
+                  "Difficult value perception",
+                  "Unclear business outcomes"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Low Trust During First Visit",
+                "desc": "Consulting services often require credibility before engagement.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Limited social proof",
+                  "Unclear expertise visibility",
+                  "Weak differentiation"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Fragmented Service Discovery",
+                "desc": "Users struggled to understand how services connected together.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Multiple service categories",
+                  "Lack of structured journey",
+                  "Information overload"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Increase lead generation",
+              "Improve service clarity",
+              "Strengthen brand positioning",
+              "Build credibility and trust",
+              "Support future service expansion"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Understand services quickly",
+              "Discover business value",
+              "Explore expertise areas",
+              "Learn transformation approaches",
+              "Contact the team easily"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "featureImages": [
-              {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
-                "alt": "NetIQ feature analysis"
-              }
-            ],
+            "summaryIntro": "Research focused on consulting websites, transformation platforms, and B2B service experiences. The goal was identifying how trust, expertise, and service value are communicated digitally.",
+            "featureImages": [],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Business outcomes matter more than methodology — users cared more about results than frameworks."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Credibility drives conversion — trust indicators significantly influence inquiry decisions."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Simplicity improves service discovery — structured storytelling helps explain complex offerings faster."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I need to understand the value before booking a consultation.\"",
+              "\"Too much consulting jargon makes services harder to trust.\"",
+              "\"I want to know how this helps my team immediately.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Service exploration",
+              "Company information",
+              "Contact access",
+              "Program discovery",
+              "Case study visibility",
+              "Consultation requests"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Trust in expertise",
+              "Confidence in outcomes",
+              "Strategic clarity",
+              "Sense of innovation"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Service Overview Sections",
+                "body": "Structured presentation of consulting and transformation services.",
+                "note": "→ Helps visitors understand offerings quickly."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Organizational Intelligence Storytelling",
+                "body": "Visual explanation of network intelligence concepts.",
+                "note": "→ Makes complex topics easier to understand."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Training Program Showcase",
+                "body": "Dedicated sections for workshops and executive programs.",
+                "note": "→ Highlights practical learning opportunities."
+              },
+              {
+                "title": "4. Credibility & Expertise Display",
+                "body": "Company expertise, methodology, and leadership visibility.",
+                "note": "→ Builds trust during early exploration."
+              },
+              {
+                "title": "5. Lead Generation Flow",
+                "body": "Strategic consultation and contact entry points.",
+                "note": "→ Reduces friction for business inquiries."
+              },
+              {
+                "title": "6. Responsive Content Experience",
+                "body": "Optimized layouts across desktop and mobile devices.",
+                "note": "→ Ensures accessibility and readability."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The structure focused on progressive storytelling — guiding users from understanding the problem space to discovering services, expertise, and conversion opportunities across hero, about, services, training programs, expertise, social proof, and contact areas.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -1118,7 +1165,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "The experience focused on guiding visitors from awareness to trust-building and conversion through a lightweight, content-driven journey — including service discovery, consultation requests, training program exploration, and mobile landing flows.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -1127,7 +1174,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes focused on storytelling hierarchy, service discovery, and conversion placement — exploring hero messaging, section sequencing, CTA positioning, mobile content structure, and trust-building components.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -1136,7 +1183,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The visual language focused on intelligence, innovation, and professional trust — combining strategic consulting credibility with modern technology aesthetics and human-centered communication through clarity, guided storytelling, and responsive consistency.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -1155,7 +1202,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system was built around clarity, scalability, and consistency — with reusable typography, color variables, grid system, radius tokens, and responsive spacing prepared for multi-page expansion, blog integration, and future program landing pages.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -1165,31 +1212,33 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Improved service communication",
+              "Stronger brand positioning",
+              "Clearer conversion pathways",
+              "Better mobile accessibility"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Simplified service discovery",
+              "More structured storytelling",
+              "Increased consultation visibility",
+              "Stronger trust-building experience"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Case study ecosystem",
+              "Training platform integration",
+              "Event registration flows",
+              "AI-powered consultation tools",
+              "Knowledge hub experience"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A corporate website showcasing NetIQ's technology services and solutions.",
-            "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "title": "Live Product",
+            "text": "Explore how NetIQ communicates organizational intelligence, consulting expertise, and transformation services through a modern B2B landing experience.",
+            "exploreUrl": "https://netiq.vn/",
+            "ctaLabel": "Visit Live Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780148456506-M_y_t_nh_x_ch_tay_sang_tr_ng_tr_n_n_n_t_i_1.png",
                 "alt": "NetIQ live product"
               }
             ]
@@ -1204,11 +1253,11 @@
         "id": "truemotocareapp",
         "slug": "truemotocareapp",
         "title": "True Moto Care App",
-        "description": "A mobile app for booking services and purchasing products for motorcycle care.",
+        "description": "Making motorcycle maintenance easier, faster, and more transparent.",
         "tags": [
-          "Mobile",
-          "Booking",
-          "E-commerce"
+          "Moto Service",
+          "Booking App",
+          "Vehicle Care"
         ],
         "image": "assets/img/Project/TrueMotoCareApp.png",
         "href": "projects/truemotocareapp.html",
@@ -1230,165 +1279,174 @@
             "explore": true
           },
           "hero": {
-            "eyebrow": "A mobile app for booking services and purchasing products for motorcycle care.",
-            "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "eyebrow": "Making motorcycle maintenance easier, faster, and more transparent.",
+            "exploreUrl": "https://play.google.com/store/apps/details?id=com.truemotocare.customer&hl=vi",
+            "exploreCta": "Explore the App",
             "coverImages": [
               {
-                "src": "assets/img/Project/TrueMotoCareApp.png",
+                "src": "assets/img/cms/1780155086783-dc4471cb-0011-4b9a-b3fb-ea8ddacfeabb.png",
                 "alt": "True Moto Care App — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "True Moto Care App connects riders with maintenance booking, service history, and parts shopping in one mobile experience.",
-              "The design balances transactional flows with trust signals such as reviews and transparent service scope."
+              "True Moto Care is a mobile platform that helps riders book maintenance services, purchase genuine spare parts, request roadside assistance, and manage vehicle care from a single app.",
+              "True Moto Care is a mobile application designed for motorcycle owners who want a more convenient and reliable vehicle maintenance experience. The platform combines service booking, spare part purchasing, rescue support, maintenance reminders, and vehicle-related content into one ecosystem.",
+              "The project focused on reducing friction around vehicle maintenance while building trust through transparent pricing, genuine parts, and service accessibility."
             ],
-            "platform": "iOS and Android",
-            "industry": "Automotive / Services",
-            "team": "4 Members",
-            "timeline": "3 Months",
+            "platform": "iOS & Android App",
+            "industry": "Automotive / Service Booking",
+            "team": "Product Team",
+            "timeline": "~3–4 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Product Designer",
+              "Developers",
+              "Stakeholders"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "logoImage": "assets/img/cms/1780239536033-logo-new.png",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Motorcycle Owners",
+              "Daily Commuters",
+              "Delivery Drivers"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we make motorcycle maintenance as easy as ordering food delivery?"
+            "why": "Motorcycle maintenance in Vietnam is often fragmented, inconsistent, and difficult to trust. Users frequently struggle with unclear pricing, long waiting times, and uncertainty around service quality. True Moto Care was designed to create a more transparent and convenient maintenance experience while connecting users directly to a trusted service ecosystem.",
+            "hmw": "How might we simplify motorcycle maintenance and service booking while increasing trust, convenience, and operational transparency?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Unpredictable Maintenance Experience",
+                "desc": "Users often lacked visibility before visiting repair shops.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Unclear pricing",
+                  "Long waiting times",
+                  "Inconsistent service quality"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Difficult Emergency Support",
+                "desc": "Breakdowns created stressful situations with limited support options.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Hard to find nearby assistance",
+                  "Delayed response times",
+                  "Lack of service tracking"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Fragmented Vehicle Management",
+                "desc": "Vehicle-related services existed across multiple disconnected channels.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "No centralized maintenance history",
+                  "Difficult spare part discovery",
+                  "Missed maintenance schedules"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Increase booking conversions",
+              "Strengthen customer retention",
+              "Promote genuine spare part sales",
+              "Expand service ecosystem adoption",
+              "Improve customer engagement"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Book services quickly",
+              "Find trusted spare parts",
+              "Request roadside assistance easily",
+              "Track maintenance schedules",
+              "Access vehicle knowledge in one place"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research focused on motorcycle maintenance behaviors, booking experiences, and service trust challenges. User interviews and competitor reviews helped identify major friction points across the customer journey.",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780235635295-Frame_1618873514.png",
                 "alt": "True Moto Care App feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Convenience drives adoption — users preferred booking services before arriving at stores."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Trust is a core decision factor — transparent pricing and genuine parts significantly influenced purchasing decisions."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Emergencies require immediate access — roadside assistance needed to remain highly visible and accessible."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I don't want to wait hours just to change oil.\"",
+              "\"I need to know the price before visiting a shop.\"",
+              "\"When my bike breaks down, I need help immediately.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Service booking",
+              "Spare part purchasing",
+              "Roadside assistance",
+              "Maintenance reminders",
+              "Store locator",
+              "Vehicle information"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Trust in service quality",
+              "Confidence in pricing",
+              "Safety during emergencies",
+              "Convenience and time savings"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Service Booking",
+                "body": "Users can schedule maintenance and repair appointments directly in the app.",
+                "note": "→ Reduces waiting time and improves planning."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Spare Parts Marketplace",
+                "body": "Browse and select genuine replacement parts with transparent pricing.",
+                "note": "→ Increases purchasing confidence and product authenticity."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Roadside Assistance",
+                "body": "Emergency support requests with location-based rescue services.",
+                "note": "→ Provides fast support during breakdown situations."
+              },
+              {
+                "title": "4. Maintenance Reminders",
+                "body": "Automated reminders for regular vehicle servicing.",
+                "note": "→ Helps users maintain vehicle performance consistently."
+              },
+              {
+                "title": "5. Store Locator",
+                "body": "Find nearby True Moto Care locations and service availability.",
+                "note": "→ Improves service accessibility."
+              },
+              {
+                "title": "6. News & Knowledge Hub",
+                "body": "Motorcycle care articles, updates, promotions, and educational content.",
+                "note": "→ Keeps users informed and engaged."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The IA focused on high-frequency actions such as booking services, requesting rescue support, and purchasing spare parts. Core tasks remained accessible within a few interactions across authentication, home, booking, spare parts, roadside assistance, store locator, news & promotions, and profile.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -1397,7 +1455,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "The experience prioritized speed, trust, and service accessibility. Critical flows include service booking (vehicle → service → store → time → confirm), spare parts purchase, roadside assistance with location-based rescue, maintenance reminders, and content discovery through the news & knowledge hub.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -1406,7 +1464,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes focused on simplifying service booking, emergency support access, and spare part discovery across mobile devices — exploring booking flow structure, emergency rescue access, product browsing patterns, vehicle management, mobile navigation hierarchy, and service status visibility.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -1415,7 +1473,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The interface was designed to feel trustworthy, approachable, and operationally clear — balancing automotive reliability with modern mobile convenience through simplicity, transparent pricing, card-based navigation, sticky action buttons, and clear service progress states.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -1434,7 +1492,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The system was designed for scalability across service booking, e-commerce, and roadside assistance experiences — with reusable typography, color tokens, grid system, radius values, and components including service cards, booking calendar, product cards, rescue status tracker, vehicle cards, and bottom navigation.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -1444,31 +1502,33 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Faster service booking experience",
+              "Improved maintenance planning",
+              "Better visibility across services",
+              "Stronger mobile accessibility"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Simplified booking flow",
+              "Easier emergency support access",
+              "Better spare part discovery",
+              "More centralized vehicle management"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "AI maintenance recommendations",
+              "Real-time technician tracking",
+              "Vehicle diagnostics integration",
+              "Subscription maintenance plans",
+              "Loyalty ecosystem expansion"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A mobile app for booking services and purchasing products for motorcycle care.",
-            "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "title": "Live Product",
+            "text": "Explore a mobile ecosystem designed to simplify motorcycle maintenance, service booking, roadside assistance, and vehicle care management.",
+            "exploreUrl": "https://play.google.com/store/apps/details?id=com.truemotocare.customer&hl=vi",
+            "ctaLabel": "View on Google Play",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780155252613-b0785ffa-37a5-4df7-a3d8-31cd5ad68d4b.png",
                 "alt": "True Moto Care App live product"
               }
             ]
@@ -1483,11 +1543,11 @@
         "id": "weddi",
         "slug": "weddi",
         "title": "Weddi",
-        "description": "A wedding website platform with built-in content and guest management system.",
+        "description": "Helping couples plan weddings with less stress — and more meaning.",
         "tags": [
-          "Web App",
-          "Wedding",
-          "CMS"
+          "Product Design",
+          "Wedding Tech",
+          "Planner"
         ],
         "image": "assets/img/Project/Weddi.png",
         "href": "projects/weddi.html",
@@ -1509,165 +1569,171 @@
             "explore": true
           },
           "hero": {
-            "eyebrow": "A wedding website platform with built-in content and guest management system.",
-            "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "eyebrow": "Helping couples plan weddings with less stress — and more meaning.",
+            "exploreUrl": "https://weddi.vn/",
+            "exploreCta": "Explore Product",
             "coverImages": [
               {
-                "src": "assets/img/Project/Weddi.png",
+                "src": "assets/img/cms/1780159986283-6591b13b-edeb-4e8c-9e7c-ba594448a67b.png",
                 "alt": "Weddi — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "Weddi helps couples publish their story, manage guests, and share event details in one branded hub.",
-              "The CMS-style editor keeps non-technical users in control while preserving polished, mobile-first presentation."
+              "Weddi is a digital wedding platform designed for couples and wedding planners to simplify the entire wedding journey — from planning logistics to creating a personalized wedding website.",
+              "The product combines emotional storytelling with practical planning tools, allowing users to manage guests, budgets, timelines, RSVP, seating plans, and wedding memories through a single ecosystem.",
+              "A wedding planning platform that combines personalized wedding websites with practical planning tools, helping couples manage guests, budgets, timelines, and memories in one place."
             ],
-            "platform": "Web App",
-            "industry": "Wedding / Events",
-            "team": "5 Members",
-            "timeline": "3 Months",
+            "platform": "Responsive Website + Mobile Experience",
+            "industry": "Wedding Technology",
+            "team": "Small Product Team",
+            "timeline": "4 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Product Owner",
+              "UX/UI Designer",
+              "Developers"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Lead Product Designer",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Couples planning weddings",
+              "Wedding Planners"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we make wedding storytelling simple, personal, and always up to date?"
+            "why": "Wedding planning is fragmented, stressful, and often spread across disconnected tools.",
+            "hmw": "How might we help couples organize weddings efficiently while making the experience feel personal and memorable?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Fragmented Wedding Planning",
+                "desc": "Planning tools are often spread across multiple platforms, making organization difficult.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Budget tracking feels disconnected",
+                  "Guest management is manual",
+                  "Timeline planning becomes overwhelming"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Lack of Personalization",
+                "desc": "Most wedding websites feel generic and difficult to customize.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Limited design flexibility",
+                  "No emotional storytelling",
+                  "Poor personalization options"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Poor Planning Experience",
+                "desc": "Existing platforms often prioritize aesthetics over functionality.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Difficult mobile experience",
+                  "Slow performance",
+                  "Complicated setup process"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Create an all-in-one wedding planning platform",
+              "Increase user retention through personalized experiences",
+              "Support both couples and wedding planners",
+              "Build a scalable wedding website ecosystem"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Plan weddings without unnecessary stress",
+              "Manage guests and budgets easily",
+              "Create personalized wedding websites",
+              "Preserve wedding memories digitally"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "To better understand wedding planning behaviors, I conducted user interviews with couples, frequent wedding platform users, and wedding planners — focusing on planning frustrations, emotional expectations, and feature priorities (4 engaged couples, 3 active platform users, 3 professional wedding planners).",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780238599601-Frame_1618873515.png",
                 "alt": "Weddi feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Planning needs structure — users wanted a centralized platform to manage budgets, timelines, and guests without switching between tools."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Weddings are emotional products — couples valued personalization and storytelling as much as functionality."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Mobile experience matters — many users planned weddings on mobile and became frustrated with slow, complex interfaces."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I want one place to manage guests and budgets without spreadsheets.\"",
+              "\"Our wedding website should feel personal, not like a template.\"",
+              "\"Planning becomes stressful when everything lives in different apps.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Guest list management",
+              "Budget tracking",
+              "Wedding timeline planning",
+              "RSVP collection",
+              "Seating management",
+              "Website customization"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Feel in control during planning",
+              "Create meaningful memories",
+              "Express personal style",
+              "Reduce planning anxiety"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Personalized Wedding Website",
+                "body": "Customizable wedding pages tailored to each couple.",
+                "note": "→ Makes the wedding feel unique and memorable."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Guest Management",
+                "body": "Manage invitations, RSVP status, groups, and attendance.",
+                "note": "→ Reduces manual coordination effort."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Wedding Timeline Planner",
+                "body": "Track tasks and milestones before the wedding day.",
+                "note": "→ Keeps planning organized and stress-free."
+              },
+              {
+                "title": "4. Budget Tracking",
+                "body": "Monitor estimated and actual wedding expenses.",
+                "note": "→ Helps couples stay financially organized."
+              },
+              {
+                "title": "5. Seating Plan Management",
+                "body": "Assign guests to tables with visual organization tools.",
+                "note": "→ Simplifies event logistics."
+              },
+              {
+                "title": "6. Wedding Memory Hub",
+                "body": "Store photos, wishes, and meaningful moments.",
+                "note": "→ Extends the wedding experience beyond the event."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The information architecture was designed around two primary experiences: planning operations and wedding storytelling — reducing complexity while making guest management, budgets, timelines, seating, RSVP, and website customization easy to discover across landing, authentication, dashboard, and profile areas.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -1676,7 +1742,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "Critical journeys include account onboarding (sign up → wedding profile → template → dashboard), wedding website creation and publish, guest management with RSVP tracking, guest-facing RSVP on the live site, and budget tracking — each designed for clear success states and minimal friction.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -1685,7 +1751,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes validated information hierarchy and planning complexity — exploring dashboard organization, guest management workflows, wedding website editing, RSVP interactions, budget tracking visibility, and mobile responsiveness with clarity over visual styling.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -1694,7 +1760,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The interface balances romantic aesthetics with functional clarity — elegant, lightweight, and emotionally warm through clear hierarchy, inline editing, simple dashboard navigation, guided onboarding, and mobile-first responsiveness.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -1713,7 +1779,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system created a scalable product language with typography scale, spacing system, color hierarchy, responsive grid, and reusable components — navigation, cards, forms, filters, tables, modals, status indicators, and dashboard widgets.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -1723,31 +1789,33 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Simplified wedding planning workflow",
+              "Reduced friction across guest management",
+              "Improved personalization experience",
+              "Better mobile usability"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Centralized wedding planning",
+              "Faster website creation flow",
+              "More structured guest tracking",
+              "Easier budget visibility"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Vendor marketplace integration",
+              "Multi-language support",
+              "AI wedding recommendations",
+              "Wedding planner collaboration tools",
+              "Enhanced memory archive"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A wedding website platform with built-in content and guest management system.",
-            "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "title": "Explore Weddi",
+            "text": "Experience how couples can plan weddings, manage guests, and create personalized wedding websites in one seamless platform.",
+            "exploreUrl": "https://weddi.vn/",
+            "ctaLabel": "Explore Product",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780162650316-S_n_kh_u_hi_n___i_v_i_m_n_h_nh_c__i_1.png",
                 "alt": "Weddi live product"
               }
             ]
@@ -1762,11 +1830,13 @@
         "id": "feelshop",
         "slug": "feelshop",
         "title": "FeelShop",
-        "description": "A scalable e-commerce platform built as a template/plugin system for brands.",
+        "description": "Creating a smoother online shopping experience — for both customers and store owners.",
         "tags": [
+          "Product Design",
+          "UX Research",
           "E-commerce",
-          "System",
-          "UI"
+          "SaaS Plugin System",
+          "Design System"
         ],
         "image": "assets/img/Project/FeelShop.png",
         "href": "projects/feelshop.html",
@@ -1785,168 +1855,175 @@
             "uidesign": true,
             "designsystem": true,
             "impact": true,
-            "explore": true
+            "explore": false
           },
           "hero": {
-            "eyebrow": "A scalable e-commerce platform built as a template/plugin system for brands.",
+            "eyebrow": "Creating a smoother online shopping experience — for both customers and store owners.",
             "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "exploreCta": "Explore Case Study",
             "coverImages": [
               {
-                "src": "assets/img/Project/FeelShop.png",
+                "src": "assets/img/cms/1780163490451-M_n_h_nh_qu_ng_c_o_mua_s_m_hi_n___i_1.png",
                 "alt": "FeelShop — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "FeelShop is a scalable storefront system - template and plugin driven - so brands launch consistent shops without rebuilding core flows.",
-              "UX emphasizes modular layouts, configurable catalog patterns, and admin flows that scale across client stores."
+              "FeelShop is an e-commerce platform focused on improving the online shopping experience through intuitive purchasing flows, transparent product information, and simplified checkout.",
+              "Alongside the storefront experience, the platform introduces FeelShop Kit — a modular plugin ecosystem that enables businesses to integrate features like reviews, login, payments, and promotions into their existing stores with minimal technical effort.",
+              "An e-commerce platform designed to improve product discovery, checkout, and trust, while introducing a modular plugin ecosystem that helps online stores scale faster."
             ],
-            "platform": "Web Platform",
-            "industry": "E-Commerce",
-            "team": "4 Members",
+            "platform": "Responsive Web Platform",
+            "industry": "E-commerce / SaaS",
+            "team": "Small Product Team",
             "timeline": "3 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Stakeholders",
+              "Product Designer",
+              "Developers"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Online shoppers",
+              "Small business owners",
+              "Mid-size e-commerce businesses"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we standardize commerce UX so every launch feels bespoke but ships faster?"
+            "why": "Existing shopping experiences often feel fragmented, while plugin integrations remain overly technical.",
+            "hmw": "How might we simplify online shopping while making e-commerce tools easier to integrate and scale?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Friction in Online Shopping",
+                "desc": "Users often struggle with unclear navigation and inefficient checkout experiences.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Difficult product discovery",
+                  "Complicated checkout flows",
+                  "Poor mobile shopping experience"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Low Trust During Purchase",
+                "desc": "Customers hesitate when product information lacks transparency.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Limited product reviews",
+                  "Unclear order tracking",
+                  "Low payment confidence"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Complex Plugin Integration",
+                "desc": "Store owners want additional features without technical complexity.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Difficult installation process",
+                  "Performance concerns",
+                  "Lack of onboarding documentation"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Increase trust in online purchasing",
+              "Improve store scalability through plugins",
+              "Reduce operational friction for merchants",
+              "Strengthen FeelShop as a reliable ecosystem"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Find products faster",
+              "Checkout with confidence",
+              "Access flexible payment methods",
+              "Easily install and manage plugins"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research included stakeholder interviews, competitive analysis, and remote user interviews across shoppers and business owners — focusing on purchase behaviors, technical barriers, and trust signals (3 frequent online shoppers, 3 small store owners, 2 mid-sized business owners).",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780239062151-Frame_1618873517__1_.png",
                 "alt": "FeelShop feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Trust directly impacts conversion — users relied heavily on authentic reviews, transparent product details, and order visibility before purchasing."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "First-time usability matters — clear navigation and frictionless checkout strongly influenced purchase confidence."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Store owners prioritize simplicity — businesses wanted plug-and-play integrations without slowing down website performance."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I want to find products quickly without getting lost.\"",
+              "\"Plugins should be easy to install without technical headaches.\"",
+              "\"I only trust stores with real reviews and clear delivery updates.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Smart product search",
+              "Secure checkout",
+              "Order tracking",
+              "Product reviews",
+              "Flexible payment options",
+              "Plugin customization"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Feel confident before purchasing",
+              "Save time while shopping",
+              "Reduce technical frustration",
+              "Build trust in the platform"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Smart Product Discovery",
+                "body": "Improved search and filtering to help users find products faster.",
+                "note": "→ Reduces browsing friction."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Secure Checkout",
+                "body": "Simplified checkout with multiple payment methods.",
+                "note": "→ Creates purchase confidence."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Product Review System",
+                "body": "Verified ratings and customer feedback.",
+                "note": "→ Builds trust before purchase."
+              },
+              {
+                "title": "4. Order Management",
+                "body": "Track order progress and delivery updates.",
+                "note": "→ Improves purchase transparency."
+              },
+              {
+                "title": "5. FeelShop Kit Plugins",
+                "body": "Modular integrations for payments, login, reviews, and promotions.",
+                "note": "→ Makes store customization easier."
+              },
+              {
+                "title": "6. Personalized Recommendations",
+                "body": "AI-driven product suggestions based on browsing behavior.",
+                "note": "→ Helps users discover relevant products faster."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The information architecture was designed around two core experiences: shopping efficiency and merchant management — making product discovery, checkout, account, merchant dashboard, and FeelShop Kit plugin areas easy to navigate with reduced friction.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -1955,7 +2032,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "Critical journeys include the shopping path (browse → product detail → cart → checkout → confirmation), user registration, product reviews from order history, FeelShop Kit plugin installation from the merchant dashboard, and merchant order fulfillment — each with clear decision points and success states.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -1964,7 +2041,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Low-fidelity wireframes validated navigation, shopping hierarchy, and checkout simplicity — exploring homepage, product listing, product detail, cart, checkout, and merchant dashboard with a focus on reducing cognitive load across critical shopping flows.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -1973,7 +2050,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The interface was designed to feel modern, reliable, and conversion-focused — balancing clean layouts with product clarity through clear hierarchy, sticky purchase actions, progressive checkout, fast filtering, and mobile-first responsiveness.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -1992,7 +2069,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system supports a scalable e-commerce ecosystem across storefronts and plugin experiences — with typography scale, grid system, color hierarchy, responsive spacing, and components including product cards, navigation, checkout forms, filters, modals, status tags, tables, and plugin cards.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -2002,31 +2079,33 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Simplified shopping journeys",
+              "Reduced checkout friction",
+              "Improved trust signals through reviews",
+              "Easier plugin onboarding for merchants"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Faster product discovery",
+              "Better payment flexibility",
+              "Clearer order visibility",
+              "More scalable merchant ecosystem"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Mobile application",
+              "International payment support",
+              "Marketing automation tools",
+              "Loyalty & rewards system",
+              "AI-powered customer support"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A scalable e-commerce platform built as a template/plugin system for brands.",
+            "title": "Explore FeelShop",
+            "text": "Discover a shopping platform designed to improve customer confidence and simplify store management through modular integrations.",
             "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "ctaLabel": "View Prototype",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780216088729-95a5ed7e-151a-4480-8747-6322cb8c0be9.png",
                 "alt": "FeelShop live product"
               }
             ]
@@ -2064,15 +2143,15 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "An educational website for student enrollment and program introduction.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://sbsedu.vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/SBSSchool.png",
+                "src": "assets/img/cms/1780215560327-M_n_h_nh_SBS_v_i_kh_ng_gian_hi_n___i.png",
                 "alt": "SBS School — Hero cover"
               }
             ]
@@ -2092,13 +2171,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -2301,30 +2381,30 @@
           "explore": {
             "title": "Explore Product",
             "text": "An educational website for student enrollment and program introduction.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://sbsedu.vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780215693721-c049d6db-2a9d-411f-8933-46169b089139.png",
                 "alt": "SBS School live product"
               }
             ]
           },
           "next": {
             "slug": "tmcbooking",
-            "title": "TMC Booking"
+            "title": "True Moto Care"
           }
         }
       },
       {
         "id": "tmcbooking",
         "slug": "tmcbooking",
-        "title": "TMC Booking",
-        "description": "A service booking website for motorcycle maintenance and repair.",
+        "title": "True Moto Care",
+        "description": "A digital ecosystem for smarter motorcycle ownership.",
         "tags": [
-          "Website",
-          "Booking",
-          "Service"
+          "Automotive Service",
+          "Booking Platforme",
+          "Roadside Assistance"
         ],
         "image": "assets/img/Project/TMCBooking.png",
         "href": "projects/tmcbooking.html",
@@ -2346,165 +2426,178 @@
             "explore": true
           },
           "hero": {
-            "eyebrow": "A service booking website for motorcycle maintenance and repair.",
-            "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "eyebrow": "A digital ecosystem for smarter motorcycle ownership.",
+            "exploreUrl": "https://truemotocare.com/",
+            "exploreCta": "Explore Platform",
             "coverImages": [
               {
-                "src": "assets/img/Project/TMCBooking.png",
+                "src": "assets/img/cms/1780215534368-Tr_nh_di_n_m_n_h_nh_website_True_Moto_Care.png",
                 "alt": "TMC Booking — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "TMC Booking lets riders schedule maintenance online with clear service scope and appointment confirmation.",
-              "The experience reduces phone tag and gives workshops predictable scheduling visibility."
+              "True Moto Care is a service-focused platform that connects motorcycle owners with maintenance, repair, insurance, rescue, and vehicle care services through a centralized web experience. The platform combines booking, commerce, memberships, and emergency support into a single ecosystem.",
+              "The project focused on simplifying a traditionally fragmented industry by improving transparency, reducing service friction, and creating a more trustworthy customer journey.",
+              "True Moto Care helps riders book maintenance services, purchase genuine parts, access roadside assistance, and manage vehicle protection through a unified digital experience."
             ],
-            "platform": "Website",
-            "industry": "Automotive Services",
-            "team": "4 Members",
-            "timeline": "3 Months",
+            "platform": "Responsive Website",
+            "industry": "Automotive Services & Mobility",
+            "team": "5–8 Members",
+            "timeline": "~3 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Product Designer",
+              "Developers",
+              "Marketing Team",
+              "Business Stakeholders"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "logoImage": "assets/img/cms/1780239556390-logo-new.png",
+            "role": "Product Designer",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "UX Research",
+              "Information Architecture",
+              "User Flow Design",
+              "Wireframing",
+              "UI Design",
+              "Design System",
+              "Responsive Experience Design"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Motorcycle Owners",
+              "Daily Commuters",
+              "Delivery Drivers",
+              "Riders Seeking Vehicle Protection",
+              "Customers Looking for Trusted Repair Services"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we let riders book the right service at the right time in under a minute?"
+            "why": "Motorcycle maintenance often lacks transparency, convenience, and service consistency. Users struggle with pricing uncertainty, unreliable repair experiences, and limited emergency support options.",
+            "hmw": "How might we make motorcycle maintenance, protection, and emergency support feel as simple as booking a modern digital service?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Low Trust in Repair Services",
+                "desc": "Users often feel uncertain before bringing their vehicles to repair shops.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Unclear repair pricing",
+                  "Fear of unnecessary services",
+                  "Inconsistent service quality"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Fragmented Service Experience",
+                "desc": "Vehicle-related services are spread across multiple channels.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Separate booking processes",
+                  "No centralized vehicle management",
+                  "Difficult service tracking"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Emergency Situations Are Stressful",
+                "desc": "Roadside breakdowns create urgency and uncertainty.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Difficult rescue access",
+                  "Slow support response",
+                  "Limited service visibility"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Increase online bookings",
+              "Expand membership adoption",
+              "Drive product and insurance sales",
+              "Improve service conversion rates",
+              "Strengthen ecosystem retention"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Book services faster",
+              "Compare pricing transparently",
+              "Access roadside support instantly",
+              "Manage vehicle maintenance digitally",
+              "Purchase trusted products confidently"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research included customer interviews, service booking analysis, competitor benchmarking, and support journey reviews — focusing on trust barriers and operational friction across vehicle ownership experiences.",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780241702651-Frame_1618873518.png",
                 "alt": "TMC Booking feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Transparency builds confidence — users want to know pricing and service details before visiting a workshop."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Convenience drives adoption — fast booking and scheduling significantly improve conversion behavior."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Emergency services need visibility — roadside assistance must remain accessible from any stage of the experience."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I want to know repair costs before I arrive.\"",
+              "\"Booking should be faster than calling a shop.\"",
+              "\"If my bike breaks down, I need help immediately.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Service booking",
+              "Product purchasing",
+              "Insurance registration",
+              "Rescue support",
+              "Vehicle maintenance tracking",
+              "Store discovery"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Trust in technicians",
+              "Confidence in pricing",
+              "Safety while traveling",
+              "Convenience and control"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Service Booking",
+                "body": "Book maintenance and repair appointments online.",
+                "note": "→ Reduce waiting time and improve scheduling flexibility."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Product Marketplace",
+                "body": "Browse genuine spare parts, oils, and accessories.",
+                "note": "→ Increase purchasing confidence and product compatibility."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Motorcycle Rescue Service",
+                "body": "Request emergency roadside assistance directly from the platform.",
+                "note": "→ Provide immediate support during breakdown situations."
+              },
+              {
+                "title": "4. Membership Programs",
+                "body": "Purchase maintenance and protection packages.",
+                "note": "→ Reduce long-term maintenance costs."
+              },
+              {
+                "title": "5. Motorcycle Insurance",
+                "body": "Purchase rescue and vehicle protection coverage.",
+                "note": "→ Increase safety and ownership confidence."
+              },
+              {
+                "title": "6. Knowledge & Promotions Hub",
+                "body": "Educational content, maintenance tips, and promotional campaigns.",
+                "note": "→ Support informed ownership decisions."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The structure prioritized high-frequency actions including booking, rescue requests, product purchases, and membership enrollment — keeping core services accessible across home, booking, products, membership, insurance, rescue, store network, knowledge hub, and account areas.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -2513,7 +2606,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "UX flows focused on reducing service friction while improving trust, conversion, and emergency accessibility — covering service booking, product purchase, rescue requests, membership purchase, and insurance registration with clear success states.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -2522,7 +2615,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes focused on simplifying booking journeys while balancing commerce, service discovery, and emergency actions — validating homepage hierarchy, service discovery flow, booking conversion path, insurance registration, product purchasing, and mobile responsiveness.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -2531,7 +2624,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The visual language was designed around trust, safety, and operational clarity — with large service entry points, clear CTAs, sticky actions, card-based services, multi-step booking forms, and responsive layouts to reduce decision-making effort.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -2550,7 +2643,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "A scalable system supporting service booking, commerce, memberships, and insurance experiences — with typography, trust-focused colors, responsive grid, spacing, and components including service cards, product cards, pricing tables, booking calendar, membership cards, insurance forms, and store locator cards.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -2560,31 +2653,33 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Improved booking accessibility",
+              "Better service transparency",
+              "Increased ecosystem visibility",
+              "Stronger conversion-focused experience"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Simplified booking journey",
+              "Easier emergency access",
+              "Better membership discovery",
+              "More structured service information"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Real-time booking availability",
+              "Service progress tracking",
+              "AI maintenance recommendations",
+              "Loyalty rewards ecosystem",
+              "Vehicle health dashboard"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A service booking website for motorcycle maintenance and repair.",
-            "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "title": "True Moto Care Website",
+            "text": "Explore a digital ecosystem built to simplify motorcycle maintenance, product purchasing, insurance registration, and roadside assistance.",
+            "exploreUrl": "https://truemotocare.com/",
+            "ctaLabel": "Visit Live Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780215540191-209f0dd0-5520-400c-a68d-02b45f68cfa8__1_.png",
                 "alt": "TMC Booking live product"
               }
             ]
@@ -2599,11 +2694,13 @@
         "id": "qtablebooking",
         "slug": "qtablebooking",
         "title": "QTable Booking",
-        "description": "A booking platform with a management dashboard for service-based businesses.",
+        "description": "Making sports venue booking faster — for players and venue owners.",
         "tags": [
-          "Booking",
-          "Dashboard",
-          "SaaS"
+          "Product Design",
+          "UX Research",
+          "Booking Platform",
+          "Dashboard Design",
+          "Sports Tech"
         ],
         "image": "assets/img/Project/QTableBooking.png",
         "href": "projects/qtablebooking.html",
@@ -2618,172 +2715,180 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
-            "explore": true
+            "explore": false
           },
           "hero": {
-            "eyebrow": "A booking platform with a management dashboard for service-based businesses.",
+            "eyebrow": "Making sports venue booking faster — for players and venue owners.",
             "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "exploreCta": "Explore Case Study",
             "coverImages": [
               {
-                "src": "assets/img/Project/QTableBooking.png",
+                "src": "assets/img/cms/1780215704627-4ab2875a-781a-4007-a385-8df15b9a4db8.png",
                 "alt": "QTable Booking — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "QTable Booking pairs customer reservations with an operator dashboard for calendar and slot management.",
-              "Design focused on reducing double-bookings and giving staff a calm control surface during service hours."
+              "QTable is a sports venue booking platform built to simplify how players discover and reserve sports facilities while helping venue owners manage bookings, schedules, and operations more efficiently.",
+              "The platform combines a consumer-facing booking experience with a management dashboard, allowing users to find available courts in real time while giving businesses better operational visibility.",
+              "A sports booking platform designed to simplify court reservations, automate venue management, and create a smoother experience across the entire booking journey."
             ],
-            "platform": "Web App (SaaS)",
-            "industry": "Hospitality / Services",
-            "team": "5 Members",
-            "timeline": "3 Months",
+            "platform": "Responsive Website + Dashboard",
+            "industry": "Sports Technology / Booking Platform",
+            "team": "Small Product Team",
+            "timeline": "2 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Stakeholders",
+              "Product Designer",
+              "Developers"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Sports players",
+              "Venue owners",
+              "Venue staff",
+              "Coaches"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we make reservations reliable for guests and effortless for staff?"
+            "why": "Sports venue booking remains fragmented, manual, and difficult to manage efficiently.",
+            "hmw": "How might we simplify sports booking while helping venue owners operate more efficiently?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Time-Consuming Booking Process",
+                "desc": "Booking sports venues often relies on calls, social media, or messaging platforms.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "No real-time availability visibility",
+                  "Too many manual booking steps",
+                  "Slow communication with venue owners"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Inefficient Venue Management",
+                "desc": "Venue owners struggle with fragmented operational tools.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Scheduling managed manually",
+                  "Revenue tracking is unclear",
+                  "Staff coordination lacks structure"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Poor Booking Visibility & Reminders",
+                "desc": "Users frequently forget schedules or struggle to manage recurring bookings.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "No automatic reminders",
+                  "Hard to track booking history",
+                  "Limited flexibility for recurring reservations"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Create a scalable sports booking ecosystem",
+              "Improve venue operation efficiency",
+              "Increase booking conversion and retention",
+              "Support future sports-related services"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Find and book venues quickly",
+              "View availability in real time",
+              "Receive booking reminders",
+              "Manage schedules effortlessly"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research combined user interviews, stakeholder discussions, and competitor analysis to understand booking behaviors, operational challenges, and unmet needs across both players and venue managers (4 frequent sports players, 3 venue owners/managers, 3 users familiar with booking platforms).",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780242318048-Frame_1618873519.png",
                 "alt": "QTable Booking feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Real-time availability drives decisions — players wanted instant visibility into available time slots instead of contacting venues manually."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Venue owners need operational clarity — managing schedules, approvals, and revenue in one system became a critical requirement."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Mobile usability strongly impacts booking — many users booked venues on mobile and expected quick, low-friction experiences."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I just want to book a court in a few steps without messaging multiple places.\"",
+              "\"A clear dashboard would save us hours managing schedules.\"",
+              "\"Automatic reminders would help me stop missing games.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Real-time venue availability",
+              "Quick booking process",
+              "Booking reminders",
+              "Revenue tracking",
+              "Staff permissions",
+              "Booking history"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Feel confident during booking",
+              "Save time and reduce friction",
+              "Stay organized with schedules",
+              "Trust venue availability"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Real-Time Court Availability",
+                "body": "Users can instantly check available courts and time slots.",
+                "note": "→ Eliminates manual back-and-forth communication."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. Quick Booking Flow",
+                "body": "A simplified reservation experience with minimal steps.",
+                "note": "→ Saves time during booking."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Smart Notifications",
+                "body": "Automatic reminders and booking updates.",
+                "note": "→ Reduces missed reservations."
+              },
+              {
+                "title": "4. Venue Management Dashboard",
+                "body": "A centralized dashboard for schedules, bookings, and operations.",
+                "note": "→ Simplifies venue management."
+              },
+              {
+                "title": "5. Revenue Analytics",
+                "body": "Track bookings and earnings over time.",
+                "note": "→ Helps venue owners make better business decisions."
+              },
+              {
+                "title": "6. Flexible Service Add-ons",
+                "body": "Support additional services such as coaches, drinks, or equipment rentals.",
+                "note": "→ Creates a personalized booking experience."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The information architecture was designed around two connected experiences: sports booking and venue operations management — reducing friction for players while giving venue owners control across search, venue detail, booking, user dashboard, venue dashboard, and notifications.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -2792,7 +2897,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "Critical journeys include venue booking (search → filters → venue detail → time slot → payment → confirmation), user onboarding, booking management from the user dashboard, venue schedule management, and revenue monitoring — each with clear decision points and success states.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -2801,7 +2906,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes validated booking efficiency, scheduling visibility, and dashboard usability — exploring homepage, venue listing, venue detail, booking flow, user dashboard, and venue owner dashboard with a focus on reducing unnecessary steps and improving discoverability.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -2810,7 +2915,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The interface was designed to feel fast, clear, and reliable — balancing operational clarity with an approachable booking experience through quick booking actions, real-time status updates, streamlined filtering, and mobile-first usability.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -2829,7 +2934,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system supports scalability across customer booking and operational dashboards — with typography hierarchy, spacing system, grid layout, and components including booking cards, schedule calendar, search filters, dashboard tables, analytics widgets, and notification components.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -2839,28 +2944,30 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Reduced friction in booking journeys",
+              "Improved booking visibility",
+              "Simplified venue operations",
+              "Better mobile booking usability"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Faster booking process",
+              "Better schedule transparency",
+              "More structured operational management",
+              "Improved customer communication"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Coach booking integration",
+              "Equipment rental services",
+              "Loyalty rewards system",
+              "Tournament management",
+              "Community-based sports matching"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A booking platform with a management dashboard for service-based businesses.",
+            "title": "Explore QTable",
+            "text": "Experience a smarter way to discover sports venues, manage reservations, and streamline sports facility operations.",
             "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "ctaLabel": "View Prototype",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -2869,8 +2976,8 @@
             ]
           },
           "next": {
-            "slug": "talentnet",
-            "title": "Talentnet"
+            "slug": "omnisync",
+            "title": "OmniSync"
           }
         }
       },
@@ -2901,7 +3008,7 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "A corporate website presenting Talentnet's services and brand identity.",
@@ -2909,7 +3016,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/Talentnet.png",
+                "src": "assets/img/cms/1780215113844-57f594c6-84e4-4ccb-a465-223d5d9a454c.png",
                 "alt": "Talentnet — Hero cover"
               }
             ]
@@ -2929,13 +3036,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -3157,11 +3265,13 @@
         "id": "eudrdashboard",
         "slug": "eudrdashboard",
         "title": "EUDR Dashboard",
-        "description": "A data-driven dashboard for managing agricultural harvesting and traceability.",
+        "description": "Making agricultural traceability accessible for every stakeholder in the supply chain.",
         "tags": [
-          "Dashboard",
-          "Data",
-          "Agriculture"
+          "Product Design",
+          "UX Research",
+          "Enterprise Dashboard",
+          "Supply Chain Transparency",
+          "AgriTech"
         ],
         "image": "assets/img/Project/EUDRDashboard.png",
         "href": "projects/eudrdashboard.html",
@@ -3180,168 +3290,176 @@
             "uidesign": true,
             "designsystem": true,
             "impact": true,
-            "explore": true
+            "explore": false
           },
           "hero": {
-            "eyebrow": "A data-driven dashboard for managing agricultural harvesting and traceability.",
+            "eyebrow": "Making agricultural traceability accessible for every stakeholder in the supply chain.",
             "exploreUrl": "#",
-            "exploreCta": "Explore Project",
+            "exploreCta": "View Case Study",
             "coverImages": [
               {
-                "src": "assets/img/Project/EUDRDashboard.png",
+                "src": "assets/img/cms/1780215251738-Giao_di_n_b_ng__i_u_khi_n_hi_n___i_1_.png",
                 "alt": "EUDR Dashboard — Hero cover"
               }
             ]
           },
           "overview": {
             "paragraphs": [
-              "The EUDR Dashboard helps teams monitor harvest data, traceability, and compliance signals in actionable views.",
-              "Information hierarchy, filtering, and status summaries support operators under time pressure."
+              "EUDR Dashboard is a web-based compliance and traceability platform designed to help agricultural stakeholders meet the requirements of the European Union Deforestation Regulation (EUDR).",
+              "The platform centralizes land records, cultivation data, transportation history, and verification workflows into a single system, making compliance easier while improving supply chain transparency.",
+              "A digital platform that helps farmers, cooperatives, government officers, and exporters comply with EUDR requirements through transparent land management, verification workflows, and end-to-end traceability."
             ],
-            "platform": "Web Dashboard",
-            "industry": "Agriculture / Compliance",
-            "team": "6 Members",
-            "timeline": "3 Months",
+            "platform": "Web Application & Dashboard",
+            "industry": "AgriTech / Supply Chain Compliance",
+            "team": "Small Product Team",
+            "timeline": "2 Months",
             "teamStructure": [
-              "1 Product Manager",
-              "2 Developers",
-              "1 Product Designer (Me)"
+              "Product Designer",
+              "Stakeholders",
+              "Developers"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
-              "Primary users completing core jobs",
-              "Stakeholders reviewing outcomes"
+              "Farmers",
+              "Cooperatives",
+              "Exporters",
+              "Government Officers"
             ],
-            "why": "Existing tools were fragmented and hard to use at scale.",
-            "hmw": "How might we surface compliance risk early without overwhelming daily operators?"
+            "why": "EUDR compliance requires transparent land data and supply chain traceability, which are often managed through fragmented and manual processes.",
+            "hmw": "How might we simplify EUDR compliance while making traceability accessible for both technical and non-technical users?"
           },
           "problem": {
-            "intro": "Users need a focused product experience that respects their time and mental load.",
+            "intro": "",
             "pains": [
               {
                 "n": 1,
-                "title": "Friction in core flows",
-                "desc": "Users struggle to complete primary product tasks without confusion or rework.",
+                "title": "Complex Compliance Processes",
+                "desc": "Users struggle to understand and complete EUDR reporting requirements.",
                 "symptoms": [
-                  "Abandoned flows",
-                  "Support questions"
+                  "Multiple manual reporting steps",
+                  "Inconsistent data collection",
+                  "Difficult verification process"
                 ]
               },
               {
                 "n": 2,
-                "title": "Unclear status and feedback",
-                "desc": "The system does not communicate progress, errors, or next steps clearly.",
+                "title": "Limited Traceability Visibility",
+                "desc": "Supply chain information is scattered across different systems and documents.",
                 "symptoms": [
-                  "Repeated actions",
-                  "Low trust"
+                  "Hard to verify land origin",
+                  "Limited transportation tracking",
+                  "Slow audit preparation"
                 ]
               },
               {
                 "n": 3,
-                "title": "Fragmented experience",
-                "desc": "Key jobs span multiple tools or screens without a coherent journey.",
+                "title": "Low Digital Accessibility",
+                "desc": "Many users have limited experience with enterprise systems.",
                 "symptoms": [
-                  "Duplicate data entry",
-                  "Slow outcomes"
+                  "Mobile-first users",
+                  "Language barriers",
+                  "Difficult map interactions"
                 ]
               }
             ],
             "bizGoals": [
-              "Validate product-market fit",
-              "Improve activation and retention",
-              "Reduce support load"
+              "Support EUDR compliance requirements",
+              "Improve supply chain transparency",
+              "Standardize agricultural data collection",
+              "Create a scalable compliance platform"
             ],
             "userGoals": [
-              "Complete tasks with confidence",
-              "Understand system status",
-              "Achieve outcomes faster"
-            ],
-            "goalsIntro": "The primary goal is to deliver a focused MVP that solves core user pain while staying scalable for future iterations.",
-            "projGoals": [
-              "Ship a focused MVP",
-              "Design scalable UI patterns",
-              "Enable fast iteration post-launch"
+              "Easily register land plots",
+              "Track verification status",
+              "Generate compliance reports",
+              "Manage records from one place"
             ]
           },
           "research": {
-            "summaryIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
+            "summaryIntro": "Research included stakeholder interviews, workflow analysis, and process mapping across farmers, cooperatives, local authorities, and exporters to understand compliance challenges and reporting requirements.",
             "featureImages": [
               {
-                "src": "assets/img/placeholders/research-feature-analysis.svg",
+                "src": "assets/img/cms/1780243315284-Frame_1618873520.png",
                 "alt": "EUDR Dashboard feature analysis"
               }
             ],
             "keyInsights": [
               {
                 "label": "Insight 01",
-                "body": "Users prefer transparency in how the product works."
+                "body": "Compliance is a usability problem — users often understand regulations but struggle with the reporting process itself."
               },
               {
                 "label": "Insight 02",
-                "body": "Shared context creates stronger engagement."
+                "body": "Mobile accessibility is essential — many farmers primarily use smartphones and require simple, guided interactions."
               },
               {
                 "label": "Insight 03",
-                "body": "Reduced cognitive load improves completion rates."
+                "body": "Transparency builds trust — exporters and regulators need reliable verification records to reduce compliance risks."
               }
             ],
             "userQuotes": [
-              "\"The current flow takes too many steps.\"",
-              "\"I need clarity before I commit.\"",
-              "\"I want one place to get this done.\""
+              "\"I need a simpler way to submit land information.\"",
+              "\"We spend too much time validating data from different sources.\"",
+              "\"Having reports ready for audits would save us a lot of effort.\""
             ],
             "functionalNeedsList": [
-              "Reliable paths to complete primary jobs",
-              "Clear status and feedback",
-              "Fast setup with minimal friction"
+              "Land registration",
+              "Map-based plot management",
+              "Verification workflows",
+              "Traceability tracking",
+              "Compliance reporting",
+              "Status notifications"
             ],
             "emotionalNeedsList": [
-              "Clarity",
-              "Trust",
-              "Confidence",
-              "Efficiency"
+              "Confidence in compliance",
+              "Trust in submitted data",
+              "Reduced administrative burden",
+              "Clear visibility into progress"
             ],
-            "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
             "worksWell": [
               {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
+                "title": "1. Land Plot Registration",
+                "body": "Register and manage agricultural land information.",
+                "note": "→ Standardize land records."
               },
               {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
+                "title": "2. GIS Mapping Integration",
+                "body": "Visualize plot boundaries and location data.",
+                "note": "→ Improve traceability accuracy."
               },
               {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
+                "title": "3. Verification Workflow",
+                "body": "Structured approval process for local authorities.",
+                "note": "→ Ensure data validity."
+              },
+              {
+                "title": "4. Supply Chain Tracking",
+                "body": "Track products from cultivation to export.",
+                "note": "→ Create transparent traceability records."
+              },
+              {
+                "title": "5. Compliance Reporting",
+                "body": "Generate export-ready reports.",
+                "note": "→ Reduce audit preparation time."
+              },
+              {
+                "title": "6. Notification Center",
+                "body": "Alerts for approvals, updates, and missing information.",
+                "note": "→ Improve task completion and compliance readiness."
               }
-            ],
-            "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
-            "painItems": [
-              "Friction in core flows",
-              "Unclear status and feedback",
-              "Fragmented tools"
-            ],
-            "gainItems": [
-              "Faster outcomes",
-              "Confidence in system state",
-              "One place to get work done"
-            ],
-            "emotionalNeeds": "Users want clarity, trust, and a sense of control — especially on mobile."
+            ]
           },
           "sitemap": {
-            "intro": "Information architecture groups content and tasks so users and stakeholders can navigate without guesswork.",
+            "intro": "The platform was organized around four core areas: land management, compliance verification, traceability, and reporting — supporting operational workflows and regulatory requirements across dashboard overview, land plots, verification queues, traceability batches, reports, and user administration.",
             "images": [
               {
                 "src": "assets/img/placeholders/sitemap.svg",
@@ -3350,7 +3468,7 @@
             ]
           },
           "userflow": {
-            "intro": "Critical paths from entry to success — including branches, empty states, and error recovery.",
+            "intro": "Critical journeys include land registration (add plot → documents → map pin → review → verification status), compliance verification for authorities, traceability management from product batches, and compliance reporting with PDF/Excel export — each with clear success states.",
             "images": [
               {
                 "src": "assets/img/placeholders/user-flow.svg",
@@ -3359,7 +3477,7 @@
             ]
           },
           "wireframes": {
-            "intro": "Low-fidelity wireframes validated layout hierarchy and interaction patterns before visual design.",
+            "intro": "Wireframes focused on simplifying complex compliance workflows into manageable steps — exploring land registration flow, verification workflow, GIS map interactions, reporting experience, and dashboard hierarchy to reduce cognitive load and improve navigation.",
             "images": [
               {
                 "src": "assets/img/placeholders/wireframes.svg",
@@ -3368,7 +3486,7 @@
             ]
           },
           "uidesign": {
-            "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
+            "intro": "The visual language balances government-grade trust with modern digital usability — through clarity-first hierarchy, step-by-step forms, status-based workflows, contextual guidance, and dashboard-first navigation with clear compliance indicators.",
             "images": [
               {
                 "src": "assets/img/placeholders/ui-screens.svg",
@@ -3387,7 +3505,7 @@
             ]
           },
           "designsystem": {
-            "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
+            "intro": "The design system supports multiple user roles, regions, and compliance workflows — with typography scale, responsive grid, color hierarchy, spacing system, and components including data tables, status badges, forms, maps, notifications, and report cards.",
             "images": [
               {
                 "src": "assets/img/placeholders/design-system.svg",
@@ -3397,28 +3515,30 @@
           },
           "impact": {
             "outcomes": [
-              "Simplified core user flows",
-              "Reduced friction in key tasks",
-              "Improved clarity for stakeholders",
-              "Built scalable MVP foundation"
+              "Simplified EUDR reporting workflows",
+              "Improved traceability visibility",
+              "Faster verification processes",
+              "Better compliance readiness"
             ],
             "improvements": [
-              "Clearer information hierarchy",
-              "Faster discovery paths",
-              "Better engagement potential"
+              "Reduced manual data handling",
+              "Increased reporting consistency",
+              "Improved cross-stakeholder collaboration",
+              "More transparent audit records"
             ],
             "future": [
-              "AI-assisted recommendations",
-              "Expanded modules",
-              "Deeper personalization",
-              "Community features"
+              "Satellite monitoring integration",
+              "AI-assisted compliance checks",
+              "Blockchain traceability",
+              "ERP integrations",
+              "Green financing partnerships"
             ]
           },
           "explore": {
-            "title": "Explore Product",
-            "text": "A data-driven dashboard for managing agricultural harvesting and traceability.",
+            "title": "Explore the Platform",
+            "text": "Discover how EUDR Dashboard transforms compliance requirements into a streamlined digital workflow for agricultural stakeholders.",
             "exploreUrl": "#",
-            "ctaLabel": "Visit Website",
+            "ctaLabel": "View Prototype",
             "images": [
               {
                 "src": "assets/img/placeholders/product-live.svg",
@@ -3467,7 +3587,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/DrDuyDangPham.png",
+                "src": "assets/img/cms/1780215108001-d1a28585-6abe-40a1-a0ab-f63c5fd77701.png",
                 "alt": "Dr. Duy Dang Pham — Hero cover"
               }
             ]
@@ -3487,13 +3607,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -3729,16 +3850,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A branding-focused website for a metal processing and manufacturing company.",
@@ -3746,7 +3867,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/EtchLab.png",
+                "src": "assets/img/cms/1780215101852-5939acbf-38e4-402d-bfbc-b81488507c5b.png",
                 "alt": "Etch Lab — Hero cover"
               }
             ]
@@ -3766,13 +3887,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -4008,16 +4130,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A community-driven website designed to connect and engage users.",
@@ -4025,7 +4147,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/DearOurCommunity.png",
+                "src": "assets/img/cms/1780214701088-2df2c3f8-4b0f-4021-8a1e-b25990eb8567.png",
                 "alt": "Dear Our Community — Hero cover"
               }
             ]
@@ -4045,13 +4167,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -4304,7 +4427,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/CyberBase.png",
+                "src": "assets/img/cms/1780214432604-986a7543-614d-4243-b4a8-b71e015d6d44.png",
                 "alt": "CyberBase — Hero cover"
               }
             ]
@@ -4324,13 +4447,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -4566,16 +4690,16 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
             "uidesign": true,
-            "designsystem": true,
-            "impact": true,
-            "explore": true
+            "designsystem": false,
+            "impact": false,
+            "explore": false
           },
           "hero": {
             "eyebrow": "A set of e-commerce plugins supporting login, reviews, and Zalo OA integration.",
@@ -4583,7 +4707,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/FeelPlugin.png",
+                "src": "assets/img/cms/1780214391544-4291bdd9-26bf-4a65-a8d6-aa691f910fa5.png",
                 "alt": "FeelPlugin — Hero cover"
               }
             ]
@@ -4603,13 +4727,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -4854,15 +4979,15 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "A corporate website with a strong focus on brand identity and presentation.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://doublel.com.vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/DoubleL.png",
+                "src": "assets/img/cms/1780214363567-40062323-8bf8-4b90-b976-2dd2eeb4bbdd.png",
                 "alt": "DoubleL — Hero cover"
               }
             ]
@@ -4882,13 +5007,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -5091,18 +5217,18 @@
           "explore": {
             "title": "Explore Product",
             "text": "A corporate website with a strong focus on brand identity and presentation.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://doublel.com.vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780243905956-6c5951f6-e5b5-415b-819d-8010444fd2e0.png",
                 "alt": "DoubleL live product"
               }
             ]
           },
           "next": {
-            "slug": "omnisync",
-            "title": "OmniSync"
+            "slug": "tabbpaywiz",
+            "title": "Tabb Paywiz"
           }
         }
       },
@@ -5124,15 +5250,15 @@
         "detail": {
           "sectionVisibility": {
             "hero": true,
-            "overview": true,
-            "problem": true,
-            "research": true,
-            "sitemap": true,
-            "userflow": true,
-            "wireframes": true,
-            "uidesign": false,
-            "designsystem": true,
-            "impact": true,
+            "overview": false,
+            "problem": false,
+            "research": false,
+            "sitemap": false,
+            "userflow": false,
+            "wireframes": false,
+            "uidesign": true,
+            "designsystem": false,
+            "impact": false,
             "explore": true
           },
           "hero": {
@@ -5141,7 +5267,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/OmniSync.png",
+                "src": "assets/img/cms/1780215310396-08f623f2-9fe8-4140-916c-dd682477f081.png",
                 "alt": "OmniSync — Hero cover"
               }
             ]
@@ -5161,13 +5287,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -5380,8 +5507,8 @@
             ]
           },
           "next": {
-            "slug": "tabbpaywiz",
-            "title": "Tabb Paywiz"
+            "slug": "talentnet",
+            "title": "Talentnet"
           }
         }
       },
@@ -5420,7 +5547,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/TabbPaywiz.png",
+                "src": "assets/img/cms/1780213810444-67aa08bf-8676-42a8-b1cb-c335fa3cc61e.png",
                 "alt": "Tabb Paywiz — Hero cover"
               }
             ]
@@ -5440,13 +5567,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -5691,15 +5819,15 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "A rewards platform where users can redeem gifts and manage benefits.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://whitecoat.vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/WhiteCoat.png",
+                "src": "assets/img/cms/1780213699047-d875ded7-4e77-43b3-a32d-daacd9ef092c.png",
                 "alt": "WhiteCoat — Hero cover"
               }
             ]
@@ -5719,13 +5847,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -5928,11 +6057,11 @@
           "explore": {
             "title": "Explore Product",
             "text": "A rewards platform where users can redeem gifts and manage benefits.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://whitecoat.vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780243981579-46df2f24-29d3-437a-964e-2b3f85edf613.png",
                 "alt": "WhiteCoat live product"
               }
             ]
@@ -5978,7 +6107,7 @@
             "exploreCta": "Explore Project",
             "coverImages": [
               {
-                "src": "assets/img/Project/StartFlow.png",
+                "src": "assets/img/cms/1780213666980-92095411-68bc-42f6-83cf-b0cfe389b604.png",
                 "alt": "StartFlow — Hero cover"
               }
             ]
@@ -5998,13 +6127,14 @@
               "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/placeholders/logo-client.svg",
-            "role": "Product Designer - End-to-End",
+            "role": "Product Designer — End-to-End",
             "checklist": [
-              "Led discovery, IA, and UX strategy",
-              "Designed user flows, wireframes, and UI",
-              "Built interactive prototypes for testing",
-              "Collaborated with PM and developers",
-              "Supported QA and design handoff"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Primary users completing core jobs",
@@ -6217,8 +6347,8 @@
             ]
           },
           "next": {
-            "slug": "qtablepos",
-            "title": "QTable POS"
+            "slug": "connectortag",
+            "title": "Connector Tag"
           }
         }
       }

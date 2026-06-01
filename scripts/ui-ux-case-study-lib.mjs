@@ -229,12 +229,7 @@ export function migrateDetail(detail, base) {
 
   const research = { ...base.research, ...(d.research || {}) };
   if (!research.summaryIntro) research.summaryIntro = d.research?.featureIntro || base.research.summaryIntro;
-  if (!research.keyInsights?.length && d.research?.worksWell?.length) {
-    research.keyInsights = d.research.worksWell.map((w, i) => ({
-      label: String(w.title || `Insight ${String(i + 1).padStart(2, "0")}`).replace(/^\d+\.\s*/, "Insight "),
-      body: w.body || "",
-    }));
-  }
+  delete research.worksWell;
   if (!research.userQuotes?.length) research.userQuotes = base.research.userQuotes;
   if (!research.functionalNeedsList?.length) {
     research.functionalNeedsList =
@@ -404,6 +399,7 @@ export function buildCaseStudyHtml(card, detail) {
   const nextSlug = esc(d.next?.slug || "");
   const nextTitle = esc(d.next?.title || "");
   const showExplore = isVisible(vis, "explore");
+  const heroExploreAttr = showExplore ? "" : ' data-hide-explore-cta';
   const heroCtaHtml = showExplore
     ? `            <a href="${exploreHero}" target="_blank" rel="noopener noreferrer" class="pd-hero__cta btn" aria-label="Explore live project">
               <span>${heroCta}</span>
@@ -414,7 +410,7 @@ export function buildCaseStudyHtml(card, detail) {
   const sections = [];
 
   if (isVisible(vis, "hero")) {
-    sections.push(`        <section class="pd-hero" id="pd-hero" data-label="Intro" data-reveal>
+    sections.push(`        <section class="pd-hero" id="pd-hero" data-label="Intro" data-reveal${heroExploreAttr}>
           <div class="pd-tags pd-tags--center" data-reveal-stagger>
 ${tagsHtml(tags)}
           </div>

@@ -107,24 +107,7 @@ const detail = {
     featureImages: [
       { src: "assets/img/placeholders/research-feature-analysis.svg", alt: "Connector Tags research summary" },
     ],
-    worksWell: [
-      {
-        title: "Insight 01",
-        body: "Users prefer transparency in matching systems.",
-        note: "",
-      },
-      {
-        title: "Insight 02",
-        body: "Shared interests create stronger conversation starters.",
-        note: "",
-      },
-      {
-        title: "Insight 03",
-        body: "Passive matching reduces cognitive load and swipe fatigue.",
-        note: "",
-      },
-    ],
-    functionalNeeds: "Quick tag setup, relevant matching, easy conversation start, flexible identity management.",
+functionalNeeds: "Quick tag setup, relevant matching, easy conversation start, flexible identity management.",
     painItems: [],
     gainItems: [],
     emotionalNeeds: "Clarity, belonging, confidence, efficiency.",

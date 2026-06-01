@@ -170,39 +170,7 @@ card.detail = {
       "Reduced administrative burden",
       "Clear visibility into progress",
     ],
-    worksWell: [
-      {
-        title: "1. Land Plot Registration",
-        body: "Register and manage agricultural land information.",
-        note: "→ Standardize land records.",
-      },
-      {
-        title: "2. GIS Mapping Integration",
-        body: "Visualize plot boundaries and location data.",
-        note: "→ Improve traceability accuracy.",
-      },
-      {
-        title: "3. Verification Workflow",
-        body: "Structured approval process for local authorities.",
-        note: "→ Ensure data validity.",
-      },
-      {
-        title: "4. Supply Chain Tracking",
-        body: "Track products from cultivation to export.",
-        note: "→ Create transparent traceability records.",
-      },
-      {
-        title: "5. Compliance Reporting",
-        body: "Generate export-ready reports.",
-        note: "→ Reduce audit preparation time.",
-      },
-      {
-        title: "6. Notification Center",
-        body: "Alerts for approvals, updates, and missing information.",
-        note: "→ Improve task completion and compliance readiness.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The platform was organized around four core areas: land management, compliance verification, traceability, and reporting — supporting operational workflows and regulatory requirements across dashboard overview, land plots, verification queues, traceability batches, reports, and user administration.",

@@ -183,39 +183,7 @@ card.detail = {
       "Safety while traveling",
       "Convenience and control",
     ],
-    worksWell: [
-      {
-        title: "1. Service Booking",
-        body: "Book maintenance and repair appointments online.",
-        note: "→ Reduce waiting time and improve scheduling flexibility.",
-      },
-      {
-        title: "2. Product Marketplace",
-        body: "Browse genuine spare parts, oils, and accessories.",
-        note: "→ Increase purchasing confidence and product compatibility.",
-      },
-      {
-        title: "3. Motorcycle Rescue Service",
-        body: "Request emergency roadside assistance directly from the platform.",
-        note: "→ Provide immediate support during breakdown situations.",
-      },
-      {
-        title: "4. Membership Programs",
-        body: "Purchase maintenance and protection packages.",
-        note: "→ Reduce long-term maintenance costs.",
-      },
-      {
-        title: "5. Motorcycle Insurance",
-        body: "Purchase rescue and vehicle protection coverage.",
-        note: "→ Increase safety and ownership confidence.",
-      },
-      {
-        title: "6. Knowledge & Promotions Hub",
-        body: "Educational content, maintenance tips, and promotional campaigns.",
-        note: "→ Support informed ownership decisions.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The structure prioritized high-frequency actions including booking, rescue requests, product purchases, and membership enrollment — keeping core services accessible across home, booking, products, membership, insurance, rescue, store network, knowledge hub, and account areas.",

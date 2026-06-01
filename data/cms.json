@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-31T16:13:04.876Z",
+  "updatedAt": "2026-06-01T16:16:47.535Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -784,38 +784,6 @@
               "Faster customer service",
               "Lower operational stress",
               "Simpler onboarding experience"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Fast Order Creation",
-                "body": "Touch-first order flow optimized for speed and minimal taps.",
-                "note": "→ Reduces checkout time during peak hours."
-              },
-              {
-                "title": "2. Barcode & QR Scanning",
-                "body": "Supports camera scanning and external scanner devices.",
-                "note": "→ Improves product discovery and operational accuracy."
-              },
-              {
-                "title": "3. QR Payment System",
-                "body": "Generate dynamic payment QR codes directly from orders.",
-                "note": "→ Creates a seamless cashless payment experience."
-              },
-              {
-                "title": "4. Customer Management",
-                "body": "Track customer profiles, purchase history, and loyalty data.",
-                "note": "→ Supports repeat purchases and personalized service."
-              },
-              {
-                "title": "5. Inventory Monitoring",
-                "body": "Real-time stock visibility with low-stock alerts.",
-                "note": "→ Helps businesses manage inventory proactively."
-              },
-              {
-                "title": "6. Dashboard Analytics",
-                "body": "Sales overview with operational and revenue insights.",
-                "note": "→ Provides quick visibility into business performance."
-              }
             ]
           },
           "sitemap": {
@@ -1121,38 +1089,6 @@
               "Confidence in outcomes",
               "Strategic clarity",
               "Sense of innovation"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Service Overview Sections",
-                "body": "Structured presentation of consulting and transformation services.",
-                "note": "→ Helps visitors understand offerings quickly."
-              },
-              {
-                "title": "2. Organizational Intelligence Storytelling",
-                "body": "Visual explanation of network intelligence concepts.",
-                "note": "→ Makes complex topics easier to understand."
-              },
-              {
-                "title": "3. Training Program Showcase",
-                "body": "Dedicated sections for workshops and executive programs.",
-                "note": "→ Highlights practical learning opportunities."
-              },
-              {
-                "title": "4. Credibility & Expertise Display",
-                "body": "Company expertise, methodology, and leadership visibility.",
-                "note": "→ Builds trust during early exploration."
-              },
-              {
-                "title": "5. Lead Generation Flow",
-                "body": "Strategic consultation and contact entry points.",
-                "note": "→ Reduces friction for business inquiries."
-              },
-              {
-                "title": "6. Responsive Content Experience",
-                "body": "Optimized layouts across desktop and mobile devices.",
-                "note": "→ Ensures accessibility and readability."
-              }
             ]
           },
           "sitemap": {
@@ -1411,38 +1347,6 @@
               "Confidence in pricing",
               "Safety during emergencies",
               "Convenience and time savings"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Service Booking",
-                "body": "Users can schedule maintenance and repair appointments directly in the app.",
-                "note": "→ Reduces waiting time and improves planning."
-              },
-              {
-                "title": "2. Spare Parts Marketplace",
-                "body": "Browse and select genuine replacement parts with transparent pricing.",
-                "note": "→ Increases purchasing confidence and product authenticity."
-              },
-              {
-                "title": "3. Roadside Assistance",
-                "body": "Emergency support requests with location-based rescue services.",
-                "note": "→ Provides fast support during breakdown situations."
-              },
-              {
-                "title": "4. Maintenance Reminders",
-                "body": "Automated reminders for regular vehicle servicing.",
-                "note": "→ Helps users maintain vehicle performance consistently."
-              },
-              {
-                "title": "5. Store Locator",
-                "body": "Find nearby True Moto Care locations and service availability.",
-                "note": "→ Improves service accessibility."
-              },
-              {
-                "title": "6. News & Knowledge Hub",
-                "body": "Motorcycle care articles, updates, promotions, and educational content.",
-                "note": "→ Keeps users informed and engaged."
-              }
             ]
           },
           "sitemap": {
@@ -1698,38 +1602,6 @@
               "Create meaningful memories",
               "Express personal style",
               "Reduce planning anxiety"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Personalized Wedding Website",
-                "body": "Customizable wedding pages tailored to each couple.",
-                "note": "→ Makes the wedding feel unique and memorable."
-              },
-              {
-                "title": "2. Guest Management",
-                "body": "Manage invitations, RSVP status, groups, and attendance.",
-                "note": "→ Reduces manual coordination effort."
-              },
-              {
-                "title": "3. Wedding Timeline Planner",
-                "body": "Track tasks and milestones before the wedding day.",
-                "note": "→ Keeps planning organized and stress-free."
-              },
-              {
-                "title": "4. Budget Tracking",
-                "body": "Monitor estimated and actual wedding expenses.",
-                "note": "→ Helps couples stay financially organized."
-              },
-              {
-                "title": "5. Seating Plan Management",
-                "body": "Assign guests to tables with visual organization tools.",
-                "note": "→ Simplifies event logistics."
-              },
-              {
-                "title": "6. Wedding Memory Hub",
-                "body": "Store photos, wishes, and meaningful moments.",
-                "note": "→ Extends the wedding experience beyond the event."
-              }
             ]
           },
           "sitemap": {
@@ -1988,38 +1860,6 @@
               "Save time while shopping",
               "Reduce technical frustration",
               "Build trust in the platform"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Smart Product Discovery",
-                "body": "Improved search and filtering to help users find products faster.",
-                "note": "→ Reduces browsing friction."
-              },
-              {
-                "title": "2. Secure Checkout",
-                "body": "Simplified checkout with multiple payment methods.",
-                "note": "→ Creates purchase confidence."
-              },
-              {
-                "title": "3. Product Review System",
-                "body": "Verified ratings and customer feedback.",
-                "note": "→ Builds trust before purchase."
-              },
-              {
-                "title": "4. Order Management",
-                "body": "Track order progress and delivery updates.",
-                "note": "→ Improves purchase transparency."
-              },
-              {
-                "title": "5. FeelShop Kit Plugins",
-                "body": "Modular integrations for payments, login, reviews, and promotions.",
-                "note": "→ Makes store customization easier."
-              },
-              {
-                "title": "6. Personalized Recommendations",
-                "body": "AI-driven product suggestions based on browsing behavior.",
-                "note": "→ Helps users discover relevant products faster."
-              }
             ]
           },
           "sitemap": {
@@ -2274,23 +2114,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -2335,20 +2158,19 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780330595109-Group_1000006877.png",
                 "alt": "SBS School UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "SBS School UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "SBS School UI detail 2"
+                "src": "assets/img/cms/1780330599332-Group_40270.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780330603232-Group_1000006879.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -2562,38 +2384,6 @@
               "Confidence in pricing",
               "Safety while traveling",
               "Convenience and control"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Service Booking",
-                "body": "Book maintenance and repair appointments online.",
-                "note": "→ Reduce waiting time and improve scheduling flexibility."
-              },
-              {
-                "title": "2. Product Marketplace",
-                "body": "Browse genuine spare parts, oils, and accessories.",
-                "note": "→ Increase purchasing confidence and product compatibility."
-              },
-              {
-                "title": "3. Motorcycle Rescue Service",
-                "body": "Request emergency roadside assistance directly from the platform.",
-                "note": "→ Provide immediate support during breakdown situations."
-              },
-              {
-                "title": "4. Membership Programs",
-                "body": "Purchase maintenance and protection packages.",
-                "note": "→ Reduce long-term maintenance costs."
-              },
-              {
-                "title": "5. Motorcycle Insurance",
-                "body": "Purchase rescue and vehicle protection coverage.",
-                "note": "→ Increase safety and ownership confidence."
-              },
-              {
-                "title": "6. Knowledge & Promotions Hub",
-                "body": "Educational content, maintenance tips, and promotional campaigns.",
-                "note": "→ Support informed ownership decisions."
-              }
             ]
           },
           "sitemap": {
@@ -2627,20 +2417,19 @@
             "intro": "The visual language was designed around trust, safety, and operational clarity — with large service entry points, clear CTAs, sticky actions, card-based services, multi-step booking forms, and responsive layouts to reduce decision-making effort.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780329967492-Group_1000006876.png",
                 "alt": "TMC Booking UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "TMC Booking UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "TMC Booking UI detail 2"
+                "src": "assets/img/cms/1780329971382-Group_1000006875.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780329974433-Group_1000006874.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "A scalable system supporting service booking, commerce, memberships, and insurance experiences — with typography, trust-focused colors, responsive grid, spacing, and components including service cards, product cards, pricing tables, booking calendar, membership cards, insurance forms, and store locator cards.",
@@ -2715,7 +2504,7 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": false,
+            "wireframes": true,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
@@ -2853,38 +2642,6 @@
               "Save time and reduce friction",
               "Stay organized with schedules",
               "Trust venue availability"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Real-Time Court Availability",
-                "body": "Users can instantly check available courts and time slots.",
-                "note": "→ Eliminates manual back-and-forth communication."
-              },
-              {
-                "title": "2. Quick Booking Flow",
-                "body": "A simplified reservation experience with minimal steps.",
-                "note": "→ Saves time during booking."
-              },
-              {
-                "title": "3. Smart Notifications",
-                "body": "Automatic reminders and booking updates.",
-                "note": "→ Reduces missed reservations."
-              },
-              {
-                "title": "4. Venue Management Dashboard",
-                "body": "A centralized dashboard for schedules, bookings, and operations.",
-                "note": "→ Simplifies venue management."
-              },
-              {
-                "title": "5. Revenue Analytics",
-                "body": "Track bookings and earnings over time.",
-                "note": "→ Helps venue owners make better business decisions."
-              },
-              {
-                "title": "6. Flexible Service Add-ons",
-                "body": "Support additional services such as coaches, drinks, or equipment rentals.",
-                "note": "→ Creates a personalized booking experience."
-              }
             ]
           },
           "sitemap": {
@@ -2909,7 +2666,7 @@
             "intro": "Wireframes validated booking efficiency, scheduling visibility, and dashboard usability — exploring homepage, venue listing, venue detail, booking flow, user dashboard, and venue owner dashboard with a focus on reducing unnecessary steps and improving discoverability.",
             "images": [
               {
-                "src": "assets/img/placeholders/wireframes.svg",
+                "src": "assets/img/cms/1780329246213-Group_1000005966.png",
                 "alt": "QTable Booking wireframes"
               }
             ]
@@ -2918,20 +2675,31 @@
             "intro": "The interface was designed to feel fast, clear, and reliable — balancing operational clarity with an approachable booking experience through quick booking actions, real-time status updates, streamlined filtering, and mobile-first usability.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780329254224-Group_1000006871.png",
                 "alt": "QTable Booking UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "QTable Booking UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "QTable Booking UI detail 2"
+                "src": "assets/img/cms/1780329258122-Group_1000006870.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780329261220-Group_1000006869.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780329264274-Group_1000006868.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780329267159-Group_1000006873.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780329269910-Group_1000006872.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system supports scalability across customer booking and operational dashboards — with typography hierarchy, spacing system, grid layout, and components including booking cards, schedule calendar, search filters, dashboard tables, analytics widgets, and notification components.",
@@ -3012,7 +2780,7 @@
           },
           "hero": {
             "eyebrow": "A corporate website presenting Talentnet's services and brand identity.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://www.talentnetgroup.com/vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
@@ -3139,23 +2907,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -3200,20 +2951,15 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780326715163-Group_1000006860.png",
                 "alt": "Talentnet UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Talentnet UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Talentnet UI detail 2"
+                "src": "assets/img/cms/1780326717596-Group_1000006861.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -3246,7 +2992,7 @@
           "explore": {
             "title": "Explore Product",
             "text": "A corporate website presenting Talentnet's services and brand identity.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://www.talentnetgroup.com/vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
@@ -3424,38 +3170,6 @@
               "Trust in submitted data",
               "Reduced administrative burden",
               "Clear visibility into progress"
-            ],
-            "worksWell": [
-              {
-                "title": "1. Land Plot Registration",
-                "body": "Register and manage agricultural land information.",
-                "note": "→ Standardize land records."
-              },
-              {
-                "title": "2. GIS Mapping Integration",
-                "body": "Visualize plot boundaries and location data.",
-                "note": "→ Improve traceability accuracy."
-              },
-              {
-                "title": "3. Verification Workflow",
-                "body": "Structured approval process for local authorities.",
-                "note": "→ Ensure data validity."
-              },
-              {
-                "title": "4. Supply Chain Tracking",
-                "body": "Track products from cultivation to export.",
-                "note": "→ Create transparent traceability records."
-              },
-              {
-                "title": "5. Compliance Reporting",
-                "body": "Generate export-ready reports.",
-                "note": "→ Reduce audit preparation time."
-              },
-              {
-                "title": "6. Notification Center",
-                "body": "Alerts for approvals, updates, and missing information.",
-                "note": "→ Improve task completion and compliance readiness."
-              }
             ]
           },
           "sitemap": {
@@ -3480,8 +3194,16 @@
             "intro": "Wireframes focused on simplifying complex compliance workflows into manageable steps — exploring land registration flow, verification workflow, GIS map interactions, reporting experience, and dashboard hierarchy to reduce cognitive load and improve navigation.",
             "images": [
               {
-                "src": "assets/img/placeholders/wireframes.svg",
+                "src": "assets/img/cms/1780325565776-Group_1000006851.png",
                 "alt": "EUDR Dashboard wireframes"
+              },
+              {
+                "src": "assets/img/cms/1780325568811-Group_1000006852.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780325572256-Group_1000006853.png",
+                "alt": ""
               }
             ]
           },
@@ -3489,20 +3211,27 @@
             "intro": "The visual language balances government-grade trust with modern digital usability — through clarity-first hierarchy, step-by-step forms, status-based workflows, contextual guidance, and dashboard-first navigation with clear compliance indicators.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780325529327-Group_1000006858.png",
                 "alt": "EUDR Dashboard UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "EUDR Dashboard UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "EUDR Dashboard UI detail 2"
+                "src": "assets/img/cms/1780325534747-Group_1000006859.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780325538583-Group_1000006854.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780325541802-Group_1000006857.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780325545159-Group_1000006856.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system supports multiple user roles, regions, and compliance workflows — with typography scale, responsive grid, color hierarchy, spacing system, and components including data tables, status badges, forms, maps, notifications, and report cards.",
@@ -3575,7 +3304,7 @@
             "research": false,
             "sitemap": false,
             "userflow": false,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": false,
             "impact": false,
@@ -3710,23 +3439,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -3771,20 +3483,15 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780324636488-Group_1000006849.png",
                 "alt": "Dr. Duy Dang Pham UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Dr. Duy Dang Pham UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Dr. Duy Dang Pham UI detail 2"
+                "src": "assets/img/cms/1780324639675-Group_1000006850.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -3859,11 +3566,11 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "A branding-focused website for a metal processing and manufacturing company.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://etchlab.vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
@@ -3990,23 +3697,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -4051,20 +3741,15 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780324019895-Group_1000006848.png",
                 "alt": "Etch Lab UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Etch Lab UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Etch Lab UI detail 2"
+                "src": "assets/img/cms/1780324021885-Group_1000006847.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -4097,7 +3782,7 @@
           "explore": {
             "title": "Explore Product",
             "text": "A branding-focused website for a metal processing and manufacturing company.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://etchlab.vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
@@ -4139,11 +3824,11 @@
             "uidesign": true,
             "designsystem": false,
             "impact": false,
-            "explore": false
+            "explore": true
           },
           "hero": {
             "eyebrow": "A community-driven website designed to connect and engage users.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://dearourcommunity.asia/vi",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
@@ -4270,23 +3955,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -4331,20 +3999,27 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780323502576-Group_1000006843__1_.png",
                 "alt": "Dear Our Community UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Dear Our Community UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Dear Our Community UI detail 2"
+                "src": "assets/img/cms/1780323505703-Group_1000006842__1_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780323457783-Group_1000006846.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780323463259-Group_1000006845.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780323466842-Group_1000006844.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -4377,7 +4052,7 @@
           "explore": {
             "title": "Explore Product",
             "text": "A community-driven website designed to connect and engage users.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://dearourcommunity.asia/vi",
             "ctaLabel": "Visit Website",
             "images": [
               {
@@ -4550,23 +4225,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -4611,20 +4269,19 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780321952025-Group_1000006841__1_.png",
                 "alt": "CyberBase UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "CyberBase UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "CyberBase UI detail 2"
+                "src": "assets/img/cms/1780321890891-Group_1000006839.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780321903374-Group_1000006840.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -4830,23 +4487,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -4891,20 +4531,23 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780304005357-Group_1000006832.png",
                 "alt": "FeelPlugin UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "FeelPlugin UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "FeelPlugin UI detail 2"
+                "src": "assets/img/cms/1780304008656-Group_1000006833.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780304011923-Group_1000006834.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780304015458-Group_1000006830.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -5110,23 +4753,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -5171,20 +4797,15 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780303041465-Group_1000006826.png",
                 "alt": "DoubleL UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "DoubleL UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "DoubleL UI detail 2"
+                "src": "assets/img/cms/1780303043830-Group_1000006824.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -5263,7 +4884,7 @@
           },
           "hero": {
             "eyebrow": "A system for managing and synchronizing Zalo OA communication for businesses.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://omnisync.vn/",
             "exploreCta": "Explore Project",
             "coverImages": [
               {
@@ -5390,23 +5011,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -5451,20 +5055,31 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780328470393-Group_1000006865.png",
                 "alt": "OmniSync UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "OmniSync UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "OmniSync UI detail 2"
+                "src": "assets/img/cms/1780328474061-Group_1000006864.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780328477598-Group_1000006862.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780328480016-Group_1000006863.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780328494068-Group_1000006866.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780328483821-Group_1000006867.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -5497,7 +5112,7 @@
           "explore": {
             "title": "Explore Product",
             "text": "A system for managing and synchronizing Zalo OA communication for businesses.",
-            "exploreUrl": "#",
+            "exploreUrl": "https://omnisync.vn/",
             "ctaLabel": "Visit Website",
             "images": [
               {
@@ -5670,23 +5285,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -5731,20 +5329,19 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780301988052-Group_1000006821.png",
                 "alt": "Tabb Paywiz UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Tabb Paywiz UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Tabb Paywiz UI detail 2"
+                "src": "assets/img/cms/1780301990617-Group_1000006822.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780301993812-Group_1000006823.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -5950,23 +5547,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -6011,20 +5591,19 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780301749376-Group_1000006818.png",
                 "alt": "WhiteCoat UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "WhiteCoat UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "WhiteCoat UI detail 2"
+                "src": "assets/img/cms/1780301752849-Group_1000006819.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780301756521-Group_1000006820.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",
@@ -6230,23 +5809,6 @@
               "Efficiency"
             ],
             "featureIntro": "To validate direction, core flows were reviewed against user tasks, business constraints, and technical feasibility.",
-            "worksWell": [
-              {
-                "title": "1. Clear Task Focus",
-                "body": "Primary journeys are prioritized over edge cases in the MVP.",
-                "note": "→ Users complete key tasks with fewer steps."
-              },
-              {
-                "title": "2. Predictable Patterns",
-                "body": "Shared components reduce learning cost across screens.",
-                "note": "→ Faster build and QA for the team."
-              },
-              {
-                "title": "3. Scalable Structure",
-                "body": "IA and UI system support future modules without redesigning the shell.",
-                "note": "→ Room to grow post-launch."
-              }
-            ],
             "functionalNeeds": "Users need reliable paths to complete their primary jobs with minimal friction.",
             "painItems": [
               "Friction in core flows",
@@ -6291,20 +5853,19 @@
             "intro": "High-fidelity screens apply brand, typography, and component rules to the validated structure.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780300578950-Group_1000006815__2_.png",
                 "alt": "StartFlow UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "StartFlow UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "StartFlow UI detail 2"
+                "src": "assets/img/cms/1780300581019-Group_1000006816__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780300582768-Group_1000006817__1_.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "Components, tokens, and guidelines keep the product consistent and speed up iteration.",

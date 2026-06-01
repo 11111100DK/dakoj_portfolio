@@ -162,39 +162,7 @@ card.detail = {
       "Safety during emergencies",
       "Convenience and time savings",
     ],
-    worksWell: [
-      {
-        title: "1. Service Booking",
-        body: "Users can schedule maintenance and repair appointments directly in the app.",
-        note: "→ Reduces waiting time and improves planning.",
-      },
-      {
-        title: "2. Spare Parts Marketplace",
-        body: "Browse and select genuine replacement parts with transparent pricing.",
-        note: "→ Increases purchasing confidence and product authenticity.",
-      },
-      {
-        title: "3. Roadside Assistance",
-        body: "Emergency support requests with location-based rescue services.",
-        note: "→ Provides fast support during breakdown situations.",
-      },
-      {
-        title: "4. Maintenance Reminders",
-        body: "Automated reminders for regular vehicle servicing.",
-        note: "→ Helps users maintain vehicle performance consistently.",
-      },
-      {
-        title: "5. Store Locator",
-        body: "Find nearby True Moto Care locations and service availability.",
-        note: "→ Improves service accessibility.",
-      },
-      {
-        title: "6. News & Knowledge Hub",
-        body: "Motorcycle care articles, updates, promotions, and educational content.",
-        note: "→ Keeps users informed and engaged.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The IA focused on high-frequency actions such as booking services, requesting rescue support, and purchasing spare parts. Core tasks remained accessible within a few interactions across authentication, home, booking, spare parts, roadside assistance, store locator, news & promotions, and profile.",

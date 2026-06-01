@@ -170,39 +170,7 @@ card.detail = {
       "Express personal style",
       "Reduce planning anxiety",
     ],
-    worksWell: [
-      {
-        title: "1. Personalized Wedding Website",
-        body: "Customizable wedding pages tailored to each couple.",
-        note: "→ Makes the wedding feel unique and memorable.",
-      },
-      {
-        title: "2. Guest Management",
-        body: "Manage invitations, RSVP status, groups, and attendance.",
-        note: "→ Reduces manual coordination effort.",
-      },
-      {
-        title: "3. Wedding Timeline Planner",
-        body: "Track tasks and milestones before the wedding day.",
-        note: "→ Keeps planning organized and stress-free.",
-      },
-      {
-        title: "4. Budget Tracking",
-        body: "Monitor estimated and actual wedding expenses.",
-        note: "→ Helps couples stay financially organized.",
-      },
-      {
-        title: "5. Seating Plan Management",
-        body: "Assign guests to tables with visual organization tools.",
-        note: "→ Simplifies event logistics.",
-      },
-      {
-        title: "6. Wedding Memory Hub",
-        body: "Store photos, wishes, and meaningful moments.",
-        note: "→ Extends the wedding experience beyond the event.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The information architecture was designed around two primary experiences: planning operations and wedding storytelling — reducing complexity while making guest management, budgets, timelines, seating, RSVP, and website customization easy to discover across landing, authentication, dashboard, and profile areas.",

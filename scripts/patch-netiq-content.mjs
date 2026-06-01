@@ -176,39 +176,7 @@ card.detail = {
       "Strategic clarity",
       "Sense of innovation",
     ],
-    worksWell: [
-      {
-        title: "1. Service Overview Sections",
-        body: "Structured presentation of consulting and transformation services.",
-        note: "→ Helps visitors understand offerings quickly.",
-      },
-      {
-        title: "2. Organizational Intelligence Storytelling",
-        body: "Visual explanation of network intelligence concepts.",
-        note: "→ Makes complex topics easier to understand.",
-      },
-      {
-        title: "3. Training Program Showcase",
-        body: "Dedicated sections for workshops and executive programs.",
-        note: "→ Highlights practical learning opportunities.",
-      },
-      {
-        title: "4. Credibility & Expertise Display",
-        body: "Company expertise, methodology, and leadership visibility.",
-        note: "→ Builds trust during early exploration.",
-      },
-      {
-        title: "5. Lead Generation Flow",
-        body: "Strategic consultation and contact entry points.",
-        note: "→ Reduces friction for business inquiries.",
-      },
-      {
-        title: "6. Responsive Content Experience",
-        body: "Optimized layouts across desktop and mobile devices.",
-        note: "→ Ensures accessibility and readability.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The structure focused on progressive storytelling — guiding users from understanding the problem space to discovering services, expertise, and conversion opportunities across hero, about, services, training programs, expertise, social proof, and contact areas.",

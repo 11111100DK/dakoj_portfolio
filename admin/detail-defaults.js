@@ -188,12 +188,7 @@ export function migrateDetailForAdmin(detail, card, uiUxList) {
 
   const research = { ...base.research, ...(d.research || {}) };
   if (!research.summaryIntro) research.summaryIntro = d.research?.featureIntro || base.research.summaryIntro;
-  if (!research.keyInsights?.length && d.research?.worksWell?.length) {
-    research.keyInsights = d.research.worksWell.map((w, i) => ({
-      label: String(w.title || `Insight ${String(i + 1).padStart(2, "0")}`),
-      body: w.body || "",
-    }));
-  }
+  delete research.worksWell;
   if (!research.functionalNeedsList?.length) {
     research.functionalNeedsList =
       asLines(d.research?.functionalNeeds).length > 0

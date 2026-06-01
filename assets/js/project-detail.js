@@ -155,6 +155,12 @@ function initLightbox() {
 
   const lightboxImg = lightbox.querySelector(".pd-lightbox__img");
   const closeBtn = lightbox.querySelector(".pd-lightbox__close");
+  const isUiUxDetail = !!document.querySelector("main.pd-page:not(.pd-page--graphic)");
+  const desktopZoomMq = window.matchMedia("(min-width: 768px)");
+
+  function resetLightboxZoom() {
+    lightbox.classList.remove("is-zoomed");
+  }
 
   const masonryRoot = document.querySelector(".illustration-masonry");
   const galleryImgs = masonryRoot
@@ -181,6 +187,7 @@ function initLightbox() {
   function applyGallerySlide() {
     const img = galleryImgs[galleryIndex];
     if (!img) return;
+    resetLightboxZoom();
     lightboxImg.src = graphicImageSrc(img);
     lightboxImg.alt = img.alt || "";
   }
@@ -188,6 +195,7 @@ function initLightbox() {
   function open(src, alt) {
     galleryMode = false;
     setGalleryNavVisible(false);
+    resetLightboxZoom();
     lightboxImg.src = src;
     lightboxImg.alt = alt || "";
     lightbox.classList.add("is-open");
@@ -205,6 +213,7 @@ function initLightbox() {
 
   function close() {
     lightbox.classList.remove("is-open");
+    resetLightboxZoom();
     document.body.style.overflow = "";
     galleryMode = false;
     setGalleryNavVisible(false);
@@ -277,6 +286,14 @@ function initLightbox() {
     });
   });
 
+  if (isUiUxDetail && lightboxImg) {
+    lightboxImg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!lightbox.classList.contains("is-open") || !desktopZoomMq.matches) return;
+      lightbox.classList.toggle("is-zoomed");
+    });
+  }
+
   closeBtn?.addEventListener("click", close);
   lightbox.addEventListener("click", (e) => {
     if (!lightbox.classList.contains("is-open")) return;
@@ -291,6 +308,10 @@ function initLightbox() {
   document.addEventListener("keydown", (e) => {
     if (!lightbox.classList.contains("is-open")) return;
     if (e.key === "Escape") {
+      if (lightbox.classList.contains("is-zoomed")) {
+        resetLightboxZoom();
+        return;
+      }
       close();
       return;
     }
@@ -551,12 +572,48 @@ function initIllustrationMasonry() {
 }
 
 // =============================================
+// HERO CTA — hide when Live Product / Explore is off in CMS
+// =============================================
+
+function projectSlugFromPath() {
+  const path = window.location.pathname.replace(/\/$/, "");
+  const m = path.match(/\/projects\/([^/]+)$/);
+  return m ? decodeURIComponent(m[1]) : null;
+}
+
+async function syncHeroExploreCta() {
+  const hero = document.querySelector(".pd-hero");
+  if (!hero) return;
+
+  let hideCta = hero.hasAttribute("data-hide-explore-cta");
+  const slug = projectSlugFromPath();
+
+  if (!hideCta && slug) {
+    try {
+      const res = await fetch(new URL("../data/cms.json", window.location.href).href, { cache: "no-store" });
+      if (res.ok) {
+        const cms = await res.json();
+        const card = (cms.projects?.uiUx || []).find((p) => p.slug === slug);
+        if (card?.detail?.sectionVisibility?.explore === false) hideCta = true;
+      }
+    } catch {
+      /* static host without cms.json */
+    }
+  }
+
+  if (!hideCta) return;
+  hero.setAttribute("data-hide-explore-cta", "");
+  hero.querySelector(".pd-hero__cta")?.remove();
+}
+
+// =============================================
 // INIT
 // =============================================
 
 document.addEventListener("DOMContentLoaded", () => {
   initGraphicProgressiveImageLoad();
   initProjectIntroFallback();
+  void syncHeroExploreCta();
   initReveal();
   initProgressNav();
   initNextProject();

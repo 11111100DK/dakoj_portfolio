@@ -178,39 +178,7 @@ card.detail = {
       "Lower operational stress",
       "Simpler onboarding experience",
     ],
-    worksWell: [
-      {
-        title: "1. Fast Order Creation",
-        body: "Touch-first order flow optimized for speed and minimal taps.",
-        note: "→ Reduces checkout time during peak hours.",
-      },
-      {
-        title: "2. Barcode & QR Scanning",
-        body: "Supports camera scanning and external scanner devices.",
-        note: "→ Improves product discovery and operational accuracy.",
-      },
-      {
-        title: "3. QR Payment System",
-        body: "Generate dynamic payment QR codes directly from orders.",
-        note: "→ Creates a seamless cashless payment experience.",
-      },
-      {
-        title: "4. Customer Management",
-        body: "Track customer profiles, purchase history, and loyalty data.",
-        note: "→ Supports repeat purchases and personalized service.",
-      },
-      {
-        title: "5. Inventory Monitoring",
-        body: "Real-time stock visibility with low-stock alerts.",
-        note: "→ Helps businesses manage inventory proactively.",
-      },
-      {
-        title: "6. Dashboard Analytics",
-        body: "Sales overview with operational and revenue insights.",
-        note: "→ Provides quick visibility into business performance.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The IA focused on high-frequency cashier actions and reducing navigation depth. Core actions remained reachable within 1–2 interactions to support fast-paced retail environments.",

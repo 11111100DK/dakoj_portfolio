@@ -2596,6 +2596,9 @@ body::-webkit-scrollbar {
   padding-bottom: 120px;
   background: #fafafa;
 }
+.pd-page:not(.pd-page--graphic) {
+  background: #f4f4f4;
+}
 @media (max-width: 1023px) {
   .pd-page {
     padding-top: 140px;
@@ -2735,6 +2738,9 @@ body::-webkit-scrollbar {
   bottom: 20px;
   right: 20px;
   z-index: 2;
+}
+.pd-hero[data-hide-explore-cta] .pd-hero__cta {
+  display: none !important;
 }
 
 .pd-section {
@@ -3429,17 +3435,40 @@ body:has(> main.pd-page--graphic) .pd-progress {
   opacity: 1;
   pointer-events: auto;
 }
-.pd-lightbox__img {
+.pd-lightbox:not(.pd-lightbox--card).is-open.is-zoomed {
+  align-items: flex-start;
+  justify-content: center;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 2.5vh max(2.5vw, 24px);
+}
+.pd-lightbox:not(.pd-lightbox--card) .pd-lightbox__img {
   max-width: 90vw;
   max-height: 90vh;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 0;
   transform: scale(0.92);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    max-width 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    max-height 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   display: block;
 }
-.pd-lightbox.is-open .pd-lightbox__img {
+.pd-lightbox:not(.pd-lightbox--card).is-open .pd-lightbox__img {
   transform: scale(1);
+}
+@media (min-width: 768px) {
+  .pd-lightbox:not(.pd-lightbox--card).is-open:not(.is-zoomed) .pd-lightbox__img {
+    cursor: zoom-in;
+  }
+  .pd-lightbox:not(.pd-lightbox--card).is-open.is-zoomed .pd-lightbox__img {
+    max-width: 90vw;
+    max-height: none;
+    width: auto;
+    height: auto;
+    cursor: zoom-out;
+  }
 }
 .pd-lightbox__close {
   position: absolute;

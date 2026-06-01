@@ -11,6 +11,10 @@
   padding-bottom: 120px;
   background: $color-bg;
 
+  &:not(.pd-page--graphic) {
+    background: #f4f4f4;
+  }
+
   @media (max-width: 1023px) {
     padding-top: 140px;
     padding-bottom: 80px;
@@ -148,6 +152,10 @@
     bottom: 20px;
     right: 20px;
     z-index: 2;
+  }
+
+  &[data-hide-explore-cta] &__cta {
+    display: none !important;
   }
 }
 
@@ -833,18 +841,46 @@
     pointer-events: auto;
   }
 
-  &__img {
-    max-width: 90vw;
-    max-height: 90vh;
-    object-fit: contain;
-    border-radius: 12px;
-    transform: scale(0.92);
-    transition: transform 0.35s $ease-out-expo;
-    display: block;
-  }
+  &:not(.pd-lightbox--card) {
+    &.is-open.is-zoomed {
+      align-items: flex-start;
+      justify-content: center;
+      overflow-x: hidden;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 2.5vh max(2.5vw, 24px);
+    }
 
-  &.is-open &__img {
-    transform: scale(1);
+    .pd-lightbox__img {
+      max-width: 90vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 0;
+      transform: scale(0.92);
+      transition:
+        transform 0.35s $ease-out-expo,
+        max-width 0.3s $ease-out-expo,
+        max-height 0.3s $ease-out-expo;
+      display: block;
+    }
+
+    &.is-open .pd-lightbox__img {
+      transform: scale(1);
+    }
+
+    @media (min-width: 768px) {
+      &.is-open:not(.is-zoomed) .pd-lightbox__img {
+        cursor: zoom-in;
+      }
+
+      &.is-open.is-zoomed .pd-lightbox__img {
+        max-width: 90vw;
+        max-height: none;
+        width: auto;
+        height: auto;
+        cursor: zoom-out;
+      }
+    }
   }
 
   &__close {

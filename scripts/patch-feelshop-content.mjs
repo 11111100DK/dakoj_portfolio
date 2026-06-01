@@ -175,39 +175,7 @@ card.detail = {
       "Reduce technical frustration",
       "Build trust in the platform",
     ],
-    worksWell: [
-      {
-        title: "1. Smart Product Discovery",
-        body: "Improved search and filtering to help users find products faster.",
-        note: "→ Reduces browsing friction.",
-      },
-      {
-        title: "2. Secure Checkout",
-        body: "Simplified checkout with multiple payment methods.",
-        note: "→ Creates purchase confidence.",
-      },
-      {
-        title: "3. Product Review System",
-        body: "Verified ratings and customer feedback.",
-        note: "→ Builds trust before purchase.",
-      },
-      {
-        title: "4. Order Management",
-        body: "Track order progress and delivery updates.",
-        note: "→ Improves purchase transparency.",
-      },
-      {
-        title: "5. FeelShop Kit Plugins",
-        body: "Modular integrations for payments, login, reviews, and promotions.",
-        note: "→ Makes store customization easier.",
-      },
-      {
-        title: "6. Personalized Recommendations",
-        body: "AI-driven product suggestions based on browsing behavior.",
-        note: "→ Helps users discover relevant products faster.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The information architecture was designed around two core experiences: shopping efficiency and merchant management — making product discovery, checkout, account, merchant dashboard, and FeelShop Kit plugin areas easy to navigate with reduced friction.",

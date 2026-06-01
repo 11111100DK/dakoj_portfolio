@@ -170,39 +170,7 @@ card.detail = {
       "Stay organized with schedules",
       "Trust venue availability",
     ],
-    worksWell: [
-      {
-        title: "1. Real-Time Court Availability",
-        body: "Users can instantly check available courts and time slots.",
-        note: "→ Eliminates manual back-and-forth communication.",
-      },
-      {
-        title: "2. Quick Booking Flow",
-        body: "A simplified reservation experience with minimal steps.",
-        note: "→ Saves time during booking.",
-      },
-      {
-        title: "3. Smart Notifications",
-        body: "Automatic reminders and booking updates.",
-        note: "→ Reduces missed reservations.",
-      },
-      {
-        title: "4. Venue Management Dashboard",
-        body: "A centralized dashboard for schedules, bookings, and operations.",
-        note: "→ Simplifies venue management.",
-      },
-      {
-        title: "5. Revenue Analytics",
-        body: "Track bookings and earnings over time.",
-        note: "→ Helps venue owners make better business decisions.",
-      },
-      {
-        title: "6. Flexible Service Add-ons",
-        body: "Support additional services such as coaches, drinks, or equipment rentals.",
-        note: "→ Creates a personalized booking experience.",
-      },
-    ],
-  },
+},
   sitemap: {
     intro:
       "The information architecture was designed around two connected experiences: sports booking and venue operations management — reducing friction for players while giving venue owners control across search, venue detail, booking, user dashboard, venue dashboard, and notifications.",

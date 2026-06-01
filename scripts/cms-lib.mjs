@@ -15,6 +15,7 @@ export function readCms() {
 export function writeCms(data) {
   syncAllUiUxCardsFromDetail(data);
   syncAllUiUxNextFromOrder(data);
+  stripUiUxCoreFeatures(data);
   data.updatedAt = new Date().toISOString();
   fs.mkdirSync(path.dirname(CMS_PATH), { recursive: true });
   fs.writeFileSync(CMS_PATH, JSON.stringify(data, null, 2), "utf8");
@@ -55,6 +56,17 @@ export function syncAllUiUxNextFromOrder(cms) {
   for (const card of list) {
     if (!card.detail || typeof card.detail !== "object") continue;
     card.detail.next = resolveUiUxNext(card.slug, list);
+  }
+  return cms;
+}
+
+/** Remove legacy Core Features data from UI/UX project details. */
+export function stripUiUxCoreFeatures(cms) {
+  for (const card of cms.projects?.uiUx || []) {
+    const research = card.detail?.research;
+    if (research && typeof research === "object" && "worksWell" in research) {
+      delete research.worksWell;
+    }
   }
   return cms;
 }

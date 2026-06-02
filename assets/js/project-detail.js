@@ -43,6 +43,25 @@ function initProjectIntroFallback() {
 // SCROLL REVEAL
 // =============================================
 
+function flushRevealInViewport() {
+  const margin = 80;
+  const vh = window.innerHeight;
+  document.querySelectorAll("[data-reveal]:not(.is-visible), [data-reveal-stagger]:not(.is-visible)").forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.bottom <= margin || rect.top >= vh - margin) return;
+    el.classList.add("is-visible");
+  });
+}
+
+function usesLenientReveal(el) {
+  return (
+    el.id === "pd-gallery" ||
+    el.classList.contains("pd-section") ||
+    el.classList.contains("pd-hero") ||
+    el.classList.contains("pd-next")
+  );
+}
+
 function initReveal() {
   const rootMargin = "0px 0px -60px 0px";
   function makeRevealObserver(threshold) {
@@ -60,14 +79,22 @@ function initReveal() {
     return observer;
   }
 
-  // Very tall #pd-gallery (many cards/images) never reaches intersectionRatio 0.12,
-  // so a standard threshold would leave the whole gallery at opacity:0.
+  // Tall sections (e.g. UI Design with many full-width images) rarely hit 12% intersection.
+  const observerLenient = makeRevealObserver(0);
   const observerStandard = makeRevealObserver(0.12);
-  const observerGallery = makeRevealObserver(0);
 
   document.querySelectorAll("[data-reveal], [data-reveal-stagger]").forEach((el) => {
-    const obs = el.id === "pd-gallery" ? observerGallery : observerStandard;
+    const obs = usesLenientReveal(el) ? observerLenient : observerStandard;
     obs.observe(el);
+  });
+
+  flushRevealInViewport();
+  window.addEventListener("load", flushRevealInViewport, { once: true });
+  window.addEventListener("resize", debounce(flushRevealInViewport, 150), { passive: true });
+
+  document.querySelectorAll("main.pd-page img[loading='lazy']").forEach((img) => {
+    if (img.complete) return;
+    img.addEventListener("load", flushRevealInViewport, { once: true });
   });
 }
 
@@ -356,6 +383,10 @@ function initProgressNav() {
     dot.addEventListener("click", () => {
       const target = document.getElementById(dot.dataset.target);
       if (target) {
+        target.classList.add("is-visible");
+        target.querySelectorAll("[data-reveal], [data-reveal-stagger]").forEach((el) => {
+          el.classList.add("is-visible");
+        });
         target.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });

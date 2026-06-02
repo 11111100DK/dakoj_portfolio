@@ -3983,6 +3983,15 @@ body:has(> main.pd-page--graphic) .pd-progress {
   transform: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-reveal-stagger] > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 [data-reveal-stagger] > * {
   opacity: 0;
   transform: translateY(20px);

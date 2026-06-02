@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-02T09:12:08.552Z",
+  "updatedAt": "2026-06-02T15:27:42.740Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -1504,7 +1504,7 @@
               "UX/UI Designer",
               "Developers"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "logoImage": "assets/img/cms/1780410850915-Layer_1.svg",
             "role": "Product Designer — End-to-End",
             "checklist": [
               "Feature research and analysis",
@@ -1614,7 +1614,7 @@
             "intro": "The information architecture was designed around two primary experiences: planning operations and wedding storytelling — reducing complexity while making guest management, budgets, timelines, seating, RSVP, and website customization easy to discover across landing, authentication, dashboard, and profile areas.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780413973494-Group_1000005978_1.png",
                 "alt": "Weddi site map"
               }
             ]
@@ -1780,7 +1780,7 @@
               "Product Designer",
               "Developers"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "logoImage": "assets/img/cms/1780410889402-Group_1000005938.svg",
             "role": "Product Designer — End-to-End",
             "checklist": [
               "Feature research and analysis",
@@ -1891,7 +1891,7 @@
             "intro": "The information architecture was designed around two core experiences: shopping efficiency and merchant management — making product discovery, checkout, account, merchant dashboard, and FeelShop Kit plugin areas easy to navigate with reduced friction.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780413906173-image_2.png",
                 "alt": "FeelShop site map"
               }
             ]
@@ -1900,8 +1900,20 @@
             "intro": "Critical journeys include the shopping path (browse → product detail → cart → checkout → confirmation), user registration, product reviews from order history, FeelShop Kit plugin installation from the merchant dashboard, and merchant order fulfillment — each with clear decision points and success states.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780413912420-Frame_1000006064.png",
                 "alt": "FeelShop user flow"
+              },
+              {
+                "src": "assets/img/cms/1780413915442-Frame_1000006065.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780413918984-Frame_1000006066.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780413922151-Frame_1000006067.png",
+                "alt": ""
               }
             ]
           },
@@ -2564,7 +2576,7 @@
               "Product Designer",
               "Developers"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "logoImage": "assets/img/cms/1780410908236-Logo-v2.svg",
             "role": "Product Designer — End-to-End",
             "checklist": [
               "Feature research and analysis",
@@ -2676,7 +2688,7 @@
             "intro": "The information architecture was designed around two connected experiences: sports booking and venue operations management — reducing friction for players while giving venue owners control across search, venue detail, booking, user dashboard, venue dashboard, and notifications.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780414023810-Group_1000005979_1.png",
                 "alt": "QTable Booking site map"
               }
             ]
@@ -3024,7 +3036,7 @@
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780410956446-ChatGPT_Image_20_48_01_2_thg_6__2026.png",
                 "alt": "Talentnet live product"
               }
             ]
@@ -3092,7 +3104,7 @@
               "Stakeholders",
               "Developers"
             ],
-            "logoImage": "assets/img/placeholders/logo-client.svg",
+            "logoImage": "assets/img/cms/1780410914993-image_125.png",
             "role": "Product Designer — End-to-End",
             "checklist": [
               "Feature research and analysis",
@@ -3213,8 +3225,20 @@
             "intro": "Critical journeys include land registration (add plot → documents → map pin → review → verification status), compliance verification for authorities, traceability management from product batches, and compliance reporting with PDF/Excel export — each with clear success states.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780414038361-image_70.png",
                 "alt": "EUDR Dashboard user flow"
+              },
+              {
+                "src": "assets/img/cms/1780414041448-image_71.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780414044566-image_72.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780414047845-Group_40268.png",
+                "alt": ""
               }
             ]
           },
@@ -3814,7 +3838,7 @@
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780410975631-ChatGPT_Image_20_57_34_2_thg_6__2026.png",
                 "alt": "Etch Lab live product"
               }
             ]
@@ -4084,7 +4108,7 @@
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780410982703-ChatGPT_Image_20_57_30_2_thg_6__2026.png",
                 "alt": "Dear Our Community live product"
               }
             ]
@@ -5144,7 +5168,7 @@
             "ctaLabel": "Visit Website",
             "images": [
               {
-                "src": "assets/img/placeholders/product-live.svg",
+                "src": "assets/img/cms/1780410940759-ChatGPT_Image_20_47_55_2_thg_6__2026.png",
                 "alt": "OmniSync live product"
               }
             ]

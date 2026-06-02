@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-01T16:16:47.535Z",
+  "updatedAt": "2026-06-02T09:12:08.552Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -1113,7 +1113,7 @@
             "intro": "Wireframes focused on storytelling hierarchy, service discovery, and conversion placement — exploring hero messaging, section sequencing, CTA positioning, mobile content structure, and trust-building components.",
             "images": [
               {
-                "src": "assets/img/placeholders/wireframes.svg",
+                "src": "assets/img/cms/1780388007317-Group_1000006884.png",
                 "alt": "NetIQ wireframes"
               }
             ]
@@ -1122,20 +1122,23 @@
             "intro": "The visual language focused on intelligence, innovation, and professional trust — combining strategic consulting credibility with modern technology aesthetics and human-centered communication through clarity, guided storytelling, and responsive consistency.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780387600021-Group_1000006881__1_.png",
                 "alt": "NetIQ UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "NetIQ UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "NetIQ UI detail 2"
+                "src": "assets/img/cms/1780387603396-Group_1000006880.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780387608164-Group_1000006882.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780387613848-Group_1000006883.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system was built around clarity, scalability, and consistency — with reusable typography, color variables, grid system, radius tokens, and responsive spacing prepared for multi-page expansion, blog integration, and future program landing pages.",
@@ -1371,7 +1374,7 @@
             "intro": "Wireframes focused on simplifying service booking, emergency support access, and spare part discovery across mobile devices — exploring booking flow structure, emergency rescue access, product browsing patterns, vehicle management, mobile navigation hierarchy, and service status visibility.",
             "images": [
               {
-                "src": "assets/img/placeholders/wireframes.svg",
+                "src": "assets/img/cms/1780389293021-Group_34.png",
                 "alt": "True Moto Care App wireframes"
               }
             ]
@@ -1380,20 +1383,23 @@
             "intro": "The interface was designed to feel trustworthy, approachable, and operationally clear — balancing automotive reliability with modern mobile convenience through simplicity, transparent pricing, card-based navigation, sticky action buttons, and clear service progress states.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780389338437-Group_1000006885.png",
                 "alt": "True Moto Care App UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "True Moto Care App UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "True Moto Care App UI detail 2"
+                "src": "assets/img/cms/1780389341460-Group_1000006887.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780389344518-Group_1000006886.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780389347565-Group_1000006888.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The system was designed for scalability across service booking, e-commerce, and roadside assistance experiences — with reusable typography, color tokens, grid system, radius values, and components including service cards, booking calendar, product cards, rescue status tracker, vehicle cards, and bottom navigation.",
@@ -1626,7 +1632,7 @@
             "intro": "Wireframes validated information hierarchy and planning complexity — exploring dashboard organization, guest management workflows, wedding website editing, RSVP interactions, budget tracking visibility, and mobile responsiveness with clarity over visual styling.",
             "images": [
               {
-                "src": "assets/img/placeholders/wireframes.svg",
+                "src": "assets/img/cms/1780390083471-Group_1000005950.png",
                 "alt": "Weddi wireframes"
               }
             ]
@@ -1635,20 +1641,39 @@
             "intro": "The interface balances romantic aesthetics with functional clarity — elegant, lightweight, and emotionally warm through clear hierarchy, inline editing, simple dashboard navigation, guided onboarding, and mobile-first responsiveness.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780390092743-Group_1000006889.png",
                 "alt": "Weddi UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "Weddi UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "Weddi UI detail 2"
+                "src": "assets/img/cms/1780390096350-Group_1000006890.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390099717-Group_1000006891.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390104497-Group_1000006894.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390107887-Group_1000006895.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390111101-Group_1000006896.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390117423-Group_1000006892.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780390122265-Group_1000006893.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system created a scalable product language with typography scale, spacing system, color hierarchy, responsive grid, and reusable components — navigation, cards, forms, filters, tables, modals, status indicators, and dashboard widgets.",
@@ -1723,7 +1748,7 @@
             "research": true,
             "sitemap": true,
             "userflow": true,
-            "wireframes": true,
+            "wireframes": false,
             "uidesign": true,
             "designsystem": true,
             "impact": true,
@@ -1893,20 +1918,23 @@
             "intro": "The interface was designed to feel modern, reliable, and conversion-focused — balancing clean layouts with product clarity through clear hierarchy, sticky purchase actions, progressive checkout, fast filtering, and mobile-first responsiveness.",
             "images": [
               {
-                "src": "assets/img/placeholders/ui-screens.svg",
+                "src": "assets/img/cms/1780391516188-Group_1000006899.png",
                 "alt": "FeelShop UI design"
-              }
-            ],
-            "gridImages": [
-              {
-                "src": "assets/img/placeholders/ui-detail-1.svg",
-                "alt": "FeelShop UI detail"
               },
               {
-                "src": "assets/img/placeholders/ui-detail-2.svg",
-                "alt": "FeelShop UI detail 2"
+                "src": "assets/img/cms/1780391519123-Group_1000006900.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780391522413-Group_1000006897.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780391525478-Group_1000006898.png",
+                "alt": ""
               }
-            ]
+            ],
+            "gridImages": []
           },
           "designsystem": {
             "intro": "The design system supports a scalable e-commerce ecosystem across storefronts and plugin experiences — with typography scale, grid system, color hierarchy, responsive spacing, and components including product cards, navigation, checkout forms, filters, modals, status tags, tables, and plugin cards.",

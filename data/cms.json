@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-05T12:14:40.626Z",
+  "updatedAt": "2026-06-05T16:25:43.776Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -1381,8 +1381,12 @@
             "intro": "The experience prioritized speed, trust, and service accessibility. Critical flows include service booking (vehicle → service → store → time → confirm), spare parts purchase, roadside assistance with location-based rescue, maintenance reminders, and content discovery through the news & knowledge hub.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780676619650-UF2__4_.png",
                 "alt": "True Moto Care App user flow"
+              },
+              {
+                "src": "assets/img/cms/1780676623996-UF2__5_.png",
+                "alt": ""
               }
             ]
           },
@@ -1663,8 +1667,12 @@
             "intro": "Critical journeys include account onboarding (sign up → wedding profile → template → dashboard), wedding website creation and publish, guest management with RSVP tracking, guest-facing RSVP on the live site, and budget tracking — each designed for clear success states and minimal friction.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780676674753-UF2__6_.png",
                 "alt": "Weddi user flow"
+              },
+              {
+                "src": "assets/img/cms/1780676678917-UF2__7_.png",
+                "alt": ""
               }
             ]
           },
@@ -2523,7 +2531,7 @@
             "intro": "UX flows focused on reducing service friction while improving trust, conversion, and emergency accessibility — covering service booking, product purchase, rescue requests, membership purchase, and insurance registration with clear success states.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780676650822-UF2__5_.png",
                 "alt": "TMC Booking user flow"
               }
             ]
@@ -2809,8 +2817,12 @@
             "intro": "Critical journeys include venue booking (search → filters → venue detail → time slot → payment → confirmation), user onboarding, booking management from the user dashboard, venue schedule management, and revenue monitoring — each with clear decision points and success states.",
             "images": [
               {
-                "src": "assets/img/placeholders/user-flow.svg",
+                "src": "assets/img/cms/1780676702158-UF2__8_.png",
                 "alt": "QTable Booking user flow"
+              },
+              {
+                "src": "assets/img/cms/1780676705381-UF2__9_.png",
+                "alt": ""
               }
             ]
           },
@@ -3357,19 +3369,19 @@
             "intro": "Critical journeys include land registration (add plot → documents → map pin → review → verification status), compliance verification for authorities, traceability management from product batches, and compliance reporting with PDF/Excel export — each with clear success states.",
             "images": [
               {
-                "src": "assets/img/cms/1780414038361-image_70.png",
+                "src": "assets/img/cms/1780676732122-UF2__10_.png",
                 "alt": "EUDR Dashboard user flow"
               },
               {
-                "src": "assets/img/cms/1780414041448-image_71.png",
+                "src": "assets/img/cms/1780676734685-UF2__11_.png",
                 "alt": ""
               },
               {
-                "src": "assets/img/cms/1780414044566-image_72.png",
+                "src": "assets/img/cms/1780676738087-UF2__12_.png",
                 "alt": ""
               },
               {
-                "src": "assets/img/cms/1780414047845-Group_40268.png",
+                "src": "assets/img/cms/1780676740613-UF2__13_.png",
                 "alt": ""
               }
             ]

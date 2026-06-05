@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-02T15:27:42.740Z",
+  "updatedAt": "2026-06-05T12:14:40.626Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -1095,7 +1095,7 @@
             "intro": "The structure focused on progressive storytelling — guiding users from understanding the problem space to discovering services, expertise, and conversion opportunities across hero, about, services, training programs, expertise, social proof, and contact areas.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780646111392-Group_1000006817__2_.png",
                 "alt": "NetIQ site map"
               }
             ]
@@ -1144,8 +1144,24 @@
             "intro": "The design system was built around clarity, scalability, and consistency — with reusable typography, color variables, grid system, radius tokens, and responsive spacing prepared for multi-page expansion, blog integration, and future program landing pages.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646122781-UI1__3_.png",
                 "alt": "NetIQ design system"
+              },
+              {
+                "src": "assets/img/cms/1780646128834-UI2__5_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646132418-UI3__1_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646136475-UI3__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646139800-UI3__3_.png",
+                "alt": ""
               }
             ]
           },
@@ -1356,7 +1372,7 @@
             "intro": "The IA focused on high-frequency actions such as booking services, requesting rescue support, and purchasing spare parts. Core tasks remained accessible within a few interactions across authentication, home, booking, spare parts, roadside assistance, store locator, news & promotions, and profile.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780646355583-Group_1000006818__1_.png",
                 "alt": "True Moto Care App site map"
               }
             ]
@@ -1405,8 +1421,32 @@
             "intro": "The system was designed for scalability across service booking, e-commerce, and roadside assistance experiences — with reusable typography, color tokens, grid system, radius values, and components including service cards, booking calendar, product cards, rescue status tracker, vehicle cards, and bottom navigation.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646366062-UI1__4_.png",
                 "alt": "True Moto Care App design system"
+              },
+              {
+                "src": "assets/img/cms/1780646369391-UI2__6_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646373048-UI3__4_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646376754-UI3__5_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646380259-UI3__6_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646383296-UI3__7_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646387023-UI3__8_.png",
+                "alt": ""
               }
             ]
           },
@@ -1679,8 +1719,28 @@
             "intro": "The design system created a scalable product language with typography scale, spacing system, color hierarchy, responsive grid, and reusable components — navigation, cards, forms, filters, tables, modals, status indicators, and dashboard widgets.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646490804-UI1__5_.png",
                 "alt": "Weddi design system"
+              },
+              {
+                "src": "assets/img/cms/1780646493917-UI2__7_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646497637-UI3__9_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646501110-UI3__10_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646504557-UI4__1_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646507494-UI3__11_.png",
+                "alt": ""
               }
             ]
           },
@@ -1952,8 +2012,32 @@
             "intro": "The design system supports a scalable e-commerce ecosystem across storefronts and plugin experiences — with typography scale, grid system, color hierarchy, responsive spacing, and components including product cards, navigation, checkout forms, filters, modals, status tags, tables, and plugin cards.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646580844-UI1__6_.png",
                 "alt": "FeelShop design system"
+              },
+              {
+                "src": "assets/img/cms/1780646584136-UI2__8_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646588370-UI3__12_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646592788-UI3__13_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646597129-UI4__2_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646600801-UI4__3_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646604080-UI4__4_.png",
+                "alt": ""
               }
             ]
           },
@@ -2430,7 +2514,7 @@
             "intro": "The structure prioritized high-frequency actions including booking, rescue requests, product purchases, and membership enrollment — keeping core services accessible across home, booking, products, membership, insurance, rescue, store network, knowledge hub, and account areas.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780646727616-Group_1000006819__1_.png",
                 "alt": "TMC Booking site map"
               }
             ]
@@ -2475,8 +2559,36 @@
             "intro": "A scalable system supporting service booking, commerce, memberships, and insurance experiences — with typography, trust-focused colors, responsive grid, spacing, and components including service cards, product cards, pricing tables, booking calendar, membership cards, insurance forms, and store locator cards.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646732349-UI1__7_.png",
                 "alt": "TMC Booking design system"
+              },
+              {
+                "src": "assets/img/cms/1780646735137-UI2__9_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646738367-UI3__14_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646741412-UI4__5_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646744545-UI5__1_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646747751-UI4__6_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646751123-UI4__7_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646754376-UI4__8_.png",
+                "alt": ""
               }
             ]
           },
@@ -2745,8 +2857,28 @@
             "intro": "The design system supports scalability across customer booking and operational dashboards — with typography hierarchy, spacing system, grid layout, and components including booking cards, schedule calendar, search filters, dashboard tables, analytics widgets, and notification components.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646834034-UI1__8_.png",
                 "alt": "QTable Booking design system"
+              },
+              {
+                "src": "assets/img/cms/1780646837021-UI2__10_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646840665-UI3__15_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646844890-UI4__9_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646848046-UI4__10_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646851239-UI4__11_.png",
+                "alt": ""
               }
             ]
           },
@@ -3216,7 +3348,7 @@
             "intro": "The platform was organized around four core areas: land management, compliance verification, traceability, and reporting — supporting operational workflows and regulatory requirements across dashboard overview, land plots, verification queues, traceability batches, reports, and user administration.",
             "images": [
               {
-                "src": "assets/img/placeholders/sitemap.svg",
+                "src": "assets/img/cms/1780646904265-Group_1000006820__1_.png",
                 "alt": "EUDR Dashboard site map"
               }
             ]
@@ -3289,8 +3421,28 @@
             "intro": "The design system supports multiple user roles, regions, and compliance workflows — with typography scale, responsive grid, color hierarchy, spacing system, and components including data tables, status badges, forms, maps, notifications, and report cards.",
             "images": [
               {
-                "src": "assets/img/placeholders/design-system.svg",
+                "src": "assets/img/cms/1780646909407-UI1__9_.png",
                 "alt": "EUDR Dashboard design system"
+              },
+              {
+                "src": "assets/img/cms/1780646912750-UI2__11_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646916637-UI3__16_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646921401-UI4__12_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646924733-UI4__13_.png",
+                "alt": ""
+              },
+              {
+                "src": "assets/img/cms/1780646927582-UI4__14_.png",
+                "alt": ""
               }
             ]
           },

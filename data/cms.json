@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-05T16:25:43.776Z",
+  "updatedAt": "2026-06-06T15:57:49.991Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -356,7 +356,7 @@
               "3 Developers",
               "1 Product Designer (Me)"
             ],
-            "logoImage": "assets/img/cms/1779378305587-Logo.svg",
+            "logoImage": "assets/img/cms/1780760266711-Group_13.png",
             "role": "Product Designer — End-to-End",
             "checklist": [
               "Feature research and analysis",
@@ -1959,7 +1959,7 @@
             "intro": "The information architecture was designed around two core experiences: shopping efficiency and merchant management — making product discovery, checkout, account, merchant dashboard, and FeelShop Kit plugin areas easy to navigate with reduced friction.",
             "images": [
               {
-                "src": "assets/img/cms/1780413906173-image_2.png",
+                "src": "assets/img/cms/1780760255674-image_2.png",
                 "alt": "FeelShop site map"
               }
             ]
@@ -6149,7 +6149,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/L7 Design",
-          "galleryLabel": "L7 Design gallery"
+          "galleryLabel": "L7 Design gallery",
+          "next": {
+            "slug": "poster-design",
+            "title": "Poster Design"
+          }
         }
       },
       {
@@ -6170,7 +6174,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Poster Design",
-          "galleryLabel": "Poster Design gallery"
+          "galleryLabel": "Poster Design gallery",
+          "next": {
+            "slug": "world-cup-26-collection",
+            "title": "World Cup 26 Collection"
+          }
         }
       },
       {
@@ -6191,7 +6199,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/World Cup 26 Collection",
-          "galleryLabel": "World Cup 26 Collection gallery"
+          "galleryLabel": "World Cup 26 Collection gallery",
+          "next": {
+            "slug": "football-star-card",
+            "title": "Football Star Card"
+          }
         }
       },
       {
@@ -6212,7 +6224,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Football Star Card",
-          "galleryLabel": "Football Star Card gallery"
+          "galleryLabel": "Football Star Card gallery",
+          "next": {
+            "slug": "qtable-design",
+            "title": "Qtable Design"
+          }
         }
       },
       {
@@ -6233,7 +6249,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Qtable Design",
-          "galleryLabel": "Qtable Design gallery"
+          "galleryLabel": "Qtable Design gallery",
+          "next": {
+            "slug": "skyllecta-design",
+            "title": "Skyllecta Design"
+          }
         }
       },
       {
@@ -6254,7 +6274,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Skyllecta Design",
-          "galleryLabel": "Skyllecta Design gallery"
+          "galleryLabel": "Skyllecta Design gallery",
+          "next": {
+            "slug": "vietnam-card",
+            "title": "Vietnam Card"
+          }
         }
       },
       {
@@ -6275,7 +6299,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Vietnam Card",
-          "galleryLabel": "Vietnam Card gallery"
+          "galleryLabel": "Vietnam Card gallery",
+          "next": {
+            "slug": "illustration",
+            "title": "Illustration"
+          }
         }
       },
       {
@@ -6296,7 +6324,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Illustration",
-          "galleryLabel": "Illustration gallery"
+          "galleryLabel": "Illustration gallery",
+          "next": {
+            "slug": "sbb-design",
+            "title": "SBB Design"
+          }
         }
       },
       {
@@ -6317,7 +6349,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/SBB Design",
-          "galleryLabel": "SBB Design gallery"
+          "galleryLabel": "SBB Design gallery",
+          "next": {
+            "slug": "banner",
+            "title": "Banner"
+          }
         }
       },
       {
@@ -6338,7 +6374,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Banner",
-          "galleryLabel": "Banner gallery"
+          "galleryLabel": "Banner gallery",
+          "next": {
+            "slug": "logo-design",
+            "title": "Logo Design"
+          }
         }
       },
       {
@@ -6359,7 +6399,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Logo Design",
-          "galleryLabel": "Logo Design gallery"
+          "galleryLabel": "Logo Design gallery",
+          "next": {
+            "slug": "artwork",
+            "title": "Artwork"
+          }
         }
       },
       {
@@ -6380,7 +6424,11 @@
         "detail": {
           "layout": "gallery",
           "imageFolder": "Graphic/Artwork",
-          "galleryLabel": "Artwork gallery"
+          "galleryLabel": "Artwork gallery",
+          "next": {
+            "slug": "game-card-design",
+            "title": "Game Card Design"
+          }
         }
       },
       {
@@ -6401,7 +6449,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Game Card Design",
-          "galleryLabel": "Game Card Design gallery"
+          "galleryLabel": "Game Card Design gallery",
+          "next": {
+            "slug": "football-allstar-card",
+            "title": "Football All Star Card"
+          }
         }
       },
       {
@@ -6422,7 +6474,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/AllStar",
-          "galleryLabel": "Football All Star Card gallery"
+          "galleryLabel": "Football All Star Card gallery",
+          "next": {
+            "slug": "ambition-football-card",
+            "title": "Ambition Football Card"
+          }
         }
       },
       {
@@ -6443,7 +6499,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Ambition Football Card",
-          "galleryLabel": "Ambition Football Card gallery"
+          "galleryLabel": "Ambition Football Card gallery",
+          "next": {
+            "slug": "breakthrough-football-card",
+            "title": "Breakthrough Football Card"
+          }
         }
       },
       {
@@ -6464,7 +6524,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Breakthrough Football Card",
-          "galleryLabel": "Breakthrough Football Card gallery"
+          "galleryLabel": "Breakthrough Football Card gallery",
+          "next": {
+            "slug": "vleague-card",
+            "title": "VLeague Card"
+          }
         }
       },
       {
@@ -6485,7 +6549,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/VLeague Card",
-          "galleryLabel": "VLeague Card gallery"
+          "galleryLabel": "VLeague Card gallery",
+          "next": {
+            "slug": "collectibles-card-design",
+            "title": "Collectibles Card Design"
+          }
         }
       },
       {
@@ -6506,7 +6574,11 @@
         "detail": {
           "layout": "cards",
           "imageFolder": "Graphic/Collectibles Card Design",
-          "galleryLabel": "Collectibles Card Design gallery"
+          "galleryLabel": "Collectibles Card Design gallery",
+          "next": {
+            "slug": "l7-design",
+            "title": "L7 by LOTTE HOTELS Design"
+          }
         }
       }
     ],

@@ -224,12 +224,9 @@
     animation-duration: 6.4s;
     z-index: 1;
 
-    &--l svg {
-      width: 65px;
-    }
-
+    &--l svg,
     &--r svg {
-      width: 69px;
+      width: 100px;
     }
 
     &-pointer {
@@ -273,11 +270,6 @@
       box-shadow: 0 3px 8px rgba(55, 35, 232, 0.1);
     }
 
-    &--l {
-      left: 6px;
-      top: clamp(206px, 44vw, 246px);
-    }
-
     &--r {
       right: 2px;
       top: clamp(88px, 12vw, 114px);
@@ -288,7 +280,8 @@
 @media (max-width: 420px) {
   .hero-stats__deco {
     &--l {
-      top: clamp(214px, 52vw, 254px);
+      left: 6px;
+      top: 240px;
     }
 
     &--r {

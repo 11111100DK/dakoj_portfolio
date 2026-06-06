@@ -17,6 +17,7 @@ import {
   syncProjectsDataFile,
   syncAllUiUxCardsFromDetail,
   syncAllUiUxNextFromOrder,
+  syncAllGraphicNextFromOrder,
   syncUiUxCaseStudyPages,
   syncGraphicProjectPages,
   syncIndexHtmlFromCms,
@@ -166,6 +167,7 @@ async function handleAdminCmsGet(req, res) {
   const data = readCms();
   syncAllUiUxCardsFromDetail(data);
   syncAllUiUxNextFromOrder(data);
+  syncAllGraphicNextFromOrder(data);
   return res.end(JSON.stringify({ ok: true, data }));
 }
 
@@ -447,7 +449,8 @@ async function handleAdminGenerateGraphicPage(req, res) {
   }
 
   try {
-    const detail = ensureGraphicDetail(card);
+    const graphicList = payload.data?.projects?.graphic || [];
+    const detail = ensureGraphicDetail(card, graphicList);
     card.detail = detail;
     const html = buildGraphicPageHtml(card, detail, ROOT);
     const out = writeGraphicPage(ROOT, card.slug, html);

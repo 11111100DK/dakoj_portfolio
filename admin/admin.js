@@ -13,7 +13,11 @@ import {
   syncAllUiUxCardsFromDetail,
   syncAllUiUxNextFromOrder,
 } from "./detail-defaults.js";
-import { ensureGraphicDetailForCard, createDefaultGraphicDetail } from "./graphic-detail-defaults.js";
+import {
+  ensureGraphicDetailForCard,
+  createDefaultGraphicDetail,
+  syncAllGraphicNextFromOrder,
+} from "./graphic-detail-defaults.js";
 
 const TOKEN_KEY = "adminCmsToken";
 const LIST_KEYS = {
@@ -210,7 +214,7 @@ async function openDetailDialog(listKey, slug) {
   detailForm.slug.value = slug;
 
   if (listKey === "graphic") {
-    detailBase = ensureGraphicDetailForCard(card);
+    detailBase = ensureGraphicDetailForCard(card, cms.projects?.graphic || []);
     const folders = await loadGraphicFolders();
     detailFormBody.innerHTML = renderGraphicDetailForm(detailBase, folders);
     $("#detail-dialog-title").textContent = `Chi tiết Graphic: ${card.title}`;
@@ -296,6 +300,7 @@ async function loadCms() {
     if (!cms?.projects) cms.projects = { uiUx: [], graphic: [], frontend: [] };
     syncAllUiUxCardsFromDetail(cms);
     syncAllUiUxNextFromOrder(cms);
+    syncAllGraphicNextFromOrder(cms);
     renderAll();
     setStatus(`Đã tải · ${cms.updatedAt || ""}`, "ok");
   } catch (e) {
@@ -312,6 +317,7 @@ async function saveCms() {
   collectHomePanel(cms, $("#panel-home"));
   syncAllUiUxCardsFromDetail(cms);
   syncAllUiUxNextFromOrder(cms);
+  syncAllGraphicNextFromOrder(cms);
   setStatus("Đang lưu…");
   try {
     const res = await fetch("/api/admin/cms", {

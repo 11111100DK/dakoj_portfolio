@@ -31,6 +31,8 @@
   }
 
   &__img {
+    position: relative;
+    z-index: 1;
     max-width: 92vw;
     max-height: 90vh;
     object-fit: contain;
@@ -55,6 +57,7 @@
     position: absolute;
     top: 16px;
     right: 20px;
+    z-index: 10;
     width: 44px;
     height: 44px;
     border: none;

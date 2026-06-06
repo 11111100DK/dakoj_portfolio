@@ -3,6 +3,9 @@
  */
 import fs from "fs";
 import path from "path";
+import { resolveGraphicNext } from "./cms-lib.mjs";
+
+const BTN_ICON = `<svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.7145 4.33553C11.4957 4.1207 11.1989 4 10.8895 4C10.5801 4 10.2834 4.1207 10.0646 4.33553C9.84578 4.55037 9.72286 4.84176 9.72286 5.14558C9.72286 5.44941 9.84578 5.7408 10.0646 5.95564L14.1834 10L10.065 14.0439C9.84621 14.2588 9.72286 14.5506 9.72286 14.8544C9.72286 15.1582 9.84578 15.4496 10.0646 15.6645C10.2834 15.8793 10.5801 16 10.8895 16C11.1989 16 11.4957 15.8793 11.7145 15.6645L16.6582 10.8101C17.1138 10.3627 17.1138 9.63733 16.6582 9.18995L11.7145 4.33553Z" fill="currentColor"/><path d="M4.16667 11.1456H15.8333C16.4777 11.1456 17 10.6327 17 10.0001C17 9.36737 16.4777 8.85447 15.8333 8.85447H4.16667C3.52233 8.85447 3 9.36737 3 10.0001C3 10.6327 3.52233 11.1456 4.16667 11.1456Z" fill="currentColor"/></svg>`;
 
 const IMG_EXT = new Set([".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".avif"]);
 const GRAPHIC_ROOT = "Graphic";
@@ -108,15 +111,34 @@ export function createDefaultGraphicDetail(card) {
   };
 }
 
-export function ensureGraphicDetail(card) {
+export function ensureGraphicDetail(card, graphicList) {
+  const base = createDefaultGraphicDetail(card);
   if (card.detail?.layout) {
-    return {
-      ...createDefaultGraphicDetail(card),
+    const detail = {
+      ...base,
       ...card.detail,
       imageFolder: normalizeImageFolder(card.detail.imageFolder || `${GRAPHIC_ROOT}/${card.title}`),
     };
+    if (graphicList) detail.next = resolveGraphicNext(card.slug, graphicList);
+    return detail;
   }
-  return createDefaultGraphicDetail(card);
+  const detail = createDefaultGraphicDetail(card);
+  if (graphicList) detail.next = resolveGraphicNext(card.slug, graphicList);
+  return detail;
+}
+
+function buildNextBlock(detail) {
+  const slug = esc(detail?.next?.slug || "");
+  const title = esc(detail?.next?.title || "");
+  if (!slug || !title) return "";
+  return `        <div class="pd-next" data-reveal>
+          <p class="pd-next__eyebrow">Next Project</p>
+          <h2 class="pd-next__title">${title}</h2>
+          <a href="${slug}.html" class="btn btn--outline-inv">
+            <span>View Project</span>
+            <span class="btn__icon-wrap">${BTN_ICON}</span>
+          </a>
+        </div>`;
 }
 
 export function buildGallerySection(subfolder, ariaLabel, rootDir) {
@@ -274,12 +296,13 @@ export const CARD_LIGHTBOX_HTML = `  <div class="pd-lightbox pd-lightbox--card" 
   </div>`;
 
 export function buildGraphicPageHtml(card, detail, rootDir = process.cwd()) {
-  const d = ensureGraphicDetail({ ...card, detail });
+  const d = detail?.layout ? detail : ensureGraphicDetail({ ...card, detail });
   const t = esc(card.title);
   const meta = esc(card.description || card.title || "");
   const tags = (card.tags || []).slice(0, 3);
   const tagsHtml = tags.map((tag) => `            <span class="pd-tag">${esc(tag)}</span>`).join("\n");
   const grid = buildGridSection(d, rootDir);
+  const nextBlock = buildNextBlock(d);
   const extraScript =
     d.layout === "cards" ? '\n  <script src="../assets/js/card-showcase.js"></script>' : "";
   const lightboxHtml = d.layout === "cards" ? CARD_LIGHTBOX_HTML : GALLERY_LIGHTBOX_HTML;
@@ -318,6 +341,8 @@ ${tagsHtml || `            <span class="pd-tag">Graphic</span>`}
 
 ${grid}
 
+${nextBlock}
+
       </div>
     </div>
   </main>
@@ -344,13 +369,14 @@ export function writeGraphicPage(rootDir, slug, html) {
 export function regenerateGraphicFromCms(cms, options = {}) {
   const rootDir = options.rootDir || process.cwd();
   const slugFilter = options.slug ? String(options.slug) : null;
-  const list = [...(cms.projects?.graphic || [])].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  const graphicList = cms.projects?.graphic || [];
+  const list = [...graphicList].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const written = [];
 
   for (const card of list) {
     if (!card.slug) continue;
     if (slugFilter && card.slug !== slugFilter) continue;
-    const detail = ensureGraphicDetail(card);
+    const detail = ensureGraphicDetail(card, graphicList);
     card.detail = detail;
     const html = buildGraphicPageHtml(card, detail, rootDir);
     written.push(writeGraphicPage(rootDir, card.slug, html));

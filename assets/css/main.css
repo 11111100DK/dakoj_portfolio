@@ -1101,6 +1101,12 @@ body::-webkit-scrollbar {
   background: rgba(255, 255, 255, 0.26);
   transform: scale(1.05);
 }
+.image-lightbox.is-open .image-lightbox__close {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top, 0px));
+  right: max(20px, env(safe-area-inset-right, 0px));
+  z-index: 100051;
+}
 
 .hero-stats {
   position: relative;
@@ -3493,6 +3499,12 @@ body:has(> main.pd-page--graphic) .pd-progress {
 }
 .pd-lightbox__close:hover {
   background: rgba(255, 255, 255, 0.28);
+}
+.pd-lightbox.is-open .pd-lightbox__close {
+  position: fixed;
+  top: max(20px, env(safe-area-inset-top, 0px));
+  right: max(24px, env(safe-area-inset-right, 0px));
+  z-index: 10001;
 }
 
 .pd-lightbox__nav {

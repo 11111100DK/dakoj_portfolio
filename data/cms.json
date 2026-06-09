@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-06T15:57:49.991Z",
+  "updatedAt": "2026-06-09T15:36:11.253Z",
   "home": {
     "hero": {
       "introLine1": "Xin chào, I'm da'Koj",
@@ -351,7 +351,7 @@
             "team": "6 Members",
             "timeline": "4 Months",
             "teamStructure": [
-              "1 Product Manager",
+              "1 Project Manager",
               "1 Bussiness Analyst",
               "3 Developers",
               "1 Product Designer (Me)"
@@ -631,8 +631,8 @@
         "description": "Fast, touch-first POS designed for modern retail operations.",
         "tags": [
           "Point of Sale",
-          "Retail Operations",
-          "Sales Management"
+          "Operations",
+          "RetailTech"
         ],
         "image": "assets/img/Project/QTablePOS.png",
         "href": "projects/qtablepos.html",
@@ -674,9 +674,10 @@
             "team": "Small Product Team",
             "timeline": "~3 Months",
             "teamStructure": [
-              "Product Designer",
-              "Developers",
-              "Stakeholders"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1779805669075-Logo__1_.svg",
             "role": "Product Designer — End-to-End",
@@ -692,8 +693,8 @@
               "Cashiers, Store Owners, Retail Staff, Small Businesses",
               "Fashion stores, accessory shops, cafes, booking services"
             ],
-            "why": "Many small businesses still rely on fragmented POS tools, slow checkout systems, or manual workflows that reduce operational efficiency during busy hours. QTable POS was created to provide a faster, touch-optimized experience that centralizes sales, customers, inventory, and payments into one scalable system.",
-            "hmw": "How might we design a fast and intuitive POS experience that reduces operational friction while remaining scalable for multiple business types?"
+            "why": "Many businesses still rely on fragmented POS tools and manual processes that slow operations. QTable POS centralizes sales, customers, inventory, and payments into one fast, scalable platform.",
+            "hmw": "\"How might we create a fast, intuitive POS system that streamlines operations and scales across different business types?\""
           },
           "problem": {
             "intro": "",
@@ -979,30 +980,26 @@
             ],
             "platform": "Responsive Landing Page",
             "industry": "Consulting / AI / Transformation",
-            "team": "Small Design & Development Team",
-            "timeline": "~2 Months",
+            "team": "Small Product Team",
+            "timeline": "2 Months",
             "teamStructure": [
-              "Stakeholders",
-              "Product Designer",
-              "Developer"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780234574356-Logo_chi_nh_3x.png",
             "role": "Product Designer — End-to-End",
             "checklist": [
-              "Feature research and analysis",
-              "UX strategy and problem definition",
-              "User flow and information architecture",
+              "Information architecture",
               "Wireframes and UI design",
               "Interactive prototyping",
               "Design QA and developer collaboration"
             ],
             "users": [
-              "Business Leaders",
-              "HR Teams",
-              "Managers",
-              "Organizations"
+              "Business Leaders, HR Teams, Managers, Organizations"
             ],
-            "why": "NetIQ helps organizations uncover hidden collaboration patterns and improve decision-making through network intelligence and people-centric transformation strategies. The landing page needed to clearly communicate expertise, services, and business value while building trust with potential clients unfamiliar with concepts like ONA and people analytics.",
+            "why": "NetIQ helps organizations improve collaboration and decision-making through network intelligence. The landing page needed to communicate expertise, services, and value while building trust with new clients.",
             "hmw": "How might we make complex organizational intelligence services feel approachable, credible, and actionable for business leaders?"
           },
           "problem": {
@@ -1247,17 +1244,18 @@
           "overview": {
             "paragraphs": [
               "True Moto Care is a mobile platform that helps riders book maintenance services, purchase genuine spare parts, request roadside assistance, and manage vehicle care from a single app.",
-              "True Moto Care is a mobile application designed for motorcycle owners who want a more convenient and reliable vehicle maintenance experience. The platform combines service booking, spare part purchasing, rescue support, maintenance reminders, and vehicle-related content into one ecosystem.",
+              "True Moto Care brings booking, spare parts, rescue support, and maintenance reminders into a single motorcycle-care app. The goal was to simplify maintenance and build trust through transparent pricing and genuine parts.",
               "The project focused on reducing friction around vehicle maintenance while building trust through transparent pricing, genuine parts, and service accessibility."
             ],
             "platform": "iOS & Android App",
             "industry": "Automotive / Service Booking",
-            "team": "Product Team",
-            "timeline": "~3–4 Months",
+            "team": "Small Product Team",
+            "timeline": "4 Months",
             "teamStructure": [
-              "Product Designer",
-              "Developers",
-              "Stakeholders"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780239536033-logo-new.png",
             "role": "Product Designer — End-to-End",
@@ -1274,8 +1272,8 @@
               "Daily Commuters",
               "Delivery Drivers"
             ],
-            "why": "Motorcycle maintenance in Vietnam is often fragmented, inconsistent, and difficult to trust. Users frequently struggle with unclear pricing, long waiting times, and uncertainty around service quality. True Moto Care was designed to create a more transparent and convenient maintenance experience while connecting users directly to a trusted service ecosystem.",
-            "hmw": "How might we simplify motorcycle maintenance and service booking while increasing trust, convenience, and operational transparency?"
+            "why": "Motorcycle maintenance is often fragmented, with unclear pricing and inconsistent service quality. True Moto Care was designed to create a more transparent and convenient maintenance experience.",
+            "hmw": "\"How might we simplify motorcycle maintenance while improving trust and convenience?\""
           },
           "problem": {
             "intro": "",
@@ -1500,8 +1498,8 @@
         "description": "Helping couples plan weddings with less stress — and more meaning.",
         "tags": [
           "Product Design",
-          "Wedding Tech",
-          "Planner"
+          "Planner",
+          "Wedding Tech"
         ],
         "image": "assets/img/Project/Weddi.png",
         "href": "projects/weddi.html",
@@ -1535,21 +1533,22 @@
           },
           "overview": {
             "paragraphs": [
-              "Weddi is a digital wedding platform designed for couples and wedding planners to simplify the entire wedding journey — from planning logistics to creating a personalized wedding website.",
-              "The product combines emotional storytelling with practical planning tools, allowing users to manage guests, budgets, timelines, RSVP, seating plans, and wedding memories through a single ecosystem.",
+              "Weddi is a digital wedding platform that helps couples plan and manage their wedding through personalized websites and essential planning tools.",
+              "Users can manage guests, budgets, timelines, RSVP, seating plans, and memories within a single experience.",
               "A wedding planning platform that combines personalized wedding websites with practical planning tools, helping couples manage guests, budgets, timelines, and memories in one place."
             ],
-            "platform": "Responsive Website + Mobile Experience",
+            "platform": "Website + Mobile",
             "industry": "Wedding Technology",
             "team": "Small Product Team",
             "timeline": "4 Months",
             "teamStructure": [
-              "Product Owner",
-              "UX/UI Designer",
-              "Developers"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "4 Developers",
+              "2 Product Designers"
             ],
             "logoImage": "assets/img/cms/1780410850915-Layer_1.svg",
-            "role": "Product Designer — End-to-End",
+            "role": "Product Designer",
             "checklist": [
               "Feature research and analysis",
               "UX strategy and problem definition",
@@ -1799,9 +1798,7 @@
         "tags": [
           "Product Design",
           "UX Research",
-          "E-commerce",
-          "SaaS Plugin System",
-          "Design System"
+          "E-commerce"
         ],
         "image": "assets/img/Project/FeelShop.png",
         "href": "projects/feelshop.html",
@@ -1835,8 +1832,8 @@
           },
           "overview": {
             "paragraphs": [
-              "FeelShop is an e-commerce platform focused on improving the online shopping experience through intuitive purchasing flows, transparent product information, and simplified checkout.",
-              "Alongside the storefront experience, the platform introduces FeelShop Kit — a modular plugin ecosystem that enables businesses to integrate features like reviews, login, payments, and promotions into their existing stores with minimal technical effort.",
+              "FeelShop is an e-commerce platform designed to improve product discovery, purchasing, and checkout experiences.",
+              "The platform also includes FeelShop Kit, a modular plugin ecosystem that helps online stores add features and scale more efficiently.",
               "An e-commerce platform designed to improve product discovery, checkout, and trust, while introducing a modular plugin ecosystem that helps online stores scale faster."
             ],
             "platform": "Responsive Web Platform",
@@ -1844,9 +1841,10 @@
             "team": "Small Product Team",
             "timeline": "3 Months",
             "teamStructure": [
-              "Stakeholders",
-              "Product Designer",
-              "Developers"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780410889402-Group_1000005938.svg",
             "role": "Product Designer — End-to-End",
@@ -2100,7 +2098,7 @@
         ],
         "image": "assets/img/Project/SBSSchool.png",
         "href": "projects/sbsschool.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 6,
         "detail": {
@@ -2356,8 +2354,8 @@
         "title": "True Moto Care",
         "description": "A digital ecosystem for smarter motorcycle ownership.",
         "tags": [
-          "Automotive Service",
-          "Booking Platforme",
+          "Motor Service",
+          "Booking",
           "Roadside Assistance"
         ],
         "image": "assets/img/Project/TMCBooking.png",
@@ -2392,30 +2390,29 @@
           },
           "overview": {
             "paragraphs": [
-              "True Moto Care is a service-focused platform that connects motorcycle owners with maintenance, repair, insurance, rescue, and vehicle care services through a centralized web experience. The platform combines booking, commerce, memberships, and emergency support into a single ecosystem.",
-              "The project focused on simplifying a traditionally fragmented industry by improving transparency, reducing service friction, and creating a more trustworthy customer journey.",
+              "True Moto Care is a service platform that helps motorcycle owners book maintenance services, purchase genuine parts, access roadside assistance, and manage vehicle protection in one place.",
+              "The project focused on simplifying vehicle care through a more transparent and trustworthy digital experience.",
               "True Moto Care helps riders book maintenance services, purchase genuine parts, access roadside assistance, and manage vehicle protection through a unified digital experience."
             ],
             "platform": "Responsive Website",
             "industry": "Automotive Services & Mobility",
-            "team": "5–8 Members",
-            "timeline": "~3 Months",
+            "team": "Small Product Team",
+            "timeline": "2 Months",
             "teamStructure": [
-              "Product Designer",
-              "Developers",
-              "Marketing Team",
-              "Business Stakeholders"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780239556390-logo-new.png",
             "role": "Product Designer",
             "checklist": [
-              "UX Research",
-              "Information Architecture",
-              "User Flow Design",
-              "Wireframing",
-              "UI Design",
-              "Design System",
-              "Responsive Experience Design"
+              "Feature research and analysis",
+              "UX strategy and problem definition",
+              "User flow and information architecture",
+              "Wireframes and UI design",
+              "Interactive prototyping",
+              "Design QA and developer collaboration"
             ],
             "users": [
               "Motorcycle Owners",
@@ -2424,8 +2421,8 @@
               "Riders Seeking Vehicle Protection",
               "Customers Looking for Trusted Repair Services"
             ],
-            "why": "Motorcycle maintenance often lacks transparency, convenience, and service consistency. Users struggle with pricing uncertainty, unreliable repair experiences, and limited emergency support options.",
-            "hmw": "How might we make motorcycle maintenance, protection, and emergency support feel as simple as booking a modern digital service?"
+            "why": "Motorcycle maintenance is often inconvenient and difficult to trust due to unclear pricing and inconsistent service quality.",
+            "hmw": "\"How might we make vehicle care and support as simple as a modern digital service?\""
           },
           "problem": {
             "intro": "",
@@ -2646,10 +2643,8 @@
         "description": "Making sports venue booking faster — for players and venue owners.",
         "tags": [
           "Product Design",
-          "UX Research",
-          "Booking Platform",
-          "Dashboard Design",
-          "Sports Tech"
+          "Booking",
+          "Dashboard Design"
         ],
         "image": "assets/img/Project/QTableBooking.png",
         "href": "projects/qtablebooking.html",
@@ -2690,11 +2685,12 @@
             "platform": "Responsive Website + Dashboard",
             "industry": "Sports Technology / Booking Platform",
             "team": "Small Product Team",
-            "timeline": "2 Months",
+            "timeline": "3 Months",
             "teamStructure": [
-              "Stakeholders",
-              "Product Designer",
-              "Developers"
+              "1 Project Manager",
+              "1 Bussiness Analyst",
+              "3 Developers",
+              "1 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780410908236-Logo-v2.svg",
             "role": "Product Designer — End-to-End",
@@ -2945,7 +2941,7 @@
         ],
         "image": "assets/img/Project/Talentnet.png",
         "href": "projects/talentnet.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 9,
         "detail": {
@@ -3198,10 +3194,8 @@
         "description": "Making agricultural traceability accessible for every stakeholder in the supply chain.",
         "tags": [
           "Product Design",
-          "UX Research",
-          "Enterprise Dashboard",
-          "Supply Chain Transparency",
-          "AgriTech"
+          "AgriTech",
+          "Dashboard"
         ],
         "image": "assets/img/Project/EUDRDashboard.png",
         "href": "projects/eudrdashboard.html",
@@ -3241,12 +3235,13 @@
             ],
             "platform": "Web Application & Dashboard",
             "industry": "AgriTech / Supply Chain Compliance",
-            "team": "Small Product Team",
-            "timeline": "2 Months",
+            "team": "10 Members",
+            "timeline": "5 Months",
             "teamStructure": [
-              "Product Designer",
-              "Stakeholders",
-              "Developers"
+              "1 Project Manager",
+              "3 Bussiness Analyst",
+              "4 Developers",
+              "2 Product Designer (Me)"
             ],
             "logoImage": "assets/img/cms/1780410914993-image_125.png",
             "role": "Product Designer — End-to-End",
@@ -3509,7 +3504,7 @@
         ],
         "image": "assets/img/Project/DrDuyDangPham.png",
         "href": "projects/drduydangpham.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 11,
         "detail": {
@@ -3767,7 +3762,7 @@
         ],
         "image": "assets/img/Project/EtchLab.png",
         "href": "projects/etchlab.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 12,
         "detail": {
@@ -4025,7 +4020,7 @@
         ],
         "image": "assets/img/Project/DearOurCommunity.png",
         "href": "projects/dearourcommunity.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 13,
         "detail": {
@@ -4295,7 +4290,7 @@
         ],
         "image": "assets/img/Project/CyberBase.png",
         "href": "projects/cyberbase.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 14,
         "detail": {
@@ -4557,7 +4552,7 @@
         ],
         "image": "assets/img/Project/FeelPlugin.png",
         "href": "projects/feelplugin.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 15,
         "detail": {
@@ -4823,7 +4818,7 @@
         ],
         "image": "assets/img/Project/DoubleL.png",
         "href": "projects/doublel.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 16,
         "detail": {
@@ -5081,7 +5076,7 @@
         ],
         "image": "assets/img/Project/OmniSync.png",
         "href": "projects/omnisync.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 8,
         "detail": {
@@ -5355,7 +5350,7 @@
         ],
         "image": "assets/img/Project/TabbPaywiz.png",
         "href": "projects/tabbpaywiz.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 18,
         "detail": {
@@ -5617,7 +5612,7 @@
         ],
         "image": "assets/img/Project/WhiteCoat.png",
         "href": "projects/whitecoat.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 19,
         "detail": {
@@ -5879,7 +5874,7 @@
         ],
         "image": "assets/img/Project/StartFlow.png",
         "href": "projects/startflow.html",
-        "ctaLabel": "View Case Study",
+        "ctaLabel": "View Project",
         "visible": true,
         "order": 20,
         "detail": {

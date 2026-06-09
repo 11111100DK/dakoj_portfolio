@@ -77,4 +77,11 @@
       transform: scale(1.05);
     }
   }
+
+  &.is-open &__close {
+    position: fixed;
+    top: max(16px, env(safe-area-inset-top, 0px));
+    right: max(20px, env(safe-area-inset-right, 0px));
+    z-index: 100051;
+  }
 }
